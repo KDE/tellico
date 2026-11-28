@@ -53,6 +53,7 @@
 #include <QJsonDocument>
 #include <QJsonArray>
 #include <QJsonValue>
+#include <QJsonObject>
 #include <QRegularExpression>
 #include <QApplicationStatic>
 
@@ -322,18 +323,18 @@ Tellico::Fetch::FetchRequest ColnectFetcher::updateRequest(Data::EntryPtr entry_
 void ColnectFetcher::slotComplete(KJob* job_) {
   KIO::StoredTransferJob* job = static_cast<KIO::StoredTransferJob*>(job_);
 
-  if(job->error()) {
-    job->uiDelegate()->showErrorMessage();
+  const QByteArray data = job->data();
+  if(job->error() && data.isEmpty()) {
+    const auto msg = colnectLimiter().rateMessage();
+    if(msg.isEmpty()) {
+      job->uiDelegate()->showErrorMessage();
+    } else {
+      message(msg, MessageHandler::Warning);
+    }
     stop();
     return;
   }
 
-  const QByteArray data = job->data();
-  if(data.isEmpty()) {
-    myDebug() << "no data";
-    stop();
-    return;
-  }
   // see bug 319662. If fetcher is canceled, job is killed
   // if the pointer is retained, it gets double-deleted
   m_job = nullptr;
@@ -356,9 +357,14 @@ void ColnectFetcher::slotComplete(KJob* job_) {
     stop();
     return;
   }
-  QVariantList resultList = doc.array().toVariantList();
+  const QVariantList resultList = doc.array().toVariantList();
   if(resultList.isEmpty()) {
-    myLog() << "No results";
+    if(const auto obj = doc.object(); obj.contains("error"_L1)) {
+      myLog() << obj["error"_L1].toString();
+      message(obj["error"_L1].toString(), MessageHandler::Error);
+    } else {
+      myLog() << "No results";
+    }
     stop();
     return;
   }
@@ -410,7 +416,7 @@ void ColnectFetcher::slotComplete(KJob* job_) {
   }
 
   // if the first item in the array is a string, probably a single item result, possibly from a Raw query
-  if(!resultList.isEmpty() && resultList.at(0).canConvert<QString>()) {
+  if(resultList.at(0).canConvert<QString>()) {
     Data::EntryPtr entry(new Data::Entry(coll));
     populateEntry(entry, resultList);
 
@@ -423,7 +429,7 @@ void ColnectFetcher::slotComplete(KJob* job_) {
   }
 
   // here, we have multiple results to loop through
-  foreach(const QVariant& result, resultList) {
+  for(const QVariant& result : resultList) {
     // be sure to check that the fetcher has not been stopped
     // crashes can occur if not
     if(!m_started) {

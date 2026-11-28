@@ -82,7 +82,6 @@ bool RateLimiter::addJob(KIO::Job* job_) {
   connect(job_, &KJob::finished, this, [this, job_]() {
     updateFromResponse(job_->queryMetaData(QStringLiteral("HTTP-Headers")),
                        job_->queryMetaData(QStringLiteral("responsecode")).toInt());
-
     forgetJob(job_);
   });
   connect(job_, &QObject::destroyed, this, [this, job_]() {
