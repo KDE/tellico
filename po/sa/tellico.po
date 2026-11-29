@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tellico\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:26+0000\n"
+"POT-Creation-Date: 2026-11-29 01:07+0000\n"
 "PO-Revision-Date: 2024-12-25 19:40+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -298,7 +298,7 @@ msgstr "बोर्ड गेम संग्रह"
 msgid "Custom Collection"
 msgstr "कस्टम संग्रह"
 
-#: src/collectionfieldsdialog.cpp:69 src/collectionfieldsdialog.cpp:789
+#: src/collectionfieldsdialog.cpp:69 src/collectionfieldsdialog.cpp:815
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The internal field name is <em>%1</em>."
@@ -615,17 +615,17 @@ msgstr ""
 msgid "Keep modified values"
 msgstr "परिवर्तितानि मूल्यानि स्थापयन्तु"
 
-#: src/collectionfieldsdialog.cpp:515 src/collectionfieldsdialog.cpp:519
+#: src/collectionfieldsdialog.cpp:519 src/collectionfieldsdialog.cpp:523
 #, kde-format
 msgid "New Field %1"
 msgstr "नवीनं क्षेत्रम् %1"
 
-#: src/collectionfieldsdialog.cpp:806
+#: src/collectionfieldsdialog.cpp:832
 #, kde-format
 msgid "Revert Field Properties"
 msgstr "क्षेत्रगुणाः पुनः प्रत्यावर्तयन्तु"
 
-#: src/collectionfieldsdialog.cpp:807
+#: src/collectionfieldsdialog.cpp:833
 #, kde-format
 msgid ""
 "<qt><p>Do you really want to revert the properties for the <em>%1</em> field "
@@ -634,38 +634,38 @@ msgstr ""
 "<qt><p>किं भवान् वास्तवमेव <em>%1</em> क्षेत्रस्य गुणाः पूर्वनिर्धारितमूल्येषु पुनः प्रत्यागन्तुं "
 "इच्छति?</p></qt>"
 
-#: src/collectionfieldsdialog.cpp:810
+#: src/collectionfieldsdialog.cpp:836
 #, kde-format
 msgid "Revert"
 msgstr "प्रत्यावर्तयतु"
 
-#: src/collectionfieldsdialog.cpp:884
+#: src/collectionfieldsdialog.cpp:910
 #, kde-format
 msgid "Extended Field Properties"
 msgstr "विस्तारित क्षेत्रगुण"
 
-#: src/collectionfieldsdialog.cpp:885 src/collections/filecatalog.cpp:104
+#: src/collectionfieldsdialog.cpp:911 src/collections/filecatalog.cpp:104
 #, kde-format
 msgid "Property"
 msgstr "सम्पत्तिः"
 
-#: src/collectionfieldsdialog.cpp:885 src/collections/filecatalog.cpp:105
+#: src/collectionfieldsdialog.cpp:911 src/collections/filecatalog.cpp:105
 #: src/fetch/srufetcher.cpp:638
 #, kde-format
 msgid "Value"
 msgstr "मूल्यम्‌"
 
-#: src/collectionfieldsdialog.cpp:922
+#: src/collectionfieldsdialog.cpp:948
 #, kde-format
 msgid "A field with this title already exists. Please enter a different title."
 msgstr "एतत् शीर्षकयुक्तं क्षेत्रं पूर्वमेव अस्ति । कृपया भिन्नं शीर्षकं प्रविशतु।"
 
-#: src/collectionfieldsdialog.cpp:929
+#: src/collectionfieldsdialog.cpp:955
 #, kde-format
 msgid "<qt>The category may not be empty. Please enter a category.</qt>"
 msgstr "<qt>वर्गः रिक्तः न भवेत्। कृपया एकं वर्गं प्रविशतु।</qt>"
 
-#: src/collectionfieldsdialog.cpp:937
+#: src/collectionfieldsdialog.cpp:963
 #, kde-format
 msgid ""
 "<qt>A field may not be in the same category as a <em>Paragraph</em>, "
@@ -675,14 +675,14 @@ msgstr ""
 "<qt>क्षेत्रं <em>Paragraph</em> , <em>Table</em> अथवा <em>Image</em> क्षेत्रस्य "
 "समानवर्गे न भवेत् । कृपया भिन्नं वर्गं प्रविशतु।</qt>"
 
-#: src/collectionfieldsdialog.cpp:945
+#: src/collectionfieldsdialog.cpp:971
 #, kde-format
 msgid ""
 "A field's title may not be the same as an existing category. Please enter a "
 "different title."
 msgstr "क्षेत्रस्य शीर्षकं विद्यमानवर्गस्य समानं न भवेत् । कृपया भिन्नं शीर्षकं प्रविशतु।"
 
-#: src/collectionfieldsdialog.cpp:957
+#: src/collectionfieldsdialog.cpp:983
 #, kde-format
 msgid ""
 "The range for a rating field must be between 1 and 10, and the lower bound "
@@ -692,12 +692,12 @@ msgstr ""
 "रेटिंग् क्षेत्रस्य परिधिः १ तः १० पर्यन्तं भवितुमर्हति, निम्नसीमा उच्चसीमायाः अपेक्षया न्यूना "
 "भवितुमर्हति । कृपया भिन्नानि निम्न-उच्च-गुणानि प्रविशन्तु।"
 
-#: src/collectionfieldsdialog.cpp:972
+#: src/collectionfieldsdialog.cpp:998
 #, kde-format
 msgid "Tables are limited to a maximum of ten columns."
 msgstr "सारणीः अधिकतमं दशस्तम्भपर्यन्तं सीमिताः सन्ति ।"
 
-#: src/collectionfieldsdialog.cpp:978
+#: src/collectionfieldsdialog.cpp:1004
 #, kde-format
 msgid "A field with a derived value must have a value template."
 msgstr "व्युत्पन्नमूल्यं युक्ते क्षेत्रे मूल्यसारूप्यं भवितुमर्हति ।"
@@ -2883,13 +2883,13 @@ msgstr "%1 पङ्क्तौ, %2 स्तम्भे XML विश्ल�
 msgid "The error message from Qt is:"
 msgstr "Qt तः त्रुटिसन्देशः अस्ति :"
 
-#: src/core/filehandler.cpp:191
+#: src/core/filehandler.cpp:193
 #, kde-format
 msgid ""
 "A file named \"%1\" already exists. Are you sure you want to overwrite it?"
 msgstr "\"%1\" इति सञ्चिका पूर्वमेव अस्ति । किं भवन्तः निश्चयेन तस्य अधिलेखनं कर्तुम् इच्छन्ति?"
 
-#: src/core/filehandler.cpp:194
+#: src/core/filehandler.cpp:196
 #, kde-format
 msgid "Overwrite File?"
 msgstr "सञ्चिकां अधिलेखयतु?"
