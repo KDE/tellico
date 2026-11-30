@@ -615,6 +615,27 @@
 </informalexample>
 </sect3>
 
+<sect3>
+<title
+>Formatação automática de ISBN</title>
+
+<para
+>O Tellico formata automaticamente os valores de ISBN de acordo com esta configuração. O valor padrão é <emphasis
+>true</emphasis
+>. </para>
+</sect3>
+
+<sect3>
+  <title
+>Exemplo</title>
+  <informalexample>
+    <para
+><userinput
+>Format ISBN=false</userinput
+></para>
+  </informalexample>
+</sect3>
+
 </sect2>
 
 <sect2 id="hidden-bibtex-options">
