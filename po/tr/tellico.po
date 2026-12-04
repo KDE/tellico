@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: extragear-office-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 03:04+0000\n"
-"PO-Revision-Date: 2026-11-26 19:09+0300\n"
+"PO-Revision-Date: 2026-12-03 20:56+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -6189,12 +6189,12 @@ msgstr "Bir kitap koleksiyonunu bibliyografyaya Dönüştür"
 #: src/mainwindow.cpp:639
 #, kde-format
 msgid "String &Macros..."
-msgstr "Dizi &Makroları…"
+msgstr "Dizge &Makroları…"
 
 #: src/mainwindow.cpp:641
 #, kde-format
 msgid "Edit the bibtex string macros"
-msgstr "Bibtex dizisi makrolarını düzenle"
+msgstr "Bibtex dizgesi makrolarını düzenle"
 
 #: src/mainwindow.cpp:644
 #, kde-format
@@ -6517,7 +6517,7 @@ msgstr "Farklı Dışa Aktar"
 #: src/mainwindow.cpp:2015
 #, kde-format
 msgid "String Macros"
-msgstr "Dizi Makroları"
+msgstr "Dizge Makroları"
 
 #: src/mainwindow.cpp:2016
 #, kde-format
@@ -6527,7 +6527,7 @@ msgstr "Makro"
 #: src/mainwindow.cpp:2016
 #, kde-format
 msgid "String"
-msgstr "Dizi"
+msgstr "Dizge"
 
 #: src/mainwindow.cpp:2102
 #, kde-format
@@ -6837,7 +6837,7 @@ msgstr "Bibtex Seçenekleri"
 #: src/translators/bibtexexporter.cpp:225
 #, kde-format
 msgid "Expand string macros"
-msgstr "Dizi makrolarını genişlet"
+msgstr "Dizge makrolarını genişlet"
 
 #: src/translators/bibtexexporter.cpp:227
 #, kde-format
@@ -6845,7 +6845,7 @@ msgid ""
 "If checked, the string macros will be expanded and no @string{} entries will "
 "be written."
 msgstr ""
-"İşaretliyse dizi makroları genişletilecek ve hiçbir @string{} girdisi "
+"İşaretliyse dizge makroları genişletilecek ve hiçbir @string{} girdisi "
 "yazılmayacaktır."
 
 #: src/translators/bibtexexporter.cpp:230
