@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: extragear-office-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 03:04+0000\n"
-"PO-Revision-Date: 2026-12-03 20:56+0300\n"
+"PO-Revision-Date: 2026-12-05 21:05+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -26,7 +26,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Serdar Soytetir, Volkan Gezer, Emir SARI"
+msgstr "Serdar SOYTETİR, Volkan GEZER, Emir SARI"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -67,7 +67,7 @@ msgstr "Albüm"
 #, kde-format
 msgctxt "Default XSL Template"
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #. i18n: file: xslt/entry-templates/Video.xsl
 #, kde-format
@@ -485,12 +485,12 @@ msgstr "Değer Seçenekleri"
 #: src/collectionfieldsdialog.cpp:246
 #, kde-format
 msgid "Default value:"
-msgstr "Öntanımlı değer:"
+msgstr "Varsayılan değer:"
 
 #: src/collectionfieldsdialog.cpp:251
 #, kde-format
 msgid "<qt>A default value can be set for new entries.</qt>"
-msgstr "<qt>Yeni girdiler için bir öntanımlı değer belirlenebilir.</qt>"
+msgstr "<qt>Yeni girdiler için bir varsayılan değer belirlenebilir.</qt>"
 
 #: src/collectionfieldsdialog.cpp:256
 #, kde-format
@@ -602,7 +602,7 @@ msgstr ""
 #: src/collectionfieldsdialog.cpp:341
 #, kde-format
 msgid "Revert the selected field's properties to the default values."
-msgstr "Seçili alanın özelliklerini öntanımlı değerlere geri döndürün."
+msgstr "Seçili alanın özelliklerini varsayılan değerlere geri döndürün."
 
 #: src/collectionfieldsdialog.cpp:398
 #, kde-format
@@ -641,7 +641,7 @@ msgid ""
 "<qt><p>Do you really want to revert the properties for the <em>%1</em> field "
 "back to their default values?</p></qt>"
 msgstr ""
-"<qt><p><em>%1</em> alanı için olan özellikleri gerçekten öntanımlı "
+"<qt><p><em>%1</em> alanı için olan özellikleri gerçekten varsayılan "
 "değerlerine geri almayı istiyor musunuz?</p></qt>"
 
 #: src/collectionfieldsdialog.cpp:836
@@ -2178,7 +2178,7 @@ msgstr "Alanları Yeniden Sırala"
 #: src/config/tellico_config.kcfg:503
 #, kde-format
 msgid "Template font"
-msgstr "Şablon yazıtipi"
+msgstr "Şablon yazı tipi"
 
 #. i18n: ectx: label, entry (baseColorBook), group (Options - book)
 #. i18n: ectx: label, entry (baseColorVideo), group (Options - video)
@@ -2491,7 +2491,7 @@ msgstr "Başlıkları ve adları biçi&mlendir"
 #: src/configdialog.cpp:354
 #, kde-format
 msgid "&Print field headers"
-msgstr "Alan üstbilgisini &yazdır"
+msgstr "Alan üst bilgisini &yazdır"
 
 #: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:572
 #, kde-format
@@ -2567,8 +2567,8 @@ msgid ""
 "Select the template to use for the current type of collections. Not all "
 "templates will use the font and color settings."
 msgstr ""
-"Geçerli koleksiyon türü için kullanılacak şablonu seçin. Tüm şablonlar "
-"yazıtipi ve renk ayarlarını kullanmaz."
+"Geçerli koleksiyon türü için kullanılacak şablonu seçin. Tüm şablonlar yazı "
+"tipi ve renk ayarlarını kullanmaz."
 
 #: src/configdialog.cpp:446
 #, kde-format
@@ -2578,7 +2578,7 @@ msgstr "Ö&n İzle…"
 #: src/configdialog.cpp:447
 #, kde-format
 msgid "Show a preview of the template"
-msgstr "Şablonun bir önizlemesini göster"
+msgstr "Şablonun bir ön izlemesini göster"
 
 #. i18n("The options below will be passed to the template, but not "
 #. "all templates will use them. Some fonts and colors may be "
@@ -2588,17 +2588,17 @@ msgstr "Şablonun bir önizlemesini göster"
 #: src/configdialog.cpp:464
 #, kde-format
 msgid "Font Options"
-msgstr "Yazıtipi Seçenekleri"
+msgstr "Yazı Tipi Seçenekleri"
 
 #: src/configdialog.cpp:471
 #, kde-format
 msgid "Font:"
-msgstr "Yazıtipi:"
+msgstr "Yazı tipi:"
 
 #: src/configdialog.cpp:477
 #, kde-format
 msgid "This font is passed to the template used in the Entry View."
-msgstr "Bu yazıtipi, Girdi Görünümü’nde kullanılan şablona aktarılır."
+msgstr "Bu yazı tipi, Girdi Görünümü’nde kullanılan şablona aktarılır."
 
 #: src/configdialog.cpp:481
 #, kde-format
@@ -2886,7 +2886,7 @@ msgid ""
 "support lending an item multiple times. They will be removed from the list "
 "of items to lend."
 msgstr ""
-"Aşağıdaki ögeler halihazırda ödünç verildi; ancak Tellico şu anda bir ögeyi "
+"Aşağıdaki ögeler hâlihazırda ödünç verildi; ancak Tellico şu anda bir ögeyi "
 "birden çok kez ödünç vermeyi desteklemiyor. Ödünç verilecek ögeler "
 "listesinden kaldırılacaklar."
 
@@ -3169,7 +3169,7 @@ msgstr "<i>%2</i> konumundan <b>%1</b> güncelleniyor…"
 #: src/entryview.cpp:282
 #, kde-format
 msgid "Tellico is unable to locate the default entry stylesheet."
-msgstr "Tellico, öntanımlı girdi biçemini konumlandıramıyor."
+msgstr "Tellico, varsayılan girdi stilini konumlandıramıyor."
 
 #: src/entryview.cpp:284 src/mainwindow.cpp:1791
 #, kde-format
@@ -3329,7 +3329,7 @@ msgid ""
 "The default Tellico key may be used, but searching may fail due to reaching "
 "access limits."
 msgstr ""
-"Öntanımlı Tellico anahtarı kullanılabilir ama erişim sınırlarına "
+"Varsayılan Tellico anahtarı kullanılabilir ama erişim sınırlarına "
 "ulaşıldığından aramalar başarısız olabilir."
 
 #: src/fetch/amazonfetcher.cpp:79
@@ -3995,10 +3995,9 @@ msgid "GiantBomb Link"
 msgstr "GiantBomb Bağlantısı"
 
 #: src/fetch/goodreadsfetcher.cpp:149
-#, fuzzy, kde-format
-#| msgid "Goodreads Options"
+#, kde-format
 msgid "Goodreads Link"
-msgstr "Goodreads Seçenekleri"
+msgstr "Goodreads Bağlantısı"
 
 #: src/fetch/googlebookfetcher.cpp:284 src/fetch/googlebookfetcher.cpp:390
 #, kde-format
@@ -4011,10 +4010,9 @@ msgid "Google Book Search"
 msgstr "Google Kitap Araması"
 
 #: src/fetch/hardcoverfetcher.cpp:478
-#, fuzzy, kde-format
-#| msgid "MovieMeter Link"
+#, kde-format
 msgid "Hardcover Link"
-msgstr "MovieMeter Bağlantısı"
+msgstr "Ciltli Kapak Bağlantısı"
 
 #: src/fetch/hathitrustfetcher.cpp:300 src/fetch/z3950fetcher.cpp:575
 #, kde-format
@@ -4304,7 +4302,7 @@ msgstr "&Kapı: "
 #: src/fetch/srufetcher.cpp:603 src/fetch/z3950fetcher.cpp:620
 #, kde-format
 msgid "Enter the port number of the server. The default is %1."
-msgstr "Sunucunun kapı numarasını girin. Öntanımlı %1."
+msgstr "Sunucunun kapı numarasını girin. Varsayılan %1."
 
 #: src/fetch/srufetcher.cpp:608
 #, kde-format
@@ -4387,7 +4385,7 @@ msgstr "Bağlantı arama hatası %1: %2"
 #: src/fetch/z3950connection.cpp:304
 #, kde-format
 msgid "Record syntax error"
-msgstr "Kayıt sözdizimi hatası"
+msgstr "Kayıt söz dizimi hatası"
 
 #: src/fetch/z3950connection.cpp:424
 #, kde-format
@@ -5068,7 +5066,7 @@ msgstr "Tireler Olmadan Kopyala"
 #: src/gui/previewdialog.cpp:46
 #, kde-format
 msgid "Template Preview"
-msgstr "Şablon Önizleme"
+msgstr "Şablon Ön İzleme"
 
 #: src/gui/statusbar.cpp:61
 #, kde-format
@@ -5314,7 +5312,7 @@ msgid ""
 "The check-out date is the date that you lent the items. By default, today's "
 "date is used."
 msgstr ""
-"Çıkış tarihi, sizin ögeleri ödünç verdiğiniz tarihtir. Öntanımlı olarak "
+"Çıkış tarihi, sizin ögeleri ödünç verdiğiniz tarihtir. Varsayılan olarak "
 "bugünün tarihi kullanılır."
 
 #: src/loandialog.cpp:175
@@ -5354,7 +5352,7 @@ msgid ""
 "calendar, which can be viewed using KOrganizer. The box is only active if "
 "you set a due date.</qt>"
 msgstr ""
-"<qt>Bu kutuyu işaretlemek K Organizatör kullanarak görüntülenebilen etkin "
+"<qt>Bu kutuyu işaretlemek KOrganizer kullanarak görüntülenebilen etkin "
 "takviminize bir <em>Yapılacak</em> ögesi ekler. Bu kutu yalnızca bir hedef "
 "tarihi eklediğinizde etkin olur.</qt>"
 
@@ -5644,7 +5642,7 @@ msgstr "Koleksiyonun içeriğini yazdır…"
 #: src/mainwindow.cpp:341
 #, kde-format
 msgid "Preview the contents of the collection..."
-msgstr "Koleksiyonun içeriğini önizle…"
+msgstr "Koleksiyonun içeriğini ön izle…"
 
 #: src/mainwindow.cpp:344
 #, kde-format
@@ -6820,13 +6818,12 @@ msgstr "İşaretliyse her girdiye bit hızı eklenir."
 #: src/translators/audiofileimporter.cpp:571
 #, kde-format
 msgid "Include composer"
-msgstr ""
+msgstr "Besteciyi içer"
 
 #: src/translators/audiofileimporter.cpp:572
-#, fuzzy, kde-format
-#| msgid "If checked, the bitrate for each track is added to the entries."
+#, kde-format
 msgid "If checked, the composer is added to the entries."
-msgstr "İşaretliyse her girdiye bit hızı eklenir."
+msgstr "İşaretliyse girdilere besteci de eklenir."
 
 #: src/translators/bibtexexporter.cpp:222
 #: src/translators/bibteximporter.cpp:344
@@ -6871,7 +6868,7 @@ msgstr "İşaretliyse bibtex atıf anahtarı olmayan girişler atlanır."
 #: src/translators/bibtexexporter.cpp:243
 #, kde-format
 msgid "Bibtex quotation style:"
-msgstr "Bibtex tırnak biçemi:"
+msgstr "Bibtex tırnak stili:"
 
 #: src/translators/bibtexexporter.cpp:245
 #: src/translators/bibtexexporter.cpp:252
@@ -6892,7 +6889,7 @@ msgid ""
 "<qt>The quotation style used when exporting bibtex. All field values will be "
 "escaped with either braces or quotation marks.</qt>"
 msgstr ""
-"<qt>Tırnak imi biçemi, bibtex dosyasını dışa aktarırken kullanılır. Bütün "
+"<qt>Tırnak imi stili, bibtex dosyasını dışa aktarırken kullanılır. Bütün "
 "alan değerleri, bağ ve tırnak işaretlerinden sıyrılır.</qt>"
 
 #: src/translators/bibteximporter.cpp:106
@@ -7028,13 +7025,13 @@ msgstr "Diğer"
 #: src/translators/csvexporter.cpp:175 src/translators/csvimporter.cpp:288
 #, kde-format
 msgid "Use a custom string as the delimiter."
-msgstr "Sınırlayıcı olarak özel bir dizi kullanın."
+msgstr "Sınırlayıcı olarak özel bir dizge kullanın."
 
 #: src/translators/csvexporter.cpp:180 src/translators/csvimporter.cpp:295
 #, kde-format
 msgid "A custom string, such as a colon, may be used as a delimiter."
 msgstr ""
-"İki nokta üst üste gibi özel bir dizi, sınırlayıcı olarak kullanılabilir."
+"İki nokta üst üste gibi özel bir dizge, sınırlayıcı olarak kullanılabilir."
 
 #: src/translators/csvexporter.cpp:197 src/translators/csvimporter.cpp:314
 #, kde-format
@@ -7193,7 +7190,7 @@ msgstr "İşaretliyse klasörler, bütün dosyalar için özyineli olarak aranı
 #: src/translators/filelistingimporter.cpp:181
 #, kde-format
 msgid "Generate file previews"
-msgstr "Dosya önizleme oluştur"
+msgstr "Dosya ön izleme oluştur"
 
 #: src/translators/filelistingimporter.cpp:182
 #, kde-format
@@ -7201,7 +7198,7 @@ msgid ""
 "If checked, previews of the file contents are generated, which can slow down "
 "the folder listing."
 msgstr ""
-"İşaretliyse dosya içeriğinin önizlemesi oluşturulur; bu olay, klasör "
+"İşaretliyse dosya içeriğinin ön izlemesi oluşturulur; bu olay, klasör "
 "listelemesini yavaşlatabilir."
 
 #: src/translators/freedbimporter.cpp:103
@@ -7253,7 +7250,7 @@ msgstr "CD-ROM aygıtının konumunu seçin veya girin."
 #: src/translators/freedbimporter.cpp:521
 #, kde-format
 msgid "Read all CDDB cache files only"
-msgstr "Yalnızca bütün CDDB önbellek dosyalarını oku"
+msgstr "Yalnızca bütün CDDB ön bellek dosyalarını oku"
 
 #: src/translators/freedbimporter.cpp:522
 #, kde-format
@@ -7261,7 +7258,7 @@ msgid ""
 "Read data recursively from all the CDDB cache files contained in the default "
 "cache folders."
 msgstr ""
-"Öntanımlı önbellek dizininde bulunan CDDB önbellek dosyalarındaki bütün "
+"Varsayılan ön bellek dizininde bulunan CDDB ön bellek dosyalarındaki bütün "
 "verileri yinelemeli olarak oku."
 
 #: src/translators/gcstarimporter.cpp:149
@@ -7534,6 +7531,9 @@ msgstr "Ara"
 #, kde-format
 msgid "Clear"
 msgstr "Temizle"
+
+#~ msgid "field.reset("
+#~ msgstr "field.reset("
 
 #~ msgid "DVDFr Link"
 #~ msgstr "DVDFr Bağlantısı"
