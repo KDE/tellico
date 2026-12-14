@@ -28,6 +28,7 @@
 #include "../datavectors.h"
 
 #include <QRegularExpression>
+#include <QCollator>
 
 #include <memory>
 
@@ -55,6 +56,8 @@ class TitleComparison : public StringComparison {
 public:
   TitleComparison();
   virtual int compare(const QString& str1, const QString& str2) override;
+private:
+  QCollator m_collator;
 };
 
 class NumberComparison : public StringComparison {
