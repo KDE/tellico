@@ -159,6 +159,11 @@ void ComparisonTest::testTitle_data() {
   QTest::newRow("test5") << QStringLiteral("l'One") << QStringLiteral("one, the") << -1;
   QTest::newRow("test6") << QStringLiteral("l'One") << QStringLiteral("the one") << 0;
   QTest::newRow("test7") << QStringLiteral("All One") << QStringLiteral("the one") << -1;
+  // natural sort, bug 529991
+  QTest::newRow("1 vs 10") << QStringLiteral("test1") << QStringLiteral("test10") << -1;
+  QTest::newRow("2 vs 10") << QStringLiteral("test2") << QStringLiteral("test10") << -1;
+  QTest::newRow("1a vs 10") << QStringLiteral("test1a") << QStringLiteral("test10") << -1;
+  QTest::newRow("11 vs 10") << QStringLiteral("test11") << QStringLiteral("test10") << 1;
 }
 
 void ComparisonTest::testString() {

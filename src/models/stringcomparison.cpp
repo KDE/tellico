@@ -88,6 +88,7 @@ int Tellico::BoolComparison::compare(const QString& str1_, const QString& str2_)
 }
 
 Tellico::TitleComparison::TitleComparison() : StringComparison() {
+  m_collator.setNumericMode(true);
 }
 
 int Tellico::TitleComparison::compare(const QString& str1_, const QString& str2_) {
@@ -95,7 +96,9 @@ int Tellico::TitleComparison::compare(const QString& str1_, const QString& str2_
   // additionally, we want lower case for localeAwareCompare
   const QString title1 = FieldFormat::sortKeyTitle(str1_.toLower());
   const QString title2 = FieldFormat::sortKeyTitle(str2_.toLower());
-  const int ret = title1.localeAwareCompare(title2);
+//  const int ret = title1.localeAwareCompare(title2);
+  // use natural sort, bug 529991
+  const int ret = m_collator.compare(title1, title2);
   return ret > 0 ? 1 : (ret < 0 ? -1 : 0);
 }
 
