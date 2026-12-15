@@ -639,10 +639,17 @@ void FieldWidgetTest::testImage() {
   QPixmap pix = QPixmap::fromImage(img32);
   QVERIFY(!pix.isNull());
 
+  // Qt 6.12 added the QPointF overload; keep QPoint for compatibility with Qt 6.11.
+#if (QT_VERSION >= QT_VERSION_CHECK(6, 12, 0))
+  const QPointF dragPosition;
+#else
+  const QPoint dragPosition;
+#endif
+
   // test a drop event for an image
   QScopedPointer<QMimeData> mimeData(new QMimeData);
   mimeData->setImageData(pix);
-  QDragEnterEvent event1(QPoint(), Qt::DropAction::CopyAction, mimeData.data(),
+  QDragEnterEvent event1(dragPosition, Qt::DropAction::CopyAction, mimeData.data(),
                          Qt::MouseButton::LeftButton, Qt::KeyboardModifier::NoModifier);
   QVERIFY(qApp->sendEvent(imgWidget, &event1));
   QDropEvent event2(QPoint(), Qt::DropAction::CopyAction, mimeData.data(),
@@ -658,7 +665,7 @@ void FieldWidgetTest::testImage() {
   // test a drop event for text
   mimeData.reset(new QMimeData);
   mimeData->setText(QFINDTESTDATA("../../icons/64-apps-tellico.png"));
-  QDragEnterEvent event3(QPoint(), Qt::DropAction::CopyAction, mimeData.data(),
+  QDragEnterEvent event3(dragPosition, Qt::DropAction::CopyAction, mimeData.data(),
                          Qt::MouseButton::LeftButton, Qt::KeyboardModifier::NoModifier);
   QVERIFY(qApp->sendEvent(imgWidget, &event3));
   QDropEvent event4(QPoint(), Qt::DropAction::CopyAction, mimeData.data(),
