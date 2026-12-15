@@ -24,6 +24,7 @@
 
 #include "fetcher.h"
 #include "fetchmanager.h" // for calling static optional fields
+#include "../config/kconfig_sync.h"
 #include "../collection.h"
 #include "../entry.h"
 #include "../tellico_debug.h"
@@ -130,7 +131,7 @@ void Fetcher::saveConfig() {
   }
   m_configGroup.writeEntry("Uuid", m_uuid);
   saveConfigHook(m_configGroup);
-  m_configGroup.sync();
+  Tellico::syncConfig(m_configGroup);
 }
 
 void Fetcher::setConfigGroup(const KConfigGroup& group_) {

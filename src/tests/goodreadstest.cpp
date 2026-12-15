@@ -26,6 +26,7 @@
 #include "goodreadstest.h"
 
 #include "../translators/goodreadsimporter.h"
+#include "../config/kconfig_sync.h"
 #include "../collections/bookcollection.h"
 #include "../collectionfactory.h"
 #include "../images/imagefactory.h"
@@ -72,7 +73,7 @@ void GoodreadsTest::testImport() {
   KConfigGroup cg(config, QStringLiteral("ImportOptions - Goodreads"));
   // user name instead of user id to test conversion
   cg.writeEntry("User ID", QStringLiteral("robbystephenson"));
-  config->sync();
+  Tellico::syncConfig(*config);
   imp.setConfig(config);
 
   Tellico::Data::CollPtr coll(imp.collection());

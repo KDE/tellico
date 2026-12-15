@@ -26,6 +26,7 @@
 #include "discogstest.h"
 
 #include "../translators/discogsimporter.h"
+#include "../config/kconfig_sync.h"
 #include "../collections/musiccollection.h"
 #include "../collectionfactory.h"
 #include "../images/imagefactory.h"
@@ -71,7 +72,7 @@ void DiscogsTest::testImport() {
   KConfigGroup cg(config, QStringLiteral("ImportOptions - Discogs"));
   cg.writeEntry("User ID", QStringLiteral("tellico-robby"));
   // need to add token to get images
-  config->sync();
+  Tellico::syncConfig(*config);
   imp.setConfig(config);
 
   Tellico::Data::CollPtr coll(imp.collection());
@@ -102,7 +103,7 @@ void DiscogsTest::testWidget() {
   KConfigGroup cg(config, QStringLiteral("ImportOptions - Discogs"));
   cg.writeEntry("User ID", QStringLiteral("tellico-robby"));
   // need to add token to get images
-  config->sync();
+  Tellico::syncConfig(*config);
   importer.setConfig(config);
 
   QScopedPointer<QWidget> widget(importer.widget(nullptr));

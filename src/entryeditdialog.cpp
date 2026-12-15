@@ -23,6 +23,7 @@
  ***************************************************************************/
 
 #include "entryeditdialog.h"
+#include "config/kconfig_sync.h"
 #include "gui/fieldwidgetfactory.h"
 #include "gui/tabwidget.h"
 #include "collection.h"
@@ -773,7 +774,7 @@ void EntryEditDialog::showEvent(QShowEvent* event_) {
 void EntryEditDialog::hideEvent(QHideEvent* event_) {
   KConfigGroup config(KSharedConfig::openConfig(), QLatin1String(dialogOptionsString));
   KWindowConfig::saveWindowSize(windowHandle(), config);
-  config.sync();
+  Tellico::syncConfig(config);
 
   if(queryModified()) {
     QDialog::hideEvent(event_);

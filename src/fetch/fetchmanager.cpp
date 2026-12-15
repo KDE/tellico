@@ -27,6 +27,7 @@
 #include "fetchmanager.h"
 #include "configwidget.h"
 #include "messagehandler.h"
+#include "../config/kconfig_sync.h"
 #include "../collection.h"
 #include "../utils/tellico_utils.h"
 #include "../tellico_debug.h"
@@ -637,6 +638,6 @@ bool Manager::bundledScriptHasExecPath(const QString& specFile_, KConfigGroup& c
   }
 
   config_.writePathEntry("ExecPath", exec);
-  config_.sync(); // might be readonly, but that's ok
+  Tellico::syncConfig(config_); // might be readonly, but that's ok
   return true;
 }

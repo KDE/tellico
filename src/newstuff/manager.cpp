@@ -24,6 +24,7 @@
 
 #include "manager.h"
 #include "newstuffadaptor.h"
+#include "../config/kconfig_sync.h"
 #include "../utils/cursorsaver.h"
 #include "../utils/tellico_utils.h"
 #include "../utils/guiproxy.h"
@@ -214,7 +215,7 @@ bool Manager::removeTemplate(const QString& file_) {
   // remove config entries even if unsuccessful
   fileGroup.deleteEntry(file_);
   fileGroup.deleteEntry(fileGroup.entryMap().key(file_));
-  KSharedConfig::openConfig()->sync();
+  Tellico::syncConfig(*KSharedConfig::openConfig());
   myLog() << "Template removal success:" << success << file_;
   return success;
 }
@@ -319,7 +320,7 @@ bool Manager::installScript(const QString& file_) {
   sourceGroup.writeEntry("ExecPath", sourceExec);
   sourceGroup.writeEntry("DeleteOnRemove", true);
   sourceGroup.writeEntry("Type", 5);
-  KSharedConfig::openConfig()->sync();
+  Tellico::syncConfig(*KSharedConfig::openConfig());
   return true;
 }
 
@@ -381,7 +382,7 @@ bool Manager::removeScript(const QString& file_) {
   if(!key.isEmpty()) fileGroup.deleteEntry(key);
   fileGroup.deleteEntry(file_ + QLatin1String("_nbr"));
   fileGroup.deleteEntry(sourceName + QLatin1String("_nbr"));
-  KSharedConfig::openConfig()->sync();
+  Tellico::syncConfig(*KSharedConfig::openConfig());
   return success;
 }
 
