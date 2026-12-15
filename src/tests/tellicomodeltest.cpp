@@ -571,6 +571,44 @@ void TellicoModelTest::testSelectionModel() {
   QCOMPARE(entries.count(), 0);
 }
 
+void TellicoModelTest::testSelectionModelFilter() {
+  // this mimics the filter view and the entry views in mainwindow.cpp
+  Tellico::EntryModel entryModel(this);
+  Tellico::EntryIconModel iconModel(this);
+  iconModel.setSourceModel(&entryModel);
+  QItemSelectionModel selModel(&entryModel, this);
+  Tellico::EntrySelectionModel proxySelect(&iconModel, &selModel, this);
+
+  Tellico::FilterModel filterModel(this);
+  QItemSelectionModel filterSelModel(&filterModel, this);
+  proxySelect.addSelectionProxy(&filterSelModel);
+
+  Tellico::Data::CollPtr coll = Tellico::Data::Document::self()->collection();
+  Tellico::Data::EntryPtr entry(new Tellico::Data::Entry(coll));
+  entry->setField(QStringLiteral("title"), QStringLiteral("Filtered"));
+  coll->addEntries(entry);
+  entryModel.setFields(coll->fields());
+  entryModel.setEntries(Tellico::Data::EntryList() << entry);
+
+  Tellico::FilterRule rule(QStringLiteral("title"),
+                           QStringLiteral("Filtered"),
+                           Tellico::FilterRule::FuncEquals);
+  Tellico::Filter filter(Tellico::Filter::MatchAny);
+  filter.append(rule);
+  filterModel.addFilter(filter);
+  filterModel.invalidate(filterModel.index(0, 0));
+  const QModelIndex filterIndex = filterModel.index(0, 0);
+  const QModelIndex entryIndex = filterModel.index(0, 0, filterIndex);
+  QVERIFY(entryIndex.isValid());
+
+  // selecting an entry in another view only deselects the entries in the filter view
+  filterSelModel.select(filterIndex, QItemSelectionModel::Select);
+  filterSelModel.select(entryIndex, QItemSelectionModel::Select);
+  selModel.select(entryModel.index(0, 0), QItemSelectionModel::ClearAndSelect);
+  QVERIFY(filterSelModel.isSelected(filterIndex));
+  QVERIFY(!filterSelModel.isSelected(entryIndex));
+}
+
 void TellicoModelTest::testBorrowerModel() {
   Tellico::BorrowerModel borrowerModel(this);
   ModelTest test1(&borrowerModel);

@@ -87,11 +87,26 @@ void EntrySelectionModel::selectedEntriesChanged(const QItemSelection& selected_
   }
 
   Q_EMIT entriesSelected(m_selectedEntries);
-  // for every selection model which did not call this function, clear the selection
+  // for every selection model which did not call this function, deselect the entries
   foreach(const QPointer<QItemSelectionModel>& ptr, m_modelList) { //krazy:exclude=foreach
     QItemSelectionModel* const otherModel = ptr.data();
     if(otherModel && otherModel != selectionModel) {
-      otherModel->clearSelection();
+      // rows without an entry, like a filter, stay selected
+      QItemSelection entrySelection;
+      bool hasNonEntryIndex = false;
+      const auto otherIndexes = otherModel->selectedIndexes();
+      for(const auto& otherIndex : otherIndexes) {
+        if(otherIndex.data(EntryPtrRole).value<Data::EntryPtr>()) {
+          entrySelection.select(otherIndex, otherIndex);
+        } else {
+          hasNonEntryIndex = true;
+        }
+      }
+      if(!hasNonEntryIndex) {
+        otherModel->clearSelection();
+      } else if(!entrySelection.isEmpty()) {
+        otherModel->select(entrySelection, QItemSelectionModel::Deselect);
+      }
     } else if(!otherModel) {
       // since the filter or loan view could be created multiple times
       // the selection model might be added multiple times

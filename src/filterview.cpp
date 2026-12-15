@@ -151,8 +151,11 @@ void FilterView::selectionChanged(const QItemSelection& selected_, const QItemSe
       break;
     }
   }
-  // emit the signal with a null filter if there is nothing selected, also clearing any active filter as well
-  if(filter || selectionModel()->selectedIndexes().isEmpty()) {
+  // selection changes coming from other views must not change the filter
+  const bool userChange = hasFocus() || !selected_.isEmpty();
+  const bool emptySelection = selectionModel()->selectedIndexes().isEmpty();
+  // emit the signal with an empty filter if there is nothing selected, also clearing any active filter as well
+  if((filter && userChange) || (emptySelection && hasFocus())) {
     Q_EMIT signalUpdateFilter(filter);
   }
 }
