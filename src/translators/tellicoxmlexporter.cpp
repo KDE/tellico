@@ -35,7 +35,6 @@
 #include "../images/imageinfo.h"
 #include "../core/filehandler.h"
 #include "../fieldformat.h"
-#include "../models/entrysortmodel.h"
 #include "../models/modelmanager.h"
 #include "../models/modeliterator.h"
 #include "../models/models.h"
@@ -51,6 +50,7 @@
 #include <QVBoxLayout>
 
 #include <algorithm>
+#include <utility>
 
 using namespace Tellico;
 using Tellico::Export::TellicoXMLExporter;
@@ -64,8 +64,7 @@ TellicoXMLExporter::TellicoXMLExporter(Tellico::Data::CollPtr coll_, const QUrl&
   setOptions(options() | Export::ExportImages | Export::ExportImageSize); // not included by default
 }
 
-TellicoXMLExporter::~TellicoXMLExporter() {
-}
+TellicoXMLExporter::~TellicoXMLExporter() = default;
 
 QString TellicoXMLExporter::formatString() const {
   return QStringLiteral("XML");
@@ -91,6 +90,10 @@ bool TellicoXMLExporter::exec() {
 
 QString TellicoXMLExporter::text() const {
   return exportXML().toString();
+}
+
+void TellicoXMLExporter::setEntryComparator(EntryComparator comparator_) {
+  m_entryComparator = std::move(comparator_);
 }
 
 QDomDocument TellicoXMLExporter::exportXML() const {
@@ -182,7 +185,11 @@ void TellicoXMLExporter::exportCollectionXML(QDomDocument& dom_, QDomElement& pa
     }
   }
 
-  foreach(Data::EntryPtr entry, entries()) {
+  auto exportEntries = entries();
+  if(m_entryComparator) {
+    std::stable_sort(exportEntries.begin(), exportEntries.end(), m_entryComparator);
+  }
+  for(const auto& entry : std::as_const(exportEntries)) {
     exportEntryXML(dom_, collElem, entry, format_);
   }
 
@@ -449,9 +456,12 @@ void TellicoXMLExporter::exportGroupXML(QDomDocument& dom_, QDomElement& parent_
     }
     QDomElement groupElem = dom_.createElement(QStringLiteral("group"));
     groupElem.setAttribute(QStringLiteral("title"), gIt.group()->groupName());
+    Data::EntryList sorted = *gIt.group();
+    if(m_entryComparator) {
+      std::stable_sort(sorted.begin(), sorted.end(), m_entryComparator);
+    }
     // now iterate over all entry items in the group
-    Data::EntryList sorted = sortEntries(*gIt.group());
-    foreach(Data::EntryPtr eIt, sorted) {
+    for(const auto& eIt : std::as_const(sorted)) {
       if(!exportAll && vec.indexOf(eIt) == -1) {
         continue;
       }
@@ -577,46 +587,6 @@ void TellicoXMLExporter::saveOptions(KSharedConfigPtr config_) {
 
   KConfigGroup group(config_, QStringLiteral("ExportOptions - %1").arg(formatString()));
   group.writeEntry("Include Images", m_includeImages);
-}
-
-Tellico::Data::EntryList TellicoXMLExporter::sortEntries(const Data::EntryList& entries_) const {
-  Data::EntryList sorted = entries_;
-
-  EntrySortModel* model = static_cast<EntrySortModel*>(ModelManager::self()->entryModel());
-  // have to go in reverse for sorting
-  Data::FieldList fields;
-  Data::FieldPtr field;
-  if(model->tertiarySortColumn() > -1) {
-    field = model->headerData(model->tertiarySortColumn(), Qt::Horizontal, FieldPtrRole).value<Data::FieldPtr>();
-    if(field) {
-      fields << field;
-    } else {
-      myDebug() << "no field for tertiary sort column" << model->tertiarySortColumn();
-    }
-  }
-  if(model->secondarySortColumn() > -1) {
-    field = model->headerData(model->secondarySortColumn(), Qt::Horizontal, FieldPtrRole).value<Data::FieldPtr>();
-    if(field) {
-      fields << field;
-    } else {
-      myDebug() << "no field for secondary sort column" << model->secondarySortColumn();
-    }
-  }
-  if(model->sortColumn() > -1) {
-    field = model->headerData(model->sortColumn(), Qt::Horizontal, FieldPtrRole).value<Data::FieldPtr>();
-    if(field) {
-      fields << field;
-    } else {
-      myDebug() << "no field for primary sort column" << model->sortColumn();
-    }
-  }
-
-  // now sort
-  foreach(Data::FieldPtr field, fields) {
-    std::sort(sorted.begin(), sorted.end(), Data::EntryCmp(field->name()));
-  }
-
-  return sorted;
 }
 
 bool TellicoXMLExporter::version12Needed() const {

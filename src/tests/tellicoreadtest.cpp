@@ -48,6 +48,7 @@
 #include <QTest>
 #include <QNetworkInterface>
 #include <QDate>
+#include <QDomDocument>
 #include <QStringEncoder>
 #include <QStandardPaths>
 #include <QLoggingCategory>
@@ -822,6 +823,38 @@ void TellicoReadTest::testEmoji() {
   Tellico::Data::EntryPtr entry2 = coll2->entries().at(0);
   QVERIFY(entry2);
   QCOMPARE(entry2->title(), textWithEmoji);
+}
+
+void TellicoReadTest::testExportEntryOrder() {
+  Tellico::Data::CollPtr coll(new Tellico::Data::Collection(true));
+  const QStringList original{QSL("B2"), QSL("A1"), QSL("B1")};
+  for(const auto& title : original) {
+    Tellico::Data::EntryPtr entry(new Tellico::Data::Entry(coll));
+    entry->setField(QSL("title"), title);
+    coll->addEntries(entry);
+  }
+
+  Tellico::Export::TellicoXMLExporter exporter(coll, QUrl());
+  exporter.setEntries(coll->entries());
+
+  const auto exportedTitles = [&exporter]() {
+    QStringList titles;
+    const auto document = exporter.exportXML();
+    const auto entries = document.elementsByTagName(QSL("entry"));
+    for(int i = 0; i < entries.size(); ++i) {
+      titles << entries.at(i).firstChildElement(QSL("title")).text();
+    }
+    return titles;
+  };
+
+  QCOMPARE(exportedTitles(), original);
+  exporter.setEntryComparator([](const auto& left, const auto& right) {
+    return left->title().at(0) < right->title().at(0);
+  });
+  QCOMPARE(exportedTitles(), (QStringList{QSL("A1"), QSL("B2"), QSL("B1")}));
+
+  exporter.setEntryComparator({});
+  QCOMPARE(exportedTitles(), original);
 }
 
 void TellicoReadTest::testXmlWithJunk() {
