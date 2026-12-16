@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hu\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:07+0000\n"
+"POT-Creation-Date: 2026-12-16 01:04+0000\n"
 "PO-Revision-Date: 2026-06-23 22:48+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -737,9 +737,9 @@ msgstr "Bibtex kulcs"
 #: src/configdialog.cpp:167 src/configdialog.cpp:181 src/configdialog.cpp:198
 #: src/core/tellico_strings.cpp:45 src/fetch/amazonfetcher.cpp:865
 #: src/fetch/bedethequefetcher.cpp:317 src/fetch/bedethequefetcher.cpp:325
-#: src/fetch/colnectfetcher.cpp:401 src/fetch/colnectfetcher.cpp:567
-#: src/fetch/colnectfetcher.cpp:586 src/fetch/colnectfetcher.cpp:624
-#: src/fetch/colnectfetcher.cpp:631 src/fetch/discogsfetcher.cpp:344
+#: src/fetch/colnectfetcher.cpp:407 src/fetch/colnectfetcher.cpp:573
+#: src/fetch/colnectfetcher.cpp:592 src/fetch/colnectfetcher.cpp:630
+#: src/fetch/colnectfetcher.cpp:637 src/fetch/discogsfetcher.cpp:344
 #: src/fetch/discogsfetcher.cpp:349 src/fetch/discogsfetcher.cpp:354
 #: src/fetch/discogsfetcher.cpp:361 src/fetch/discogsfetcher.cpp:368
 #: src/fetch/discogsfetcher.cpp:373 src/fetch/doubanfetcher.cpp:388
@@ -832,7 +832,7 @@ msgstr "Év"
 msgid "Journal"
 msgstr "Folyóirat"
 
-#: src/collections/bibtexcollection.cpp:172 src/fetch/fetchmanager.cpp:67
+#: src/collections/bibtexcollection.cpp:172 src/fetch/fetchmanager.cpp:68
 #, kde-format
 msgid "DOI"
 msgstr "DOI"
@@ -870,8 +870,8 @@ msgstr "Fejezet"
 
 #: src/collections/bibtexcollection.cpp:208
 #: src/collections/bookcollection.cpp:137 src/collections/cardcollection.cpp:78
-#: src/collections/comicbookcollection.cpp:64 src/fetch/colnectfetcher.cpp:400
-#: src/fetch/colnectfetcher.cpp:884
+#: src/collections/comicbookcollection.cpp:64 src/fetch/colnectfetcher.cpp:406
+#: src/fetch/colnectfetcher.cpp:890
 #, kde-format
 msgid "Series"
 msgstr "Sorozat"
@@ -979,7 +979,7 @@ msgstr "Alsó korhatár"
 #: src/collections/filecatalog.cpp:54 src/collections/gamecollection.cpp:91
 #: src/collections/stampcollection.cpp:49
 #: src/collections/winecollection.cpp:121 src/entrymatchdialog.cpp:94
-#: src/fetch/colnectfetcher.cpp:408 src/fetch/colnectfetcher.cpp:887
+#: src/fetch/colnectfetcher.cpp:414 src/fetch/colnectfetcher.cpp:893
 #: src/fetch/numistafetcher.cpp:347 src/fetch/numistafetcher.cpp:422
 #: src/fetch/rpggeekfetcher.cpp:63 src/fetchdialog.cpp:249
 #, kde-format
@@ -1313,13 +1313,13 @@ msgstr "PCGS,NGC,ANACS,ICG,ASA,PCI"
 msgid "Grading Service"
 msgstr "Osztályozás"
 
-#: src/collections/coincollection.cpp:132 src/fetch/colnectfetcher.cpp:882
+#: src/collections/coincollection.cpp:132 src/fetch/colnectfetcher.cpp:888
 #: src/fetch/numistafetcher.cpp:424
 #, kde-format
 msgid "Obverse"
 msgstr "Fej"
 
-#: src/collections/coincollection.cpp:135 src/fetch/colnectfetcher.cpp:883
+#: src/collections/coincollection.cpp:135 src/fetch/colnectfetcher.cpp:889
 #: src/fetch/numistafetcher.cpp:425
 #, kde-format
 msgid "Reverse"
@@ -1694,7 +1694,7 @@ msgid "Tracks"
 msgstr "Sávok"
 
 #: src/collections/musiccollection.cpp:82 src/entrymatchdialog.cpp:94
-#: src/fetch/discogsfetcher.cpp:544 src/fetch/fetchmanager.cpp:62
+#: src/fetch/discogsfetcher.cpp:544 src/fetch/fetchmanager.cpp:63
 #: src/fetch/itunesfetcher.cpp:343 src/fetchdialog.cpp:248 src/field.cpp:356
 #: src/field.cpp:400 src/translators/audiofileimporter.cpp:247
 #: src/translators/xmlstatehandler.cpp:441
@@ -2105,7 +2105,7 @@ msgid "Delete Filter"
 msgstr "Szűrő törlése"
 
 #: src/commands/modifyentries.cpp:50 src/commands/modifyentries.cpp:70
-#: src/entryeditdialog.cpp:382
+#: src/entryeditdialog.cpp:383
 #, kde-format
 msgid "Modify Entries"
 msgstr "Bejegyzések szerkesztése"
@@ -3042,49 +3042,49 @@ msgstr "Oszlopok elrejtése"
 msgid "Saving file..."
 msgstr "Fájl mentése..."
 
-#: src/entryeditdialog.cpp:70 src/entryeditdialog.cpp:403
-#: src/entryeditdialog.cpp:425 src/entryeditdialog.cpp:520
+#: src/entryeditdialog.cpp:71 src/entryeditdialog.cpp:404
+#: src/entryeditdialog.cpp:426 src/entryeditdialog.cpp:521
 #, kde-format
 msgid "Edit Entry"
 msgstr "Bejegyzés szerkesztése"
 
-#: src/entryeditdialog.cpp:85
+#: src/entryeditdialog.cpp:86
 #, kde-format
 msgid "&New Entry"
 msgstr "&Új bejegyzés"
 
-#: src/entryeditdialog.cpp:90 src/entryeditdialog.cpp:130
-#: src/entryeditdialog.cpp:435 src/entryeditdialog.cpp:541
+#: src/entryeditdialog.cpp:91 src/entryeditdialog.cpp:131
+#: src/entryeditdialog.cpp:436 src/entryeditdialog.cpp:542
 #, kde-format
 msgid "Sa&ve Entry"
 msgstr "B&ejegyzés mentése"
 
-#: src/entryeditdialog.cpp:333
+#: src/entryeditdialog.cpp:334
 #, kde-format
 msgid "Do you really want to modify these entries?"
 msgstr "Tényleg módosítani akarja ezeket a bejegyzéseket?"
 
-#: src/entryeditdialog.cpp:335
+#: src/entryeditdialog.cpp:336
 #, kde-format
 msgid "Modify Multiple Entries"
 msgstr "Többszörös bejegyzés módosítása"
 
-#: src/entryeditdialog.cpp:376
+#: src/entryeditdialog.cpp:377
 #, kde-format
 msgid "A value is required for the following fields. Do you want to continue?"
 msgstr "A következő mezőknek értéket kell adnia. Folytatja?"
 
-#: src/entryeditdialog.cpp:471
+#: src/entryeditdialog.cpp:472
 #, kde-format
 msgid "Edit Entries"
 msgstr "Bejegyzések szerkesztése"
 
-#: src/entryeditdialog.cpp:497
+#: src/entryeditdialog.cpp:498
 #, kde-format
 msgid "Sa&ve Entries"
 msgstr "B&ejegyzések mentése"
 
-#: src/entryeditdialog.cpp:656
+#: src/entryeditdialog.cpp:657
 #, kde-format
 msgid ""
 "The current entry has been modified.\n"
@@ -3093,12 +3093,12 @@ msgstr ""
 "A jelenlegi bejegyzés megváltozott.\n"
 "Menti a módosításokat?"
 
-#: src/entryeditdialog.cpp:659
+#: src/entryeditdialog.cpp:660
 #, kde-format
 msgid "Save Entry"
 msgstr "Bejegyzés mentése"
 
-#: src/entryeditdialog.cpp:660 src/mainwindow.cpp:1154
+#: src/entryeditdialog.cpp:661 src/mainwindow.cpp:1154
 #, kde-format
 msgid "Unsaved Changes"
 msgstr "Nem mentett változások"
@@ -3285,7 +3285,7 @@ msgid "Access key: "
 msgstr "Hozzáférési kulcs:"
 
 #: src/fetch/abstractbggfetcher.cpp:272 src/fetch/amazonfetcher.cpp:1147
-#: src/fetch/colnectfetcher.cpp:1029 src/fetch/discogsfetcher.cpp:652
+#: src/fetch/colnectfetcher.cpp:1035 src/fetch/discogsfetcher.cpp:652
 #: src/fetch/imdbfetcher.cpp:578 src/fetch/itunesfetcher.cpp:590
 #: src/fetch/mobygamesfetcher.cpp:693 src/fetch/moviemeterfetcher.cpp:320
 #: src/fetch/openlibraryfetcher.cpp:681 src/fetch/thegamesdbfetcher.cpp:645
@@ -3294,7 +3294,7 @@ msgid "&Image size: "
 msgstr "&Kép méret: "
 
 #: src/fetch/abstractbggfetcher.cpp:275 src/fetch/amazonfetcher.cpp:1153
-#: src/fetch/colnectfetcher.cpp:1032 src/fetch/discogsfetcher.cpp:658
+#: src/fetch/colnectfetcher.cpp:1038 src/fetch/discogsfetcher.cpp:658
 #: src/fetch/imdbfetcher.cpp:584 src/fetch/itunesfetcher.cpp:593
 #: src/fetch/mobygamesfetcher.cpp:699 src/fetch/moviemeterfetcher.cpp:326
 #: src/fetch/openlibraryfetcher.cpp:687 src/fetch/thegamesdbfetcher.cpp:651
@@ -3303,7 +3303,7 @@ msgid "No Image"
 msgstr "Nincs kép"
 
 #: src/fetch/abstractbggfetcher.cpp:276 src/fetch/amazonfetcher.cpp:1150
-#: src/fetch/colnectfetcher.cpp:1033 src/fetch/discogsfetcher.cpp:655
+#: src/fetch/colnectfetcher.cpp:1039 src/fetch/discogsfetcher.cpp:655
 #: src/fetch/imdbfetcher.cpp:581 src/fetch/itunesfetcher.cpp:594
 #: src/fetch/mobygamesfetcher.cpp:696 src/fetch/moviemeterfetcher.cpp:323
 #: src/fetch/openlibraryfetcher.cpp:684 src/fetch/thegamesdbfetcher.cpp:648
@@ -3313,7 +3313,7 @@ msgstr "Kis méretű kép"
 
 #. i18n("Medium Image"), MediumImage); // no medium right now, either thumbnail (small) or large
 #: src/fetch/abstractbggfetcher.cpp:277 src/fetch/amazonfetcher.cpp:1152
-#: src/fetch/colnectfetcher.cpp:1034 src/fetch/discogsfetcher.cpp:657
+#: src/fetch/colnectfetcher.cpp:1040 src/fetch/discogsfetcher.cpp:657
 #: src/fetch/imdbfetcher.cpp:583 src/fetch/itunesfetcher.cpp:595
 #: src/fetch/mobygamesfetcher.cpp:698 src/fetch/moviemeterfetcher.cpp:325
 #: src/fetch/openlibraryfetcher.cpp:686 src/fetch/thegamesdbfetcher.cpp:650
@@ -3528,7 +3528,7 @@ msgstr "Ezeket az értékeket meg kell adnia az adat forrás beállításoknál.
 msgid "Results from %1: %2/%3"
 msgstr "Eredmény %1 -ből: %2/%3"
 
-#: src/fetch/amazonfetcher.cpp:635 src/fetch/colnectfetcher.cpp:859
+#: src/fetch/amazonfetcher.cpp:635 src/fetch/colnectfetcher.cpp:865
 #: src/fetch/discogsfetcher.cpp:265 src/fetch/doubanfetcher.cpp:461
 #: src/fetch/filmaffinityfetcher.cpp:433 src/fetch/filmasterfetcher.cpp:148
 #: src/fetch/gaminghistoryfetcher.cpp:306 src/fetch/googlebookfetcher.cpp:207
@@ -3654,42 +3654,42 @@ msgstr "ISBN#"
 msgid "BoardGameGeek Link"
 msgstr "BoardGameGeek hivatkozás"
 
-#: src/fetch/colnectfetcher.cpp:566 src/fetch/colnectfetcher.cpp:880
+#: src/fetch/colnectfetcher.cpp:572 src/fetch/colnectfetcher.cpp:886
 #, kde-format
 msgid "Colnect Link"
 msgstr "Colnect hivatkozás"
 
-#: src/fetch/colnectfetcher.cpp:585 src/fetch/colnectfetcher.cpp:886
+#: src/fetch/colnectfetcher.cpp:591 src/fetch/colnectfetcher.cpp:892
 #, kde-format
 msgid "Mintage"
 msgstr "Mintage"
 
-#: src/fetch/colnectfetcher.cpp:623 src/fetch/colnectfetcher.cpp:888
+#: src/fetch/colnectfetcher.cpp:629 src/fetch/colnectfetcher.cpp:894
 #, kde-format
 msgctxt "Stanley Gibbons stamp catalog code"
 msgid "Stanley Gibbons"
 msgstr "Stanley Gibbons"
 
-#: src/fetch/colnectfetcher.cpp:630 src/fetch/colnectfetcher.cpp:889
+#: src/fetch/colnectfetcher.cpp:636 src/fetch/colnectfetcher.cpp:895
 #, kde-format
 msgctxt "Michel stamp catalog code"
 msgid "Michel"
 msgstr "Michel"
 
-#: src/fetch/colnectfetcher.cpp:890 src/fetch/giantbombfetcher.cpp:203
+#: src/fetch/colnectfetcher.cpp:896 src/fetch/giantbombfetcher.cpp:203
 #: src/fetch/igdbfetcher.cpp:579 src/fetch/mobygamesfetcher.cpp:659
 #: src/fetch/vgcollectfetcher.cpp:368 src/field.cpp:383
 #, kde-format
 msgid "PEGI Rating"
 msgstr "PEGI besorolás"
 
-#: src/fetch/colnectfetcher.cpp:1002 src/fetch/filmaffinityfetcher.cpp:491
+#: src/fetch/colnectfetcher.cpp:1008 src/fetch/filmaffinityfetcher.cpp:491
 #: src/fetch/numistafetcher.cpp:447 src/fetch/themoviedbfetcher.cpp:660
 #, kde-format
 msgid "Language: "
 msgstr "Nyelv: "
 
-#: src/fetch/colnectfetcher.cpp:1039
+#: src/fetch/colnectfetcher.cpp:1045
 #, kde-format
 msgid "Country code: "
 msgstr "Országkód: "
@@ -3894,47 +3894,47 @@ msgstr ""
 "Addja meg a szükséges változókat. A(z) <b>%1</b> a keresési kifejezésekkel "
 "lesz helyettesítve."
 
-#: src/fetch/fetcher.cpp:81
+#: src/fetch/fetcher.cpp:82
 #, kde-format
 msgid "%1 does not allow searching for this collection type."
 msgstr "%1 nem engedi meg, hogy ezt a típusú gyűjteményben keressen."
 
-#: src/fetch/fetchmanager.cpp:63
+#: src/fetch/fetchmanager.cpp:64
 #, kde-format
 msgid "Person"
 msgstr "Személy"
 
-#: src/fetch/fetchmanager.cpp:64
+#: src/fetch/fetchmanager.cpp:65
 #, kde-format
 msgid "ISBN"
 msgstr "ISBN"
 
-#: src/fetch/fetchmanager.cpp:65
+#: src/fetch/fetchmanager.cpp:66
 #, kde-format
 msgid "UPC/EAN"
 msgstr "UPC/EAN"
 
-#: src/fetch/fetchmanager.cpp:66
+#: src/fetch/fetchmanager.cpp:67
 #, kde-format
 msgid "Keyword"
 msgstr "Kulcsszó"
 
-#: src/fetch/fetchmanager.cpp:68 src/translators/pdfimporter.cpp:231
+#: src/fetch/fetchmanager.cpp:69 src/translators/pdfimporter.cpp:231
 #, kde-format
 msgid "arXiv ID"
 msgstr "arXiv azonosító"
 
-#: src/fetch/fetchmanager.cpp:69
+#: src/fetch/fetchmanager.cpp:70
 #, kde-format
 msgid "PubMed ID"
 msgstr "PubMed azonosító"
 
-#: src/fetch/fetchmanager.cpp:70
+#: src/fetch/fetchmanager.cpp:71
 #, kde-format
 msgid "LCCN"
 msgstr "LCCN"
 
-#: src/fetch/fetchmanager.cpp:76
+#: src/fetch/fetchmanager.cpp:77
 #, kde-format
 msgid "Raw Query"
 msgstr "Nyers lekérdezés"
@@ -4852,13 +4852,13 @@ msgstr "Szűrő neve:"
 msgid "&Save Filter"
 msgstr "&Szűrő mentése"
 
-#: src/filterview.cpp:188 src/mainwindow.cpp:543 src/mainwindow.cpp:739
+#: src/filterview.cpp:191 src/mainwindow.cpp:543 src/mainwindow.cpp:739
 #: src/mainwindow.cpp:757
 #, kde-format
 msgid "Filter"
 msgstr "Szűrő"
 
-#: src/filterview.cpp:190
+#: src/filterview.cpp:193
 #, kde-format
 msgid "Filter (Sort by Count)"
 msgstr "Szűrő (mennyiség szerint rendezve)"
