@@ -60,6 +60,7 @@
 #include <QApplication>
 #include <QLocale>
 #include <QTemporaryDir>
+#include <QCollator>
 
 extern "C" {
 #include <libxml/HTMLparser.h>
@@ -129,9 +130,9 @@ void HTMLExporter::setGroupBy(const QStringList& groupBy) {
 }
 
 void HTMLExporter::setSortTitles(const QStringList& l) {
-  m_sort1 = l[0];
-  m_sort2 = l[1];
-  m_sort3 = l[2];
+  if(l.size() > 0) m_sort1 = l[0]; else m_sort1.clear();
+  if(l.size() > 1) m_sort2 = l[1]; else m_sort2.clear();
+  if(l.size() > 2) m_sort3 = l[2]; else m_sort3.clear();
 }
 
 void HTMLExporter::setColumns(const QStringList& columns) {
@@ -262,8 +263,6 @@ bool HTMLExporter::loadXSLTFile() {
   // empty string is fine
   m_handler->addStringParam("datadir", QFile::encodeName(m_dataDir));
 
-  setFormattingOptions(collection());
-
   return m_handler->isValid();
 }
 
@@ -297,6 +296,29 @@ QString HTMLExporter::text() {
   exporter.setIncludeGroups(m_printGrouped);
 // yes, this should be in utf8, always
   exporter.setOptions(options() | Export::ExportUTF8 | Export::ExportImages);
+
+  QCollator collator;
+  collator.setNumericMode(true);
+  QStringList sortFields;
+  if(auto f = coll->fieldByTitle(m_sort1)) sortFields += f->name();
+  if(auto f = coll->fieldByTitle(m_sort2)) sortFields += f->name();
+  if(auto f = coll->fieldByTitle(m_sort3)) sortFields += f->name();
+
+  if(sortFields.size() > 0) {
+    exporter.setEntryComparator(
+      [collator, sortFields]
+      (const Tellico::Data::EntryPtr& left,
+       const Tellico::Data::EntryPtr& right) {
+        for(const auto& field : sortFields) {
+          const int order = collator.compare(left->field(field), right->field(field));
+          if(order != 0) {
+            return order < 0;
+          }
+        }
+        return false;
+      }
+    );
+  }
   QDomDocument output = exporter.exportXML();
 #if 0
   QFile f(QLatin1String("/tmp/test.xml"));
@@ -306,6 +328,8 @@ QString HTMLExporter::text() {
   }
   f.close();
 #endif
+
+  setFormattingOptions(coll);
 
   // need to adjust the basedir if we're exporting to a url()
   const auto oldBasedir = m_handler->param("basedir");

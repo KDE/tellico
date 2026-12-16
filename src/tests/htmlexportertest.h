@@ -36,6 +36,7 @@ private Q_SLOTS:
 
   void testHtml();
   void testHtmlTitle();
+  void testHtmlSorting();
   void testReportHtml();
   void testDirectoryNames();
   void testTemplatesTidy();

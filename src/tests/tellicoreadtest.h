@@ -65,6 +65,7 @@ private Q_SLOTS:
   void testEmptyFirstTableRow();
   void testBug443845();
   void testEmoji();
+  void testExportEntryOrder();
   void testXmlWithJunk();
   void testTruncatedDocument();
   void testRemote();

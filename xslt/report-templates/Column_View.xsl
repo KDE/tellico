@@ -2,8 +2,7 @@
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
                 xmlns:tc="http://periapsis.org/tellico/"
                 xmlns:str="http://exslt.org/strings"
-                xmlns:dyn="http://exslt.org/dynamic"
-                extension-element-prefixes="str dyn"
+                extension-element-prefixes="str"
                 exclude-result-prefixes="tc"
                 version="1.0">
 
@@ -59,13 +58,7 @@
 <xsl:key name="fieldsByName" match="tc:field" use="@name"/>
 <xsl:key name="imagesById" match="tc:image" use="@id"/>
 
-<!-- In case the field has multiple values, only sort by first one -->
-<xsl:variable name="sort1">
- <xsl:if test="string-length($sort-name1) &gt; 0">
-  <xsl:value-of select="concat('.//tc:', $sort-name1, '[1]')"/>
- </xsl:if>
-</xsl:variable>
-
+<!-- sort type is used by the javascript function -->
 <xsl:variable name="sort1-type">
  <xsl:choose>
   <xsl:when test=".//tc:field[@name=$sort-name1]/@type = 6">number</xsl:when>
@@ -73,23 +66,11 @@
  </xsl:choose>
 </xsl:variable>
 
-<xsl:variable name="sort2">
- <xsl:if test="string-length($sort-name2) &gt; 0">
-  <xsl:value-of select="concat('.//tc:', $sort-name2, '[1]')"/>
- </xsl:if>
-</xsl:variable>
-
 <xsl:variable name="sort2-type">
  <xsl:choose>
   <xsl:when test=".//tc:field[@name=$sort-name2]/@type = 6">number</xsl:when>
   <xsl:otherwise>text</xsl:otherwise>
  </xsl:choose>
-</xsl:variable>
-
-<xsl:variable name="sort3">
- <xsl:if test="string-length($sort-name3) &gt; 0">
-  <xsl:value-of select="concat('.//tc:', $sort-name3, '[1]')"/>
- </xsl:if>
 </xsl:variable>
 
 <xsl:variable name="sort3-type">
@@ -208,9 +189,6 @@
 
   <tbody>
    <xsl:for-each select="tc:entry">
-    <xsl:sort lang="$lang" select="dyn:evaluate($sort1)" data-type="{$sort1-type}"/>
-    <xsl:sort lang="$lang" select="dyn:evaluate($sort2)" data-type="{$sort2-type}"/>
-    <xsl:sort lang="$lang" select="dyn:evaluate($sort3)" data-type="{$sort3-type}"/>
     <tr class="r{position() mod 2}">
      <xsl:apply-templates select="."/>
     </tr>

@@ -79,12 +79,8 @@
 <xsl:param name="group-fields" select="'tc:authors/tc:author'"/>
 <xsl:param name="empty-group" select="'(Empty)'"/>
 
-<!-- Up to three fields may be used for sorting. -->
-<xsl:param name="sort-name1" select="'title'"/>
-<xsl:param name="sort-name2" select="''"/>
-<xsl:param name="sort-name3" select="''"/>
 <!-- This is the title just beside the collection name. It will
-     automatically list which fields are used for sorting. -->
+     list which fields are used for sorting. -->
 <xsl:param name="sort-title" select="''"/>
 
 <!--
@@ -100,23 +96,6 @@
 
 <xsl:param name="entrydir"/> <!-- dir where entry links are located -->
 <xsl:param name="link-entries" select="false()"/> <!-- link entries -->
-
-<!-- In case the field has multiple values, only sort by first one -->
-<xsl:variable name="sort1">
- <xsl:if test="string-length($sort-name1) &gt; 0">
-  <xsl:value-of select="concat('.//tc:', $sort-name1, '[1]')"/>
- </xsl:if>
-</xsl:variable>
-<xsl:variable name="sort2">
- <xsl:if test="string-length($sort-name2) &gt; 0">
-  <xsl:value-of select="concat('.//tc:', $sort-name2, '[1]')"/>
- </xsl:if>
-</xsl:variable>
-<xsl:variable name="sort3">
- <xsl:if test="string-length($sort-name3) &gt; 0">
-  <xsl:value-of select="concat('.//tc:', $sort-name3, '[1]')"/>
- </xsl:if>
-</xsl:variable>
 
 <xsl:key name="imagesById" match="tc:image" use="@id"/>
 <xsl:key name="entriesById" match="tc:entry" use="@id"/>
@@ -305,9 +284,6 @@
     <!-- If the entries are not being grouped, it's easy -->
     <xsl:when test="not($group-entries)">
      <xsl:for-each select="tc:entry">
-      <xsl:sort lang="$lang" select="dyn:evaluate($sort1)"/>
-      <xsl:sort lang="$lang" select="dyn:evaluate($sort2)"/>
-      <xsl:sort lang="$lang" select="dyn:evaluate($sort3)"/>
       <tr class="entry{position() mod 2}">
        <xsl:apply-templates select="."/>
       </tr>
@@ -343,12 +319,10 @@
      <!-- first, copy each entry and add a group attribute -->
      <xsl:variable name="listing">
       <xsl:for-each select="tc:entry">
-       <xsl:sort lang="$lang" select="dyn:evaluate($sort1)"/>
-       <xsl:sort lang="$lang" select="dyn:evaluate($sort2)"/>
-       <xsl:sort lang="$lang" select="dyn:evaluate($sort3)"/>
        <xsl:variable name="entry" select="."/>
+       <xsl:variable name="pos" select="position()"/>
        <xsl:for-each select="dyn:evaluate($group-fields)">
-        <tc:entry group="{.}" id="{$entry/@id}"/>
+        <tc:entry group="{.}" id="{$entry/@id}" pos="{$pos}"/>
        </xsl:for-each>
       </xsl:for-each>
      </xsl:variable>
@@ -357,6 +331,7 @@
      <xsl:variable name="sorted">
       <xsl:for-each select="exsl:node-set($listing)/tc:entry">
        <xsl:sort lang="$lang" select="@group"/>
+       <xsl:sort select="@pos"/>
        <!-- don't repeat an entry in the same group -->
        <xsl:if test="not(preceding-sibling::*[@group=current()/@group and @id=current()/@id])">
         <xsl:copy-of select="."/>
@@ -390,9 +365,6 @@
      <!-- don't forget entries in no group -->
      <xsl:if test="$group-fields">
       <xsl:for-each select="dyn:evaluate(concat('tc:entry[not(',$group-fields,')]'))">
-       <xsl:sort lang="$lang" select="dyn:evaluate($sort1)"/>
-       <xsl:sort lang="$lang" select="dyn:evaluate($sort2)"/>
-       <xsl:sort lang="$lang" select="dyn:evaluate($sort3)"/>
        <xsl:if test="position()=1">
         <tr>
          <td class="groupName">

@@ -172,11 +172,16 @@ void HtmlExporterTest::testHtml() {
   exp.setEntries(coll->entries());
   exp.setExportEntryFiles(true);
   exp.setEntryXSLTFile(QStringLiteral("Fancy"));
-  exp.setColumns(QStringList() << QStringLiteral("Title") << QStringLiteral("Gift")
-                               << QStringLiteral("Rating") << QStringLiteral("Front Cover"));
-  exp.setSortTitles({QStringLiteral("Title"), QStringLiteral("Gift"), QStringLiteral("Rating")});
+  exp.setColumns({QStringLiteral("Title"),
+                  QStringLiteral("Gift"),
+                  QStringLiteral("Rating"),
+                  QStringLiteral("Front Cover")});
+  exp.setSortTitles({QStringLiteral("Title"),
+                     QStringLiteral("Gift"),
+                     QStringLiteral("Rating")});
   exp.setPrintGrouped(true);
-  exp.setGroupBy({QStringLiteral("binding"), QStringLiteral("author")});
+  exp.setGroupBy({QStringLiteral("binding"),
+                  QStringLiteral("author")});
   exp.setMaxImageSize(250, 250);
   exp.setURL(QUrl::fromLocalFile(tempDirName + "/testHtml.html"));
 
@@ -263,7 +268,68 @@ void HtmlExporterTest::testHtmlTitle() {
 
   // verify link exists for a collection with no title
   QVERIFY(output.contains(QStringLiteral("href=\"_files/title-1.html\"")));
+}
 
+void HtmlExporterTest::testHtmlSorting() {
+  Tellico::Data::CollPtr coll(new Tellico::Data::BookCollection(true));
+  Tellico::Data::EntryPtr e1(new Tellico::Data::Entry(coll));
+  Tellico::Data::EntryPtr e2(new Tellico::Data::Entry(coll));
+  Tellico::Data::EntryPtr e3(new Tellico::Data::Entry(coll));
+  Tellico::Data::EntryPtr e4(new Tellico::Data::Entry(coll));
+  Tellico::Data::EntryPtr e5(new Tellico::Data::Entry(coll));
+  Tellico::Data::EntryPtr e6(new Tellico::Data::Entry(coll));
+  e1->setField(QStringLiteral("title"), QStringLiteral("title1"));
+  e2->setField(QStringLiteral("title"), QStringLiteral("title10"));
+  e3->setField(QStringLiteral("title"), QStringLiteral("title2"));
+  e4->setField(QStringLiteral("title"), QStringLiteral("title2"));
+  e5->setField(QStringLiteral("title"), QStringLiteral("title20"));
+  e6->setField(QStringLiteral("title"), QStringLiteral("title3"));
+  e3->setField(QStringLiteral("author"), QStringLiteral("aaa10"));
+  e4->setField(QStringLiteral("author"), QStringLiteral("aaa2"));
+  e5->setField(QStringLiteral("author"), QStringLiteral("aaa2"));
+  e6->setField(QStringLiteral("author"), QStringLiteral("aaa2"));
+  coll->addEntries({e1, e2, e3, e6, e5, e4});
+
+  auto groupModel = new Tellico::EntryGroupModel(this);
+  Tellico::ModelManager::self()->setGroupModel(groupModel);
+
+  Tellico::Export::HTMLExporter exporter(coll, QUrl());
+  exporter.setEntries(coll->entries());
+  exporter.setColumns({QStringLiteral("Title"), QStringLiteral("Author")});
+  exporter.setSortTitles({QStringLiteral("Title"), QStringLiteral("Author")});
+
+  const auto output = exporter.text();
+  QVERIFY(!output.isEmpty());
+
+  auto idx = output.indexOf(QStringLiteral("title1<"));
+  QVERIFY(idx > -1);
+  idx = output.indexOf(QStringLiteral("title2<"), idx);
+  QVERIFY(idx > -1);
+  // 10 is after 2
+  idx = output.indexOf(QStringLiteral("title10<"), idx);
+  QVERIFY(idx > -1);
+
+  idx = output.indexOf(QStringLiteral("aaa2"));
+  QVERIFY(idx > -1);
+  // e3 comes after e4 by author
+  idx = output.indexOf(QStringLiteral("aaa10"), idx);
+  QVERIFY(idx > -1);
+
+  exporter.setPrintHeaders(true);
+  exporter.setPrintGrouped(true);
+  exporter.setGroupBy({ QStringLiteral("author") });
+
+  const auto output2 = exporter.text();
+  QVERIFY(!output2.isEmpty());
+  QVERIFY(output != output2);
+
+  idx = output2.indexOf(QStringLiteral("title2<"));
+  QVERIFY(idx > -1);
+  idx = output2.indexOf(QStringLiteral("title3<"), idx);
+  QVERIFY(idx > -1);
+  // 20 is after 3
+  idx = output2.indexOf(QStringLiteral("title20<"), idx);
+  QVERIFY(idx > -1);
 }
 
 void HtmlExporterTest::testReportHtml() {

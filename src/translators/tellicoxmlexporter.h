@@ -28,6 +28,8 @@
 #include "exporter.h"
 #include "../utils/stringset.h"
 
+#include <functional>
+
 namespace Tellico {
   class Filter;
 }
@@ -46,6 +48,8 @@ class TellicoXMLExporter : public Exporter {
 Q_OBJECT
 
 public:
+  using EntryComparator = std::function<bool(const Data::EntryPtr&, const Data::EntryPtr&)>;
+
   TellicoXMLExporter(Data::CollPtr coll, const QUrl& baseUrl);
   ~TellicoXMLExporter();
 
@@ -59,6 +63,9 @@ public:
 
   void setIncludeImages(bool b) { m_includeImages = b; }
   void setIncludeGroups(bool b) { m_includeGroups = b; }
+
+  // An empty comparator preserves the order supplied to setEntries().
+  void setEntryComparator(EntryComparator comparator);
 
   virtual QWidget* widget(QWidget*) override;
   virtual void readOptions(KSharedConfigPtr cfg) override;
@@ -78,13 +85,13 @@ private:
   void exportFilterXML(QDomDocument& doc, QDomElement& parent, FilterPtr filter) const;
   void exportBorrowerXML(QDomDocument& doc, QDomElement& parent, Data::BorrowerPtr borrower) const;
 
-  Data::EntryList sortEntries(const Data::EntryList& entries) const;
   bool version12Needed() const;
 
   // keep track of which images were written, since some entries could have same image
   mutable StringSet m_images;
   bool m_includeImages;
   bool m_includeGroups;
+  EntryComparator m_entryComparator;
 
   QWidget* m_widget;
   QCheckBox* m_checkIncludeImages;
