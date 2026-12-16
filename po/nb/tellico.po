@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nb\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 03:04+0000\n"
+"POT-Creation-Date: 2026-12-16 03:17+0000\n"
 "PO-Revision-Date: 2020-11-13 17:20+0100\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -736,9 +736,9 @@ msgstr "Bibtex-nøkkel"
 #: src/configdialog.cpp:167 src/configdialog.cpp:181 src/configdialog.cpp:198
 #: src/core/tellico_strings.cpp:45 src/fetch/amazonfetcher.cpp:865
 #: src/fetch/bedethequefetcher.cpp:317 src/fetch/bedethequefetcher.cpp:325
-#: src/fetch/colnectfetcher.cpp:401 src/fetch/colnectfetcher.cpp:567
-#: src/fetch/colnectfetcher.cpp:586 src/fetch/colnectfetcher.cpp:624
-#: src/fetch/colnectfetcher.cpp:631 src/fetch/discogsfetcher.cpp:344
+#: src/fetch/colnectfetcher.cpp:407 src/fetch/colnectfetcher.cpp:573
+#: src/fetch/colnectfetcher.cpp:592 src/fetch/colnectfetcher.cpp:630
+#: src/fetch/colnectfetcher.cpp:637 src/fetch/discogsfetcher.cpp:344
 #: src/fetch/discogsfetcher.cpp:349 src/fetch/discogsfetcher.cpp:354
 #: src/fetch/discogsfetcher.cpp:361 src/fetch/discogsfetcher.cpp:368
 #: src/fetch/discogsfetcher.cpp:373 src/fetch/doubanfetcher.cpp:388
@@ -869,8 +869,8 @@ msgstr "Kapittel"
 
 #: src/collections/bibtexcollection.cpp:208
 #: src/collections/bookcollection.cpp:137 src/collections/cardcollection.cpp:78
-#: src/collections/comicbookcollection.cpp:64 src/fetch/colnectfetcher.cpp:400
-#: src/fetch/colnectfetcher.cpp:884
+#: src/collections/comicbookcollection.cpp:64 src/fetch/colnectfetcher.cpp:406
+#: src/fetch/colnectfetcher.cpp:890
 #, kde-format
 msgid "Series"
 msgstr "Serie"
@@ -978,7 +978,7 @@ msgstr ""
 #: src/collections/filecatalog.cpp:54 src/collections/gamecollection.cpp:91
 #: src/collections/stampcollection.cpp:49
 #: src/collections/winecollection.cpp:121 src/entrymatchdialog.cpp:94
-#: src/fetch/colnectfetcher.cpp:408 src/fetch/colnectfetcher.cpp:887
+#: src/fetch/colnectfetcher.cpp:414 src/fetch/colnectfetcher.cpp:893
 #: src/fetch/numistafetcher.cpp:347 src/fetch/numistafetcher.cpp:422
 #: src/fetch/rpggeekfetcher.cpp:63 src/fetchdialog.cpp:249
 #, kde-format
@@ -1312,13 +1312,13 @@ msgstr "PCGS,NGC,ANACS,ICG,ASA,PCI"
 msgid "Grading Service"
 msgstr "Graderingstjeneste"
 
-#: src/collections/coincollection.cpp:132 src/fetch/colnectfetcher.cpp:882
+#: src/collections/coincollection.cpp:132 src/fetch/colnectfetcher.cpp:888
 #: src/fetch/numistafetcher.cpp:424
 #, kde-format
 msgid "Obverse"
 msgstr "Obvers"
 
-#: src/collections/coincollection.cpp:135 src/fetch/colnectfetcher.cpp:883
+#: src/collections/coincollection.cpp:135 src/fetch/colnectfetcher.cpp:889
 #: src/fetch/numistafetcher.cpp:425
 #, kde-format
 msgid "Reverse"
@@ -2491,7 +2491,7 @@ msgstr "&Formater titler og navn"
 msgid "&Print field headers"
 msgstr "Skriv &ut feltoverskrifter"
 
-#: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:572
+#: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:596
 #, kde-format
 msgid "If checked, the field names will be printed as table headers."
 msgstr ""
@@ -2507,7 +2507,7 @@ msgstr "Grupperingsvalg"
 msgid "&Group the entries"
 msgstr "&Grupper innslagene"
 
-#: src/configdialog.cpp:365 src/translators/htmlexporter.cpp:577
+#: src/configdialog.cpp:365 src/translators/htmlexporter.cpp:601
 #, kde-format
 msgid "If checked, the entries will be grouped by the selected field."
 msgstr ""
@@ -2761,10 +2761,10 @@ msgstr ""
 #: src/mainwindow.cpp:1430 src/reportdialog.cpp:424 src/reportdialog.cpp:439
 #: src/translators/bibtexexporter.cpp:65
 #: src/translators/bibtexmlexporter.cpp:51 src/translators/csvexporter.cpp:64
-#: src/translators/gcstarexporter.cpp:63 src/translators/htmlexporter.cpp:102
+#: src/translators/gcstarexporter.cpp:63 src/translators/htmlexporter.cpp:103
 #: src/translators/librarythingimporter.cpp:186
 #: src/translators/onixexporter.cpp:72
-#: src/translators/tellicoxmlexporter.cpp:74
+#: src/translators/tellicoxmlexporter.cpp:73
 #: src/translators/tellicozipexporter.cpp:56
 #: src/translators/xsltexporter.cpp:55 src/translators/xsltexporter.cpp:106
 #: src/translators/xsltimporter.cpp:126
@@ -3278,7 +3278,7 @@ msgid "Access key: "
 msgstr "Tilgangsnøkkel: "
 
 #: src/fetch/abstractbggfetcher.cpp:272 src/fetch/amazonfetcher.cpp:1147
-#: src/fetch/colnectfetcher.cpp:1029 src/fetch/discogsfetcher.cpp:652
+#: src/fetch/colnectfetcher.cpp:1035 src/fetch/discogsfetcher.cpp:652
 #: src/fetch/imdbfetcher.cpp:578 src/fetch/itunesfetcher.cpp:590
 #: src/fetch/mobygamesfetcher.cpp:693 src/fetch/moviemeterfetcher.cpp:320
 #: src/fetch/openlibraryfetcher.cpp:681 src/fetch/thegamesdbfetcher.cpp:645
@@ -3287,7 +3287,7 @@ msgid "&Image size: "
 msgstr "B&ildestørrelse:"
 
 #: src/fetch/abstractbggfetcher.cpp:275 src/fetch/amazonfetcher.cpp:1153
-#: src/fetch/colnectfetcher.cpp:1032 src/fetch/discogsfetcher.cpp:658
+#: src/fetch/colnectfetcher.cpp:1038 src/fetch/discogsfetcher.cpp:658
 #: src/fetch/imdbfetcher.cpp:584 src/fetch/itunesfetcher.cpp:593
 #: src/fetch/mobygamesfetcher.cpp:699 src/fetch/moviemeterfetcher.cpp:326
 #: src/fetch/openlibraryfetcher.cpp:687 src/fetch/thegamesdbfetcher.cpp:651
@@ -3296,7 +3296,7 @@ msgid "No Image"
 msgstr "Ingen bilder"
 
 #: src/fetch/abstractbggfetcher.cpp:276 src/fetch/amazonfetcher.cpp:1150
-#: src/fetch/colnectfetcher.cpp:1033 src/fetch/discogsfetcher.cpp:655
+#: src/fetch/colnectfetcher.cpp:1039 src/fetch/discogsfetcher.cpp:655
 #: src/fetch/imdbfetcher.cpp:581 src/fetch/itunesfetcher.cpp:594
 #: src/fetch/mobygamesfetcher.cpp:696 src/fetch/moviemeterfetcher.cpp:323
 #: src/fetch/openlibraryfetcher.cpp:684 src/fetch/thegamesdbfetcher.cpp:648
@@ -3306,7 +3306,7 @@ msgstr "Lite bilde"
 
 #. i18n("Medium Image"), MediumImage); // no medium right now, either thumbnail (small) or large
 #: src/fetch/abstractbggfetcher.cpp:277 src/fetch/amazonfetcher.cpp:1152
-#: src/fetch/colnectfetcher.cpp:1034 src/fetch/discogsfetcher.cpp:657
+#: src/fetch/colnectfetcher.cpp:1040 src/fetch/discogsfetcher.cpp:657
 #: src/fetch/imdbfetcher.cpp:583 src/fetch/itunesfetcher.cpp:595
 #: src/fetch/mobygamesfetcher.cpp:698 src/fetch/moviemeterfetcher.cpp:325
 #: src/fetch/openlibraryfetcher.cpp:686 src/fetch/thegamesdbfetcher.cpp:650
@@ -3522,7 +3522,7 @@ msgstr "De verdiene må oppgis i innstillingene for datakilde."
 msgid "Results from %1: %2/%3"
 msgstr "Resultater fra %1: %2/%3"
 
-#: src/fetch/amazonfetcher.cpp:635 src/fetch/colnectfetcher.cpp:859
+#: src/fetch/amazonfetcher.cpp:635 src/fetch/colnectfetcher.cpp:865
 #: src/fetch/discogsfetcher.cpp:265 src/fetch/doubanfetcher.cpp:461
 #: src/fetch/filmaffinityfetcher.cpp:433 src/fetch/filmasterfetcher.cpp:148
 #: src/fetch/gaminghistoryfetcher.cpp:306 src/fetch/googlebookfetcher.cpp:206
@@ -3647,42 +3647,42 @@ msgstr "ISBN"
 msgid "BoardGameGeek Link"
 msgstr ""
 
-#: src/fetch/colnectfetcher.cpp:566 src/fetch/colnectfetcher.cpp:880
+#: src/fetch/colnectfetcher.cpp:572 src/fetch/colnectfetcher.cpp:886
 #, kde-format
 msgid "Colnect Link"
 msgstr ""
 
-#: src/fetch/colnectfetcher.cpp:585 src/fetch/colnectfetcher.cpp:886
+#: src/fetch/colnectfetcher.cpp:591 src/fetch/colnectfetcher.cpp:892
 #, kde-format
 msgid "Mintage"
 msgstr ""
 
-#: src/fetch/colnectfetcher.cpp:623 src/fetch/colnectfetcher.cpp:888
+#: src/fetch/colnectfetcher.cpp:629 src/fetch/colnectfetcher.cpp:894
 #, kde-format
 msgctxt "Stanley Gibbons stamp catalog code"
 msgid "Stanley Gibbons"
 msgstr ""
 
-#: src/fetch/colnectfetcher.cpp:630 src/fetch/colnectfetcher.cpp:889
+#: src/fetch/colnectfetcher.cpp:636 src/fetch/colnectfetcher.cpp:895
 #, kde-format
 msgctxt "Michel stamp catalog code"
 msgid "Michel"
 msgstr ""
 
-#: src/fetch/colnectfetcher.cpp:890 src/fetch/giantbombfetcher.cpp:203
+#: src/fetch/colnectfetcher.cpp:896 src/fetch/giantbombfetcher.cpp:203
 #: src/fetch/igdbfetcher.cpp:579 src/fetch/mobygamesfetcher.cpp:659
 #: src/fetch/vgcollectfetcher.cpp:368 src/field.cpp:328
 #, kde-format
 msgid "PEGI Rating"
 msgstr ""
 
-#: src/fetch/colnectfetcher.cpp:1002 src/fetch/filmaffinityfetcher.cpp:491
+#: src/fetch/colnectfetcher.cpp:1008 src/fetch/filmaffinityfetcher.cpp:491
 #: src/fetch/numistafetcher.cpp:447 src/fetch/themoviedbfetcher.cpp:660
 #, kde-format
 msgid "Language: "
 msgstr "Språk: "
 
-#: src/fetch/colnectfetcher.cpp:1039
+#: src/fetch/colnectfetcher.cpp:1045
 #, kde-format
 msgid "Country code: "
 msgstr ""
@@ -4878,7 +4878,7 @@ msgid "Group"
 msgstr "Gruppe"
 
 #: src/groupview.cpp:425 src/mainwindow.cpp:1080 src/mainwindow.cpp:1723
-#: src/mainwindow.cpp:1760 src/translators/htmlexporter.cpp:401
+#: src/mainwindow.cpp:1760 src/translators/htmlexporter.cpp:425
 #, kde-format
 msgid "People"
 msgstr "Personer"
@@ -5217,7 +5217,7 @@ msgid "Tellico Files"
 msgstr ""
 
 #: src/importdialog.cpp:414 src/importdialog.cpp:432 src/importdialog.cpp:461
-#: src/mainwindow.cpp:1247 src/translators/tellicoxmlexporter.cpp:74
+#: src/mainwindow.cpp:1247 src/translators/tellicoxmlexporter.cpp:73
 #, kde-format
 msgid "XML Files"
 msgstr ""
@@ -6628,7 +6628,7 @@ msgstr "Det kan ta flere sekunder å lage noen rapporter for store samlinger."
 msgid "PNG Files"
 msgstr ""
 
-#: src/reportdialog.cpp:437 src/translators/htmlexporter.cpp:102
+#: src/reportdialog.cpp:437 src/translators/htmlexporter.cpp:103
 #, kde-format
 msgid "HTML Files"
 msgstr "HTML-filer"
@@ -7288,32 +7288,32 @@ msgstr "Fargevalg"
 msgid "Goodreads Options"
 msgstr "Goodreads-valg"
 
-#: src/translators/htmlexporter.cpp:406
+#: src/translators/htmlexporter.cpp:430
 #, kde-format
 msgid "(grouped by %1)"
 msgstr "(gruppert på %1)"
 
-#: src/translators/htmlexporter.cpp:568
+#: src/translators/htmlexporter.cpp:592
 #, kde-format
 msgid "HTML Options"
 msgstr "Valg for HTML"
 
-#: src/translators/htmlexporter.cpp:571
+#: src/translators/htmlexporter.cpp:595
 #, kde-format
 msgid "Print field headers"
 msgstr "Skriv ut feltoverskrifter"
 
-#: src/translators/htmlexporter.cpp:576
+#: src/translators/htmlexporter.cpp:600
 #, kde-format
 msgid "Group the entries"
 msgstr "Grupper innslagene"
 
-#: src/translators/htmlexporter.cpp:581
+#: src/translators/htmlexporter.cpp:605
 #, kde-format
 msgid "Export individual entry files"
 msgstr "Eksporter innslag til egne filer"
 
-#: src/translators/htmlexporter.cpp:582
+#: src/translators/htmlexporter.cpp:606
 #, kde-format
 msgid "If checked, individual files will be created for each entry."
 msgstr "Om slått på vil hvert innslag få sin egen fil."
@@ -7420,17 +7420,17 @@ msgstr "Fila er tom."
 msgid "The file contains no collection data."
 msgstr "Fila inneholder ingen samlingsdata.s"
 
-#: src/translators/tellicoxmlexporter.cpp:553
+#: src/translators/tellicoxmlexporter.cpp:563
 #, kde-format
 msgid "Tellico XML Options"
 msgstr "Valg for Tellico XML"
 
-#: src/translators/tellicoxmlexporter.cpp:556
+#: src/translators/tellicoxmlexporter.cpp:566
 #, kde-format
 msgid "Include images in XML document"
 msgstr "Ta med bilder i XML-dokumentet"
 
-#: src/translators/tellicoxmlexporter.cpp:558
+#: src/translators/tellicoxmlexporter.cpp:568
 #, kde-format
 msgid ""
 "If checked, the images in the document will be included in the XML stream as "
@@ -7522,17 +7522,17 @@ msgstr "Totalt:"
 msgid "This template is meant for video collections only."
 msgstr "Denne malen er ment bare for videosamlinger."
 
-#: xslt/report-templates/Loan_View.xsl:205 xslt/tellico2html.xsl:418
+#: xslt/report-templates/Loan_View.xsl:205 xslt/tellico2html.xsl:390
 #, kde-format
 msgid "Generated by Tellico"
 msgstr "Generert av Tellico"
 
-#: xslt/tellico2html.xsl:255
+#: xslt/tellico2html.xsl:234
 #, kde-format
 msgid "Search"
 msgstr "Søk"
 
-#: xslt/tellico2html.xsl:258
+#: xslt/tellico2html.xsl:237
 #, kde-format
 msgid "Clear"
 msgstr "Tøm"

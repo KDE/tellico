@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tellico\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 03:04+0000\n"
+"POT-Creation-Date: 2026-12-16 03:17+0000\n"
 "PO-Revision-Date: 2026-09-28 23:00+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -722,9 +722,9 @@ msgstr "BibTeX 키"
 #: src/configdialog.cpp:167 src/configdialog.cpp:181 src/configdialog.cpp:198
 #: src/core/tellico_strings.cpp:45 src/fetch/amazonfetcher.cpp:865
 #: src/fetch/bedethequefetcher.cpp:317 src/fetch/bedethequefetcher.cpp:325
-#: src/fetch/colnectfetcher.cpp:401 src/fetch/colnectfetcher.cpp:567
-#: src/fetch/colnectfetcher.cpp:586 src/fetch/colnectfetcher.cpp:624
-#: src/fetch/colnectfetcher.cpp:631 src/fetch/discogsfetcher.cpp:344
+#: src/fetch/colnectfetcher.cpp:407 src/fetch/colnectfetcher.cpp:573
+#: src/fetch/colnectfetcher.cpp:592 src/fetch/colnectfetcher.cpp:630
+#: src/fetch/colnectfetcher.cpp:637 src/fetch/discogsfetcher.cpp:344
 #: src/fetch/discogsfetcher.cpp:349 src/fetch/discogsfetcher.cpp:354
 #: src/fetch/discogsfetcher.cpp:361 src/fetch/discogsfetcher.cpp:368
 #: src/fetch/discogsfetcher.cpp:373 src/fetch/doubanfetcher.cpp:388
@@ -855,8 +855,8 @@ msgstr "장"
 
 #: src/collections/bibtexcollection.cpp:208
 #: src/collections/bookcollection.cpp:137 src/collections/cardcollection.cpp:78
-#: src/collections/comicbookcollection.cpp:64 src/fetch/colnectfetcher.cpp:400
-#: src/fetch/colnectfetcher.cpp:884
+#: src/collections/comicbookcollection.cpp:64 src/fetch/colnectfetcher.cpp:406
+#: src/fetch/colnectfetcher.cpp:890
 #, kde-format
 msgid "Series"
 msgstr "시리즈"
@@ -964,7 +964,7 @@ msgstr "최소 연령"
 #: src/collections/filecatalog.cpp:54 src/collections/gamecollection.cpp:91
 #: src/collections/stampcollection.cpp:49
 #: src/collections/winecollection.cpp:121 src/entrymatchdialog.cpp:94
-#: src/fetch/colnectfetcher.cpp:408 src/fetch/colnectfetcher.cpp:887
+#: src/fetch/colnectfetcher.cpp:414 src/fetch/colnectfetcher.cpp:893
 #: src/fetch/numistafetcher.cpp:347 src/fetch/numistafetcher.cpp:422
 #: src/fetch/rpggeekfetcher.cpp:63 src/fetchdialog.cpp:249
 #, kde-format
@@ -1298,13 +1298,13 @@ msgstr "PCGS,NGC,ANACS,ICG,ASA,PCI"
 msgid "Grading Service"
 msgstr "등급 서비스"
 
-#: src/collections/coincollection.cpp:132 src/fetch/colnectfetcher.cpp:882
+#: src/collections/coincollection.cpp:132 src/fetch/colnectfetcher.cpp:888
 #: src/fetch/numistafetcher.cpp:424
 #, kde-format
 msgid "Obverse"
 msgstr "앞면"
 
-#: src/collections/coincollection.cpp:135 src/fetch/colnectfetcher.cpp:883
+#: src/collections/coincollection.cpp:135 src/fetch/colnectfetcher.cpp:889
 #: src/fetch/numistafetcher.cpp:425
 #, kde-format
 msgid "Reverse"
@@ -2471,7 +2471,7 @@ msgstr "제목 및 이름 형식(&F)"
 msgid "&Print field headers"
 msgstr "필드 머리글 인쇄(&P)"
 
-#: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:572
+#: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:596
 #, kde-format
 msgid "If checked, the field names will be printed as table headers."
 msgstr "이 옵션을 선택하면 필드 이름을 표 머리글로 인쇄합니다."
@@ -2486,7 +2486,7 @@ msgstr "그룹화 옵션"
 msgid "&Group the entries"
 msgstr "항목 그룹화(&G)"
 
-#: src/configdialog.cpp:365 src/translators/htmlexporter.cpp:577
+#: src/configdialog.cpp:365 src/translators/htmlexporter.cpp:601
 #, kde-format
 msgid "If checked, the entries will be grouped by the selected field."
 msgstr "이 옵션을 선택하면 항목이 선택한 필드별로 그룹화됩니다."
@@ -2734,10 +2734,10 @@ msgstr "템플릿 패키지"
 #: src/mainwindow.cpp:1430 src/reportdialog.cpp:424 src/reportdialog.cpp:439
 #: src/translators/bibtexexporter.cpp:65
 #: src/translators/bibtexmlexporter.cpp:51 src/translators/csvexporter.cpp:64
-#: src/translators/gcstarexporter.cpp:63 src/translators/htmlexporter.cpp:102
+#: src/translators/gcstarexporter.cpp:63 src/translators/htmlexporter.cpp:103
 #: src/translators/librarythingimporter.cpp:186
 #: src/translators/onixexporter.cpp:72
-#: src/translators/tellicoxmlexporter.cpp:74
+#: src/translators/tellicoxmlexporter.cpp:73
 #: src/translators/tellicozipexporter.cpp:56
 #: src/translators/xsltexporter.cpp:55 src/translators/xsltexporter.cpp:106
 #: src/translators/xsltimporter.cpp:126
@@ -3249,7 +3249,7 @@ msgid "Access key: "
 msgstr "액세스 키: "
 
 #: src/fetch/abstractbggfetcher.cpp:272 src/fetch/amazonfetcher.cpp:1147
-#: src/fetch/colnectfetcher.cpp:1029 src/fetch/discogsfetcher.cpp:652
+#: src/fetch/colnectfetcher.cpp:1035 src/fetch/discogsfetcher.cpp:652
 #: src/fetch/imdbfetcher.cpp:578 src/fetch/itunesfetcher.cpp:590
 #: src/fetch/mobygamesfetcher.cpp:693 src/fetch/moviemeterfetcher.cpp:320
 #: src/fetch/openlibraryfetcher.cpp:681 src/fetch/thegamesdbfetcher.cpp:645
@@ -3258,7 +3258,7 @@ msgid "&Image size: "
 msgstr "이미지 크기(&I): "
 
 #: src/fetch/abstractbggfetcher.cpp:275 src/fetch/amazonfetcher.cpp:1153
-#: src/fetch/colnectfetcher.cpp:1032 src/fetch/discogsfetcher.cpp:658
+#: src/fetch/colnectfetcher.cpp:1038 src/fetch/discogsfetcher.cpp:658
 #: src/fetch/imdbfetcher.cpp:584 src/fetch/itunesfetcher.cpp:593
 #: src/fetch/mobygamesfetcher.cpp:699 src/fetch/moviemeterfetcher.cpp:326
 #: src/fetch/openlibraryfetcher.cpp:687 src/fetch/thegamesdbfetcher.cpp:651
@@ -3267,7 +3267,7 @@ msgid "No Image"
 msgstr "이미지 없음"
 
 #: src/fetch/abstractbggfetcher.cpp:276 src/fetch/amazonfetcher.cpp:1150
-#: src/fetch/colnectfetcher.cpp:1033 src/fetch/discogsfetcher.cpp:655
+#: src/fetch/colnectfetcher.cpp:1039 src/fetch/discogsfetcher.cpp:655
 #: src/fetch/imdbfetcher.cpp:581 src/fetch/itunesfetcher.cpp:594
 #: src/fetch/mobygamesfetcher.cpp:696 src/fetch/moviemeterfetcher.cpp:323
 #: src/fetch/openlibraryfetcher.cpp:684 src/fetch/thegamesdbfetcher.cpp:648
@@ -3277,7 +3277,7 @@ msgstr "작은 이미지"
 
 #. i18n("Medium Image"), MediumImage); // no medium right now, either thumbnail (small) or large
 #: src/fetch/abstractbggfetcher.cpp:277 src/fetch/amazonfetcher.cpp:1152
-#: src/fetch/colnectfetcher.cpp:1034 src/fetch/discogsfetcher.cpp:657
+#: src/fetch/colnectfetcher.cpp:1040 src/fetch/discogsfetcher.cpp:657
 #: src/fetch/imdbfetcher.cpp:583 src/fetch/itunesfetcher.cpp:595
 #: src/fetch/mobygamesfetcher.cpp:698 src/fetch/moviemeterfetcher.cpp:325
 #: src/fetch/openlibraryfetcher.cpp:686 src/fetch/thegamesdbfetcher.cpp:650
@@ -3492,7 +3492,7 @@ msgstr "이 값은 데이터 원본 설정에 입력해야 합니다."
 msgid "Results from %1: %2/%3"
 msgstr "%1의 결과: %2/%3"
 
-#: src/fetch/amazonfetcher.cpp:635 src/fetch/colnectfetcher.cpp:859
+#: src/fetch/amazonfetcher.cpp:635 src/fetch/colnectfetcher.cpp:865
 #: src/fetch/discogsfetcher.cpp:265 src/fetch/doubanfetcher.cpp:461
 #: src/fetch/filmaffinityfetcher.cpp:433 src/fetch/filmasterfetcher.cpp:148
 #: src/fetch/gaminghistoryfetcher.cpp:306 src/fetch/googlebookfetcher.cpp:206
@@ -3617,42 +3617,42 @@ msgstr "ISBN#"
 msgid "BoardGameGeek Link"
 msgstr "BoardGameGeek 링크"
 
-#: src/fetch/colnectfetcher.cpp:566 src/fetch/colnectfetcher.cpp:880
+#: src/fetch/colnectfetcher.cpp:572 src/fetch/colnectfetcher.cpp:886
 #, kde-format
 msgid "Colnect Link"
 msgstr "Colnect 링크"
 
-#: src/fetch/colnectfetcher.cpp:585 src/fetch/colnectfetcher.cpp:886
+#: src/fetch/colnectfetcher.cpp:591 src/fetch/colnectfetcher.cpp:892
 #, kde-format
 msgid "Mintage"
 msgstr "주조"
 
-#: src/fetch/colnectfetcher.cpp:623 src/fetch/colnectfetcher.cpp:888
+#: src/fetch/colnectfetcher.cpp:629 src/fetch/colnectfetcher.cpp:894
 #, kde-format
 msgctxt "Stanley Gibbons stamp catalog code"
 msgid "Stanley Gibbons"
 msgstr "Stanley Gibbons"
 
-#: src/fetch/colnectfetcher.cpp:630 src/fetch/colnectfetcher.cpp:889
+#: src/fetch/colnectfetcher.cpp:636 src/fetch/colnectfetcher.cpp:895
 #, kde-format
 msgctxt "Michel stamp catalog code"
 msgid "Michel"
 msgstr "Michel"
 
-#: src/fetch/colnectfetcher.cpp:890 src/fetch/giantbombfetcher.cpp:203
+#: src/fetch/colnectfetcher.cpp:896 src/fetch/giantbombfetcher.cpp:203
 #: src/fetch/igdbfetcher.cpp:579 src/fetch/mobygamesfetcher.cpp:659
 #: src/fetch/vgcollectfetcher.cpp:368 src/field.cpp:328
 #, kde-format
 msgid "PEGI Rating"
 msgstr "PEGI 등급"
 
-#: src/fetch/colnectfetcher.cpp:1002 src/fetch/filmaffinityfetcher.cpp:491
+#: src/fetch/colnectfetcher.cpp:1008 src/fetch/filmaffinityfetcher.cpp:491
 #: src/fetch/numistafetcher.cpp:447 src/fetch/themoviedbfetcher.cpp:660
 #, kde-format
 msgid "Language: "
 msgstr "언어: "
 
-#: src/fetch/colnectfetcher.cpp:1039
+#: src/fetch/colnectfetcher.cpp:1045
 #, kde-format
 msgid "Country code: "
 msgstr "국가 코드: "
@@ -4834,7 +4834,7 @@ msgid "Group"
 msgstr "그룹"
 
 #: src/groupview.cpp:425 src/mainwindow.cpp:1080 src/mainwindow.cpp:1723
-#: src/mainwindow.cpp:1760 src/translators/htmlexporter.cpp:401
+#: src/mainwindow.cpp:1760 src/translators/htmlexporter.cpp:425
 #, kde-format
 msgid "People"
 msgstr "사람"
@@ -5167,7 +5167,7 @@ msgid "Tellico Files"
 msgstr "Tellico 파일"
 
 #: src/importdialog.cpp:414 src/importdialog.cpp:432 src/importdialog.cpp:461
-#: src/mainwindow.cpp:1247 src/translators/tellicoxmlexporter.cpp:74
+#: src/mainwindow.cpp:1247 src/translators/tellicoxmlexporter.cpp:73
 #, kde-format
 msgid "XML Files"
 msgstr "XML 파일"
@@ -6569,7 +6569,7 @@ msgstr "일부 보고서는 대규모 소장품을 생성하는데 몇 초 정�
 msgid "PNG Files"
 msgstr "PNG 파일"
 
-#: src/reportdialog.cpp:437 src/translators/htmlexporter.cpp:102
+#: src/reportdialog.cpp:437 src/translators/htmlexporter.cpp:103
 #, kde-format
 msgid "HTML Files"
 msgstr "HTML 파일"
@@ -7215,32 +7215,32 @@ msgstr "GCstar 옵션"
 msgid "Goodreads Options"
 msgstr "Goodreads 옵션"
 
-#: src/translators/htmlexporter.cpp:406
+#: src/translators/htmlexporter.cpp:430
 #, kde-format
 msgid "(grouped by %1)"
 msgstr "(%1(으)로 그룹화)"
 
-#: src/translators/htmlexporter.cpp:568
+#: src/translators/htmlexporter.cpp:592
 #, kde-format
 msgid "HTML Options"
 msgstr "HTML 옵션"
 
-#: src/translators/htmlexporter.cpp:571
+#: src/translators/htmlexporter.cpp:595
 #, kde-format
 msgid "Print field headers"
 msgstr "필드 머리글 인쇄"
 
-#: src/translators/htmlexporter.cpp:576
+#: src/translators/htmlexporter.cpp:600
 #, kde-format
 msgid "Group the entries"
 msgstr "항목 그룹화"
 
-#: src/translators/htmlexporter.cpp:581
+#: src/translators/htmlexporter.cpp:605
 #, kde-format
 msgid "Export individual entry files"
 msgstr "개별 항목 파일 내보내기"
 
-#: src/translators/htmlexporter.cpp:582
+#: src/translators/htmlexporter.cpp:606
 #, kde-format
 msgid "If checked, individual files will be created for each entry."
 msgstr "이 옵션을 선택하면 각 항목을 개별 파일로 내보냅니다."
@@ -7347,17 +7347,17 @@ msgstr "파일이 비어 있습니다."
 msgid "The file contains no collection data."
 msgstr "파일에 수집 데이터가 없습니다."
 
-#: src/translators/tellicoxmlexporter.cpp:553
+#: src/translators/tellicoxmlexporter.cpp:563
 #, kde-format
 msgid "Tellico XML Options"
 msgstr "Tellico XML 옵션"
 
-#: src/translators/tellicoxmlexporter.cpp:556
+#: src/translators/tellicoxmlexporter.cpp:566
 #, kde-format
 msgid "Include images in XML document"
 msgstr "XML 문서에 이미지 포함"
 
-#: src/translators/tellicoxmlexporter.cpp:558
+#: src/translators/tellicoxmlexporter.cpp:568
 #, kde-format
 msgid ""
 "If checked, the images in the document will be included in the XML stream as "
@@ -7449,17 +7449,17 @@ msgstr "전체:"
 msgid "This template is meant for video collections only."
 msgstr "이 템플릿은 동영상 소장품 전용입니다."
 
-#: xslt/report-templates/Loan_View.xsl:205 xslt/tellico2html.xsl:418
+#: xslt/report-templates/Loan_View.xsl:205 xslt/tellico2html.xsl:390
 #, kde-format
 msgid "Generated by Tellico"
 msgstr "Tellico에서 생성됨"
 
-#: xslt/tellico2html.xsl:255
+#: xslt/tellico2html.xsl:234
 #, kde-format
 msgid "Search"
 msgstr "검색"
 
-#: xslt/tellico2html.xsl:258
+#: xslt/tellico2html.xsl:237
 #, kde-format
 msgid "Clear"
 msgstr "지우기"
