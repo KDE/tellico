@@ -590,11 +590,11 @@ void TellicoModelTest::testSelectionModelFilter() {
   entryModel.setFields(coll->fields());
   entryModel.setEntries(Tellico::Data::EntryList() << entry);
 
-  Tellico::FilterRule rule(QStringLiteral("title"),
-                           QStringLiteral("Filtered"),
-                           Tellico::FilterRule::FuncEquals);
-  Tellico::Filter filter(Tellico::Filter::MatchAny);
-  filter.append(rule);
+  Tellico::FilterRule* rule = new Tellico::FilterRule(QStringLiteral("title"),
+                                                      QStringLiteral("Filtered"),
+                                                      Tellico::FilterRule::FuncEquals);
+  Tellico::FilterPtr filter(new Tellico::Filter(Tellico::Filter::MatchAny));
+  filter->append(rule);
   filterModel.addFilter(filter);
   filterModel.invalidate(filterModel.index(0, 0));
   const QModelIndex filterIndex = filterModel.index(0, 0);
