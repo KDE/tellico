@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 03:17+0000\n"
+"POT-Creation-Date: 2026-12-18 03:25+0000\n"
 "PO-Revision-Date: 2026-09-21 11:36+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -4870,13 +4870,13 @@ msgstr "Nomine de filtro:"
 msgid "&Save Filter"
 msgstr "&Salveguarda filtro"
 
-#: src/filterview.cpp:190 src/mainwindow.cpp:543 src/mainwindow.cpp:739
+#: src/filterview.cpp:193 src/mainwindow.cpp:543 src/mainwindow.cpp:739
 #: src/mainwindow.cpp:757
 #, kde-format
 msgid "Filter"
 msgstr "Filtro"
 
-#: src/filterview.cpp:192
+#: src/filterview.cpp:195
 #, kde-format
 msgid "Filter (Sort by Count)"
 msgstr "Filtra (Ordina per computo)"

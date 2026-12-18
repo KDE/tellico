@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tellico\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 03:17+0000\n"
+"POT-Creation-Date: 2026-12-18 03:25+0000\n"
 "PO-Revision-Date: 2026-11-25 16:53+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -4876,13 +4876,13 @@ msgstr "Nom del filtre:"
 msgid "&Save Filter"
 msgstr "De&sa el filtre"
 
-#: src/filterview.cpp:190 src/mainwindow.cpp:543 src/mainwindow.cpp:739
+#: src/filterview.cpp:193 src/mainwindow.cpp:543 src/mainwindow.cpp:739
 #: src/mainwindow.cpp:757
 #, kde-format
 msgid "Filter"
 msgstr "Filtra"
 
-#: src/filterview.cpp:192
+#: src/filterview.cpp:195
 #, kde-format
 msgid "Filter (Sort by Count)"
 msgstr "Filtra (ordena per comptador)"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tellico 1.2\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 03:17+0000\n"
+"POT-Creation-Date: 2026-12-18 03:25+0000\n"
 "PO-Revision-Date: 2025-10-05 00:41+0100\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -4754,13 +4754,13 @@ msgstr "Șterge carte"
 msgid "&Save Filter"
 msgstr "Deschide fișier..."
 
-#: src/filterview.cpp:190 src/mainwindow.cpp:543 src/mainwindow.cpp:739
+#: src/filterview.cpp:193 src/mainwindow.cpp:543 src/mainwindow.cpp:739
 #: src/mainwindow.cpp:757
 #, fuzzy, kde-format
 msgid "Filter"
 msgstr "Șterge carte"
 
-#: src/filterview.cpp:192
+#: src/filterview.cpp:195
 #, kde-format
 msgid "Filter (Sort by Count)"
 msgstr ""
