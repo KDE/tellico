@@ -1,3 +1,7 @@
+2026-12-19 Alessandro Chitarrini
+
+	* Keep the selected filter when selecting an entry in another view (Bug 529773).
+
 2026-12-15  Robby Stephenson  <robby@periapsis.org>
 
 	* Updated to use natural sorting for HTML export.
