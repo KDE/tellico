@@ -64,16 +64,17 @@ std::unique_ptr<Tellico::StringComparison> Tellico::StringComparison::create(Dat
     // allow LCC comparison if LCC property is set, or if the name is lcc
     comp = new LCCComparison();
   } else {
-    comp = new StringValueComparison();
+    comp = new StringComparison();
   }
   return std::unique_ptr<StringComparison>(comp);
 }
 
-Tellico::StringValueComparison::StringValueComparison() : StringComparison() {
+Tellico::StringComparison::StringComparison() {
   m_collator.setNumericMode(true);
 }
 
-int Tellico::StringValueComparison::compare(const QString& str1_, const QString& str2_) {
+int Tellico::StringComparison::compare(const QString& str1_, const QString& str2_) {
+  // use natural sort, bug 529991
   const int ret = m_collator.compare(str1_, str2_);
   return ret > 0 ? 1 : (ret < 0 ? -1 : 0);
 }
@@ -90,7 +91,6 @@ int Tellico::BoolComparison::compare(const QString& str1_, const QString& str2_)
 }
 
 Tellico::TitleComparison::TitleComparison() : StringComparison() {
-  m_collator.setNumericMode(true);
 }
 
 int Tellico::TitleComparison::compare(const QString& str1_, const QString& str2_) {
@@ -98,9 +98,7 @@ int Tellico::TitleComparison::compare(const QString& str1_, const QString& str2_
   // additionally, we want lower case for the comparison
   const QString title1 = FieldFormat::sortKeyTitle(str1_.toLower());
   const QString title2 = FieldFormat::sortKeyTitle(str2_.toLower());
-  // use natural sort, bug 529991
-  const int ret = m_collator.compare(title1, title2);
-  return ret > 0 ? 1 : (ret < 0 ? -1 : 0);
+  return StringComparison::compare(title1, title2);
 }
 
 Tellico::NumberComparison::NumberComparison() : StringComparison() {
