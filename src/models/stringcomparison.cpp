@@ -64,16 +64,18 @@ std::unique_ptr<Tellico::StringComparison> Tellico::StringComparison::create(Dat
     // allow LCC comparison if LCC property is set, or if the name is lcc
     comp = new LCCComparison();
   } else {
-    comp = new StringComparison();
+    comp = new StringValueComparison();
   }
   return std::unique_ptr<StringComparison>(comp);
 }
 
-Tellico::StringComparison::StringComparison() {
+Tellico::StringValueComparison::StringValueComparison() : StringComparison() {
+  m_collator.setNumericMode(true);
 }
 
-int Tellico::StringComparison::compare(const QString& str1_, const QString& str2_) {
-  return str1_.localeAwareCompare(str2_);
+int Tellico::StringValueComparison::compare(const QString& str1_, const QString& str2_) {
+  const int ret = m_collator.compare(str1_, str2_);
+  return ret > 0 ? 1 : (ret < 0 ? -1 : 0);
 }
 
 Tellico::BoolComparison::BoolComparison() : StringComparison() {
@@ -93,10 +95,9 @@ Tellico::TitleComparison::TitleComparison() : StringComparison() {
 
 int Tellico::TitleComparison::compare(const QString& str1_, const QString& str2_) {
   // sortKeyTitle compares against the article list (which is already in lower-case)
-  // additionally, we want lower case for localeAwareCompare
+  // additionally, we want lower case for the comparison
   const QString title1 = FieldFormat::sortKeyTitle(str1_.toLower());
   const QString title2 = FieldFormat::sortKeyTitle(str2_.toLower());
-//  const int ret = title1.localeAwareCompare(title2);
   // use natural sort, bug 529991
   const int ret = m_collator.compare(title1, title2);
   return ret > 0 ? 1 : (ret < 0 ? -1 : 0);
