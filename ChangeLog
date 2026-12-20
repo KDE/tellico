@@ -1,5 +1,6 @@
 2026-12-20  Robby Stephenson  <robby@periapsis.org>
 
+	* Released Tellico 4.3.2.
 	* Fixed printing output to use same sorting as list view (Bug 530607).
 
 2026-12-19  Alessandro Chitarrini
