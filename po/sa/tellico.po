@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tellico\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:04+0000\n"
+"POT-Creation-Date: 2026-12-20 01:02+0000\n"
 "PO-Revision-Date: 2024-12-25 19:40+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -2477,7 +2477,7 @@ msgstr "&शीर्षकाणि नामानि च प्रारू�
 msgid "&Print field headers"
 msgstr "&क्षेत्रशीर्षकाणि मुद्रयन्तु"
 
-#: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:572
+#: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:596
 #, kde-format
 msgid "If checked, the field names will be printed as table headers."
 msgstr "यदि चेक् कृतं तर्हि क्षेत्रनामानि सारणीशीर्षकरूपेण मुद्रितानि भविष्यन्ति ।"
@@ -2492,7 +2492,7 @@ msgstr "समूहीकरणविकल्पाः"
 msgid "&Group the entries"
 msgstr "&प्रविष्टीनां समूहीकरणं कुर्वन्तु"
 
-#: src/configdialog.cpp:365 src/translators/htmlexporter.cpp:577
+#: src/configdialog.cpp:365 src/translators/htmlexporter.cpp:601
 #, kde-format
 msgid "If checked, the entries will be grouped by the selected field."
 msgstr "यदि चेक् कृतं तर्हि प्रविष्टयः चयनितक्षेत्रेण समूहीकृताः भविष्यन्ति ।"
@@ -2740,10 +2740,10 @@ msgstr "टेम्पलेट संकुल"
 #: src/mainwindow.cpp:1430 src/reportdialog.cpp:424 src/reportdialog.cpp:439
 #: src/translators/bibtexexporter.cpp:65
 #: src/translators/bibtexmlexporter.cpp:51 src/translators/csvexporter.cpp:64
-#: src/translators/gcstarexporter.cpp:63 src/translators/htmlexporter.cpp:102
+#: src/translators/gcstarexporter.cpp:63 src/translators/htmlexporter.cpp:103
 #: src/translators/librarythingimporter.cpp:186
 #: src/translators/onixexporter.cpp:72
-#: src/translators/tellicoxmlexporter.cpp:75
+#: src/translators/tellicoxmlexporter.cpp:74
 #: src/translators/tellicozipexporter.cpp:56
 #: src/translators/xsltexporter.cpp:55 src/translators/xsltexporter.cpp:106
 #: src/translators/xsltimporter.cpp:126
@@ -4864,7 +4864,7 @@ msgid "Group"
 msgstr "समूह"
 
 #: src/groupview.cpp:426 src/mainwindow.cpp:1080 src/mainwindow.cpp:1723
-#: src/mainwindow.cpp:1760 src/translators/htmlexporter.cpp:401
+#: src/mainwindow.cpp:1760 src/translators/htmlexporter.cpp:425
 #, kde-format
 msgid "People"
 msgstr "जनाः"
@@ -5201,7 +5201,7 @@ msgid "Tellico Files"
 msgstr "टेलिको फाइल्स"
 
 #: src/importdialog.cpp:414 src/importdialog.cpp:432 src/importdialog.cpp:461
-#: src/mainwindow.cpp:1247 src/translators/tellicoxmlexporter.cpp:75
+#: src/mainwindow.cpp:1247 src/translators/tellicoxmlexporter.cpp:74
 #, kde-format
 msgid "XML Files"
 msgstr "XML सञ्चिकाः"
@@ -6611,7 +6611,7 @@ msgstr "केचन प्रतिवेदनानि बृहत्सङ�
 msgid "PNG Files"
 msgstr "PNG सञ्चिकाः"
 
-#: src/reportdialog.cpp:437 src/translators/htmlexporter.cpp:102
+#: src/reportdialog.cpp:437 src/translators/htmlexporter.cpp:103
 #, kde-format
 msgid "HTML Files"
 msgstr "HTML सञ्चिकाः"
@@ -7268,32 +7268,32 @@ msgstr "वर्णविकल्पाः"
 msgid "Goodreads Options"
 msgstr "Goodreads विकल्पाः"
 
-#: src/translators/htmlexporter.cpp:406
+#: src/translators/htmlexporter.cpp:430
 #, kde-format
 msgid "(grouped by %1)"
 msgstr "(%1 द्वारा समूहीकृतम्)"
 
-#: src/translators/htmlexporter.cpp:568
+#: src/translators/htmlexporter.cpp:592
 #, kde-format
 msgid "HTML Options"
 msgstr "HTML विकल्पाः"
 
-#: src/translators/htmlexporter.cpp:571
+#: src/translators/htmlexporter.cpp:595
 #, kde-format
 msgid "Print field headers"
 msgstr "क्षेत्रशीर्षकाणि मुद्रयन्तु"
 
-#: src/translators/htmlexporter.cpp:576
+#: src/translators/htmlexporter.cpp:600
 #, kde-format
 msgid "Group the entries"
 msgstr "प्रविष्टीनां समूहीकरणं कुर्वन्तु"
 
-#: src/translators/htmlexporter.cpp:581
+#: src/translators/htmlexporter.cpp:605
 #, kde-format
 msgid "Export individual entry files"
 msgstr "व्यक्तिगतप्रविष्टिसञ्चिकाः निर्यातयन्तु"
 
-#: src/translators/htmlexporter.cpp:582
+#: src/translators/htmlexporter.cpp:606
 #, kde-format
 msgid "If checked, individual files will be created for each entry."
 msgstr ""
@@ -7403,17 +7403,17 @@ msgstr "सञ्चिका रिक्तम् अस्ति ।"
 msgid "The file contains no collection data."
 msgstr "सञ्चिकायां संग्रहदत्तांशः नास्ति ।"
 
-#: src/translators/tellicoxmlexporter.cpp:555
+#: src/translators/tellicoxmlexporter.cpp:565
 #, kde-format
 msgid "Tellico XML Options"
 msgstr "Tellico XML विकल्पाः"
 
-#: src/translators/tellicoxmlexporter.cpp:558
+#: src/translators/tellicoxmlexporter.cpp:568
 #, kde-format
 msgid "Include images in XML document"
 msgstr "XML दस्तावेजे चित्राणि समाविष्टानि कुर्वन्तु"
 
-#: src/translators/tellicoxmlexporter.cpp:560
+#: src/translators/tellicoxmlexporter.cpp:570
 #, kde-format
 msgid ""
 "If checked, the images in the document will be included in the XML stream as "
@@ -7505,17 +7505,17 @@ msgstr "कुल:"
 msgid "This template is meant for video collections only."
 msgstr "इदं टेम्पलेट् केवलं विडियो संग्रहाणां कृते एव अभिप्रेतम् अस्ति ।"
 
-#: xslt/report-templates/Loan_View.xsl:205 xslt/tellico2html.xsl:418
+#: xslt/report-templates/Loan_View.xsl:205 xslt/tellico2html.xsl:390
 #, kde-format
 msgid "Generated by Tellico"
 msgstr "टेलिको इत्यनेन उत्पन्नम्"
 
-#: xslt/tellico2html.xsl:255
+#: xslt/tellico2html.xsl:234
 #, kde-format
 msgid "Search"
 msgstr "अन्वेषण"
 
-#: xslt/tellico2html.xsl:258
+#: xslt/tellico2html.xsl:237
 #, kde-format
 msgid "Clear"
 msgstr "स्पष्टः"

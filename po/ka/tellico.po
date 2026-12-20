@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tellico\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:04+0000\n"
+"POT-Creation-Date: 2026-12-20 01:02+0000\n"
 "PO-Revision-Date: 2026-09-20 03:37+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -2490,7 +2490,7 @@ msgstr "&ფორმატის სათაურები და სახ�
 msgid "&Print field headers"
 msgstr "ველის მნიშვნელობების დაბეჭდვა"
 
-#: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:572
+#: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:596
 #, kde-format
 msgid "If checked, the field names will be printed as table headers."
 msgstr ".თუ ჩართულია, ველის სახელები ცხრილის თავსართებად დაიბეჭდება."
@@ -2505,7 +2505,7 @@ msgstr "დაჯგუფების პარამეტრები"
 msgid "&Group the entries"
 msgstr "&ჩანაწერების დაჯგუფება"
 
-#: src/configdialog.cpp:365 src/translators/htmlexporter.cpp:577
+#: src/configdialog.cpp:365 src/translators/htmlexporter.cpp:601
 #, kde-format
 msgid "If checked, the entries will be grouped by the selected field."
 msgstr "თუ ჩართულია, ჩანაწერები მოცემული ველის მიხედვით დაჯგუფდება."
@@ -2757,10 +2757,10 @@ msgstr "ნიმუშების პაკეტები"
 #: src/mainwindow.cpp:1430 src/reportdialog.cpp:424 src/reportdialog.cpp:439
 #: src/translators/bibtexexporter.cpp:65
 #: src/translators/bibtexmlexporter.cpp:51 src/translators/csvexporter.cpp:64
-#: src/translators/gcstarexporter.cpp:63 src/translators/htmlexporter.cpp:102
+#: src/translators/gcstarexporter.cpp:63 src/translators/htmlexporter.cpp:103
 #: src/translators/librarythingimporter.cpp:186
 #: src/translators/onixexporter.cpp:72
-#: src/translators/tellicoxmlexporter.cpp:75
+#: src/translators/tellicoxmlexporter.cpp:74
 #: src/translators/tellicozipexporter.cpp:56
 #: src/translators/xsltexporter.cpp:55 src/translators/xsltexporter.cpp:106
 #: src/translators/xsltimporter.cpp:126
@@ -4875,7 +4875,7 @@ msgid "Group"
 msgstr "ჯგუფი"
 
 #: src/groupview.cpp:426 src/mainwindow.cpp:1080 src/mainwindow.cpp:1723
-#: src/mainwindow.cpp:1760 src/translators/htmlexporter.cpp:401
+#: src/mainwindow.cpp:1760 src/translators/htmlexporter.cpp:425
 #, kde-format
 msgid "People"
 msgstr "ხალხი"
@@ -5210,7 +5210,7 @@ msgid "Tellico Files"
 msgstr "Tellico ფაილები"
 
 #: src/importdialog.cpp:414 src/importdialog.cpp:432 src/importdialog.cpp:461
-#: src/mainwindow.cpp:1247 src/translators/tellicoxmlexporter.cpp:75
+#: src/mainwindow.cpp:1247 src/translators/tellicoxmlexporter.cpp:74
 #, kde-format
 msgid "XML Files"
 msgstr "XML ფაილები"
@@ -6623,7 +6623,7 @@ msgstr ""
 msgid "PNG Files"
 msgstr "PNG ფაილები"
 
-#: src/reportdialog.cpp:437 src/translators/htmlexporter.cpp:102
+#: src/reportdialog.cpp:437 src/translators/htmlexporter.cpp:103
 #, kde-format
 msgid "HTML Files"
 msgstr "HTML ფაილები"
@@ -7285,32 +7285,32 @@ msgstr "GCstar-ის მორგება"
 msgid "Goodreads Options"
 msgstr "Goodreads-ის მორგება"
 
-#: src/translators/htmlexporter.cpp:406
+#: src/translators/htmlexporter.cpp:430
 #, kde-format
 msgid "(grouped by %1)"
 msgstr "(დაჯგუფებულია %1-ით)"
 
-#: src/translators/htmlexporter.cpp:568
+#: src/translators/htmlexporter.cpp:592
 #, kde-format
 msgid "HTML Options"
 msgstr "HTML"
 
-#: src/translators/htmlexporter.cpp:571
+#: src/translators/htmlexporter.cpp:595
 #, kde-format
 msgid "Print field headers"
 msgstr "ველის თავსართების დაბეჭდვა"
 
-#: src/translators/htmlexporter.cpp:576
+#: src/translators/htmlexporter.cpp:600
 #, kde-format
 msgid "Group the entries"
 msgstr "ჩანაწერების დაჯგუფება"
 
-#: src/translators/htmlexporter.cpp:581
+#: src/translators/htmlexporter.cpp:605
 #, kde-format
 msgid "Export individual entry files"
 msgstr "ჩანაწერის ფაილების ცალ-ცალკე გატანა"
 
-#: src/translators/htmlexporter.cpp:582
+#: src/translators/htmlexporter.cpp:606
 #, kde-format
 msgid "If checked, individual files will be created for each entry."
 msgstr "თუ ჩართულია, თითოეული ჩანაწერისთვის ცალკე ფაილები შეიქმნება."
@@ -7418,17 +7418,17 @@ msgstr "ფაილი ცარიელია."
 msgid "The file contains no collection data."
 msgstr "ეს ფაილი კოლექციის მონაცემებს არ შეიცავს."
 
-#: src/translators/tellicoxmlexporter.cpp:555
+#: src/translators/tellicoxmlexporter.cpp:565
 #, kde-format
 msgid "Tellico XML Options"
 msgstr "Tellico XML -ის მორგება"
 
-#: src/translators/tellicoxmlexporter.cpp:558
+#: src/translators/tellicoxmlexporter.cpp:568
 #, kde-format
 msgid "Include images in XML document"
 msgstr "XML დოკუმენტში გამოსახულებებიც ჩაისმება"
 
-#: src/translators/tellicoxmlexporter.cpp:560
+#: src/translators/tellicoxmlexporter.cpp:570
 #, kde-format
 msgid ""
 "If checked, the images in the document will be included in the XML stream as "
@@ -7520,17 +7520,17 @@ msgstr "ჯამი:"
 msgid "This template is meant for video collections only."
 msgstr "ეს შაბლონი მხოლოდ ვიდეოს კოლექციებისთვისაა განკუთვნილი."
 
-#: xslt/report-templates/Loan_View.xsl:205 xslt/tellico2html.xsl:418
+#: xslt/report-templates/Loan_View.xsl:205 xslt/tellico2html.xsl:390
 #, kde-format
 msgid "Generated by Tellico"
 msgstr "გენერირებულია Tellico-ის მიერ"
 
-#: xslt/tellico2html.xsl:255
+#: xslt/tellico2html.xsl:234
 #, kde-format
 msgid "Search"
 msgstr "ძებნა"
 
-#: xslt/tellico2html.xsl:258
+#: xslt/tellico2html.xsl:237
 #, kde-format
 msgid "Clear"
 msgstr "გაწმენდა"

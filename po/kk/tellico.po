@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:04+0000\n"
+"POT-Creation-Date: 2026-12-20 01:02+0000\n"
 "PO-Revision-Date: 2013-07-11 02:26+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -2511,7 +2511,7 @@ msgstr "Атау мен айдарларын пі&шімдеп"
 msgid "&Print field headers"
 msgstr "Өріс айдарлары &басылсын"
 
-#: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:572
+#: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:596
 #, kde-format
 msgid "If checked, the field names will be printed as table headers."
 msgstr ""
@@ -2527,7 +2527,7 @@ msgstr "Топтастыру амалдары"
 msgid "&Group the entries"
 msgstr "Жазулар &топтастырылсын"
 
-#: src/configdialog.cpp:365 src/translators/htmlexporter.cpp:577
+#: src/configdialog.cpp:365 src/translators/htmlexporter.cpp:601
 #, kde-format
 msgid "If checked, the entries will be grouped by the selected field."
 msgstr "Белгісі қойылса, жазулары таңдалған өрісі бойынша топтастырылады."
@@ -2781,10 +2781,10 @@ msgstr "Үлгілер"
 #: src/mainwindow.cpp:1430 src/reportdialog.cpp:424 src/reportdialog.cpp:439
 #: src/translators/bibtexexporter.cpp:65
 #: src/translators/bibtexmlexporter.cpp:51 src/translators/csvexporter.cpp:64
-#: src/translators/gcstarexporter.cpp:63 src/translators/htmlexporter.cpp:102
+#: src/translators/gcstarexporter.cpp:63 src/translators/htmlexporter.cpp:103
 #: src/translators/librarythingimporter.cpp:186
 #: src/translators/onixexporter.cpp:72
-#: src/translators/tellicoxmlexporter.cpp:75
+#: src/translators/tellicoxmlexporter.cpp:74
 #: src/translators/tellicozipexporter.cpp:56
 #: src/translators/xsltexporter.cpp:55 src/translators/xsltexporter.cpp:106
 #: src/translators/xsltimporter.cpp:126
@@ -4942,7 +4942,7 @@ msgid "Group"
 msgstr "Топ"
 
 #: src/groupview.cpp:426 src/mainwindow.cpp:1080 src/mainwindow.cpp:1723
-#: src/mainwindow.cpp:1760 src/translators/htmlexporter.cpp:401
+#: src/mainwindow.cpp:1760 src/translators/htmlexporter.cpp:425
 #, kde-format
 msgid "People"
 msgstr "Адамдар"
@@ -5289,7 +5289,7 @@ msgid "Tellico Files"
 msgstr "Tellico Zip файлы"
 
 #: src/importdialog.cpp:414 src/importdialog.cpp:432 src/importdialog.cpp:461
-#: src/mainwindow.cpp:1247 src/translators/tellicoxmlexporter.cpp:75
+#: src/mainwindow.cpp:1247 src/translators/tellicoxmlexporter.cpp:74
 #, fuzzy, kde-format
 #| msgid "My Files"
 msgid "XML Files"
@@ -6744,7 +6744,7 @@ msgstr "Жинақтар үлкен болса есебін жасап шығу 
 msgid "PNG Files"
 msgstr "Файлдар"
 
-#: src/reportdialog.cpp:437 src/translators/htmlexporter.cpp:102
+#: src/reportdialog.cpp:437 src/translators/htmlexporter.cpp:103
 #, fuzzy, kde-format
 #| msgid "My Files"
 msgid "HTML Files"
@@ -7415,32 +7415,32 @@ msgstr "Түс параметрлері"
 msgid "Goodreads Options"
 msgstr "Goodreads параметрлері"
 
-#: src/translators/htmlexporter.cpp:406
+#: src/translators/htmlexporter.cpp:430
 #, kde-format
 msgid "(grouped by %1)"
 msgstr "(%1 бойынша топталған)"
 
-#: src/translators/htmlexporter.cpp:568
+#: src/translators/htmlexporter.cpp:592
 #, kde-format
 msgid "HTML Options"
 msgstr "HTML параметрлері"
 
-#: src/translators/htmlexporter.cpp:571
+#: src/translators/htmlexporter.cpp:595
 #, kde-format
 msgid "Print field headers"
 msgstr "Өріс айдарлары болсын"
 
-#: src/translators/htmlexporter.cpp:576
+#: src/translators/htmlexporter.cpp:600
 #, kde-format
 msgid "Group the entries"
 msgstr "Жазулар топтастырылсын"
 
-#: src/translators/htmlexporter.cpp:581
+#: src/translators/htmlexporter.cpp:605
 #, kde-format
 msgid "Export individual entry files"
 msgstr "Бөлек жазу файлдар экспортталсын"
 
-#: src/translators/htmlexporter.cpp:582
+#: src/translators/htmlexporter.cpp:606
 #, kde-format
 msgid "If checked, individual files will be created for each entry."
 msgstr "Белгісі қойылса, жазу файлдар бөлек-бөлек экспортталады."
@@ -7552,17 +7552,17 @@ msgstr "Файл бос."
 msgid "The file contains no collection data."
 msgstr "Жинақ дерегі файлда жоқ."
 
-#: src/translators/tellicoxmlexporter.cpp:555
+#: src/translators/tellicoxmlexporter.cpp:565
 #, kde-format
 msgid "Tellico XML Options"
 msgstr "Tellico XML параметрлері"
 
-#: src/translators/tellicoxmlexporter.cpp:558
+#: src/translators/tellicoxmlexporter.cpp:568
 #, kde-format
 msgid "Include images in XML document"
 msgstr "Кескіндер XML құжатына қосылсын"
 
-#: src/translators/tellicoxmlexporter.cpp:560
+#: src/translators/tellicoxmlexporter.cpp:570
 #, kde-format
 msgid ""
 "If checked, the images in the document will be included in the XML stream as "
@@ -7655,17 +7655,17 @@ msgstr "Жалпы:"
 msgid "This template is meant for video collections only."
 msgstr "Бұл үлгі тек қана фильмдер жинағы үшін."
 
-#: xslt/report-templates/Loan_View.xsl:205 xslt/tellico2html.xsl:418
+#: xslt/report-templates/Loan_View.xsl:205 xslt/tellico2html.xsl:390
 #, kde-format
 msgid "Generated by Tellico"
 msgstr "Tellico құрған"
 
-#: xslt/tellico2html.xsl:255
+#: xslt/tellico2html.xsl:234
 #, kde-format
 msgid "Search"
 msgstr "Іздеу"
 
-#: xslt/tellico2html.xsl:258
+#: xslt/tellico2html.xsl:237
 #, kde-format
 msgid "Clear"
 msgstr "Тазалау"

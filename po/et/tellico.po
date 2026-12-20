@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tellico\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:04+0000\n"
+"POT-Creation-Date: 2026-12-20 01:02+0000\n"
 "PO-Revision-Date: 2020-06-03 20:36+0300\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -2515,7 +2515,7 @@ msgstr "Pealkirjade ja nimede &vormindamine"
 msgid "&Print field headers"
 msgstr "Välja &päiste trükkimine"
 
-#: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:572
+#: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:596
 #, kde-format
 msgid "If checked, the field names will be printed as table headers."
 msgstr "Märkimisel trükitakse väljade nimed tabeli päistena."
@@ -2530,7 +2530,7 @@ msgstr "Rühmitamise valikud"
 msgid "&Group the entries"
 msgstr "Kir&jete rühmitamine"
 
-#: src/configdialog.cpp:365 src/translators/htmlexporter.cpp:577
+#: src/configdialog.cpp:365 src/translators/htmlexporter.cpp:601
 #, kde-format
 msgid "If checked, the entries will be grouped by the selected field."
 msgstr "Märkimisel rühmitatakse kirjed valitud välja järgi."
@@ -2779,10 +2779,10 @@ msgstr "Mallipaketid"
 #: src/mainwindow.cpp:1430 src/reportdialog.cpp:424 src/reportdialog.cpp:439
 #: src/translators/bibtexexporter.cpp:65
 #: src/translators/bibtexmlexporter.cpp:51 src/translators/csvexporter.cpp:64
-#: src/translators/gcstarexporter.cpp:63 src/translators/htmlexporter.cpp:102
+#: src/translators/gcstarexporter.cpp:63 src/translators/htmlexporter.cpp:103
 #: src/translators/librarythingimporter.cpp:186
 #: src/translators/onixexporter.cpp:72
-#: src/translators/tellicoxmlexporter.cpp:75
+#: src/translators/tellicoxmlexporter.cpp:74
 #: src/translators/tellicozipexporter.cpp:56
 #: src/translators/xsltexporter.cpp:55 src/translators/xsltexporter.cpp:106
 #: src/translators/xsltimporter.cpp:126
@@ -4922,7 +4922,7 @@ msgid "Group"
 msgstr "Rühm:"
 
 #: src/groupview.cpp:426 src/mainwindow.cpp:1080 src/mainwindow.cpp:1723
-#: src/mainwindow.cpp:1760 src/translators/htmlexporter.cpp:401
+#: src/mainwindow.cpp:1760 src/translators/htmlexporter.cpp:425
 #, kde-format
 msgid "People"
 msgstr "Inimesed"
@@ -5266,7 +5266,7 @@ msgid "Tellico Files"
 msgstr "Tellico failid"
 
 #: src/importdialog.cpp:414 src/importdialog.cpp:432 src/importdialog.cpp:461
-#: src/mainwindow.cpp:1247 src/translators/tellicoxmlexporter.cpp:75
+#: src/mainwindow.cpp:1247 src/translators/tellicoxmlexporter.cpp:74
 #, kde-format
 msgid "XML Files"
 msgstr "XML-failid"
@@ -6698,7 +6698,7 @@ msgstr "Suurte kogude puhul võib aruande tekitamine võtta veidi aega."
 msgid "PNG Files"
 msgstr "PDF-failid"
 
-#: src/reportdialog.cpp:437 src/translators/htmlexporter.cpp:102
+#: src/reportdialog.cpp:437 src/translators/htmlexporter.cpp:103
 #, kde-format
 msgid "HTML Files"
 msgstr "HTML-failid"
@@ -7354,32 +7354,32 @@ msgstr "Värvide valikud"
 msgid "Goodreads Options"
 msgstr "Goodreadsi valikud"
 
-#: src/translators/htmlexporter.cpp:406
+#: src/translators/htmlexporter.cpp:430
 #, kde-format
 msgid "(grouped by %1)"
 msgstr "(rühmituse alus on %1)"
 
-#: src/translators/htmlexporter.cpp:568
+#: src/translators/htmlexporter.cpp:592
 #, kde-format
 msgid "HTML Options"
 msgstr "HTML valikud"
 
-#: src/translators/htmlexporter.cpp:571
+#: src/translators/htmlexporter.cpp:595
 #, kde-format
 msgid "Print field headers"
 msgstr "Välja päiste näitamine"
 
-#: src/translators/htmlexporter.cpp:576
+#: src/translators/htmlexporter.cpp:600
 #, kde-format
 msgid "Group the entries"
 msgstr "Kirjete rühmitamine"
 
-#: src/translators/htmlexporter.cpp:581
+#: src/translators/htmlexporter.cpp:605
 #, kde-format
 msgid "Export individual entry files"
 msgstr "Kirjete eksport eraldi failidena"
 
-#: src/translators/htmlexporter.cpp:582
+#: src/translators/htmlexporter.cpp:606
 #, kde-format
 msgid "If checked, individual files will be created for each entry."
 msgstr "Märkimisel eksporditakse iga kirje eraldi failina."
@@ -7490,17 +7490,17 @@ msgstr "Fail on tühi."
 msgid "The file contains no collection data."
 msgstr "Fail ei sisalda kogu andmeid."
 
-#: src/translators/tellicoxmlexporter.cpp:555
+#: src/translators/tellicoxmlexporter.cpp:565
 #, kde-format
 msgid "Tellico XML Options"
 msgstr "Tellico XML-i valikud"
 
-#: src/translators/tellicoxmlexporter.cpp:558
+#: src/translators/tellicoxmlexporter.cpp:568
 #, kde-format
 msgid "Include images in XML document"
 msgstr "Piltide kaasamine XML-dokumenti"
 
-#: src/translators/tellicoxmlexporter.cpp:560
+#: src/translators/tellicoxmlexporter.cpp:570
 #, kde-format
 msgid ""
 "If checked, the images in the document will be included in the XML stream as "
@@ -7593,17 +7593,17 @@ msgstr "Kokku:"
 msgid "This template is meant for video collections only."
 msgstr "See mall on mõeldud ainult videokogudele."
 
-#: xslt/report-templates/Loan_View.xsl:205 xslt/tellico2html.xsl:418
+#: xslt/report-templates/Loan_View.xsl:205 xslt/tellico2html.xsl:390
 #, kde-format
 msgid "Generated by Tellico"
 msgstr "Loodud Tellico abil"
 
-#: xslt/tellico2html.xsl:255
+#: xslt/tellico2html.xsl:234
 #, kde-format
 msgid "Search"
 msgstr "Otsing"
 
-#: xslt/tellico2html.xsl:258
+#: xslt/tellico2html.xsl:237
 #, kde-format
 msgid "Clear"
 msgstr "Puhasta"
