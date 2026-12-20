@@ -36,21 +36,14 @@ namespace Tellico {
 
 class StringComparison {
 public:
-  StringComparison() {}
+  StringComparison();
   virtual ~StringComparison() {}
-  virtual int compare(const QString& str1, const QString& str2) = 0;
+  virtual int compare(const QString& str1, const QString& str2);
 
   static std::unique_ptr<StringComparison> create(Data::FieldPtr field);
 
 private:
   Q_DISABLE_COPY(StringComparison)
-};
-
-class StringValueComparison : public StringComparison {
-public:
-  StringValueComparison();
-  virtual int compare(const QString& str1, const QString& str2) override;
-private:
   QCollator m_collator;
 };
 
@@ -64,8 +57,6 @@ class TitleComparison : public StringComparison {
 public:
   TitleComparison();
   virtual int compare(const QString& str1, const QString& str2) override;
-private:
-  QCollator m_collator;
 };
 
 class NumberComparison : public StringComparison {
