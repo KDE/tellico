@@ -1,3 +1,7 @@
+2026-12-20  Robby Stephenson  <robby@periapsis.org>
+
+	* Fixed printing output to use same sorting as list view (Bug 530607).
+
 2026-12-15  Robby Stephenson  <robby@periapsis.org>
 
 	* Updated to use natural sorting for HTML export.

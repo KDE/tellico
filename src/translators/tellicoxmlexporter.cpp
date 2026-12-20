@@ -442,7 +442,7 @@ void TellicoXMLExporter::exportImageXML(QDomDocument& dom_, QDomElement& parent_
 }
 
 void TellicoXMLExporter::exportGroupXML(QDomDocument& dom_, QDomElement& parent_) const {
-  Data::EntryList vec = entries();
+  const Data::EntryList vec = entries();
   bool exportAll = collection()->entries().count() == vec.count();
   // iterate over each group, which are the first children
   auto groupModel = ModelManager::self()->groupModel();
@@ -462,7 +462,7 @@ void TellicoXMLExporter::exportGroupXML(QDomDocument& dom_, QDomElement& parent_
     }
     // now iterate over all entry items in the group
     for(const auto& eIt : std::as_const(sorted)) {
-      if(!exportAll && vec.indexOf(eIt) == -1) {
+      if(!exportAll && !vec.contains(eIt)) {
         continue;
       }
       QDomElement entryRefElem = dom_.createElement(QStringLiteral("entryRef"));
