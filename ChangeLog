@@ -1,4 +1,8 @@
-2026-12-19 Alessandro Chitarrini
+2026-12-20  Robby Stephenson  <robby@periapsis.org>
+
+	* Fixed printing output to use same sorting as list view (Bug 530607).
+
+2026-12-19  Alessandro Chitarrini
 
 	* Keep the selected filter when selecting an entry in another view (Bug 529773).
 

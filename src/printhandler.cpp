@@ -155,9 +155,7 @@ QString PrintHandler::generateHtml() const {
   exporter.setPrintHeaders(Config::printFieldHeaders());
   exporter.setPrintGrouped(Config::printGrouped());
   exporter.setGroupBy(Controller::self()->expandedGroupBy());
-  if(!Config::printGrouped()) { // the sort titles are only used if the entries are not grouped
-    exporter.setSortTitles(Controller::self()->sortTitles());
-  }
+  exporter.setSortTitles(Controller::self()->sortTitles());
   exporter.setColumns(m_columns);
   exporter.setMaxImageSize(Config::maxImageWidth(), Config::maxImageHeight());
   if(Config::printFormatted()) {

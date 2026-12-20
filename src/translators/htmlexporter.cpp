@@ -33,6 +33,7 @@
 #include "../images/image.h"
 #include "../images/imagefactory.h"
 #include "../images/imageinfo.h"
+#include "../models/fieldcomparison.h"
 #include "../utils/tellico_utils.h"
 #include "../utils/string_utils.h"
 #include "../utils/datafileregistry.h"
@@ -60,7 +61,6 @@
 #include <QApplication>
 #include <QLocale>
 #include <QTemporaryDir>
-#include <QCollator>
 
 extern "C" {
 #include <libxml/HTMLparser.h>
@@ -297,20 +297,18 @@ QString HTMLExporter::text() {
 // yes, this should be in utf8, always
   exporter.setOptions(options() | Export::ExportUTF8 | Export::ExportImages);
 
-  QCollator collator;
-  collator.setNumericMode(true);
-  QStringList sortFields;
-  if(auto f = coll->fieldByTitle(m_sort1)) sortFields += f->name();
-  if(auto f = coll->fieldByTitle(m_sort2)) sortFields += f->name();
-  if(auto f = coll->fieldByTitle(m_sort3)) sortFields += f->name();
+  std::vector<std::unique_ptr<FieldComparison>> comps;
+  if(auto f = coll->fieldByTitle(m_sort1)) comps.emplace_back(FieldComparison::create(f));
+  if(auto f = coll->fieldByTitle(m_sort2)) comps.emplace_back(FieldComparison::create(f));
+  if(auto f = coll->fieldByTitle(m_sort3)) comps.emplace_back(FieldComparison::create(f));
 
-  if(sortFields.size() > 0) {
+  if(comps.size() > 0) {
     exporter.setEntryComparator(
-      [collator, sortFields]
+      [&comps]
       (const Tellico::Data::EntryPtr& left,
        const Tellico::Data::EntryPtr& right) {
-        for(const auto& field : sortFields) {
-          const int order = collator.compare(left->field(field), right->field(field));
+        for(const auto& comp : comps) {
+          const int order = comp ? comp->compare(left, right) : 0;
           if(order != 0) {
             return order < 0;
           }
