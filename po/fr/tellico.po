@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tellico\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 03:25+0000\n"
+"POT-Creation-Date: 2026-12-21 03:12+0000\n"
 "PO-Revision-Date: 2026-11-02 14:20+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -2543,7 +2543,7 @@ msgstr "Mettre en &forme les titres et les noms"
 msgid "&Print field headers"
 msgstr "&Imprimer les en-têtes des champs"
 
-#: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:596
+#: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:594
 #, kde-format
 msgid "If checked, the field names will be printed as table headers."
 msgstr ""
@@ -2560,7 +2560,7 @@ msgstr "Options de regroupement"
 msgid "&Group the entries"
 msgstr "&Regrouper les entrées"
 
-#: src/configdialog.cpp:365 src/translators/htmlexporter.cpp:601
+#: src/configdialog.cpp:365 src/translators/htmlexporter.cpp:599
 #, kde-format
 msgid "If checked, the entries will be grouped by the selected field."
 msgstr ""
@@ -4975,7 +4975,7 @@ msgid "Group"
 msgstr "Groupe"
 
 #: src/groupview.cpp:425 src/mainwindow.cpp:1080 src/mainwindow.cpp:1723
-#: src/mainwindow.cpp:1760 src/translators/htmlexporter.cpp:425
+#: src/mainwindow.cpp:1760 src/translators/htmlexporter.cpp:423
 #, kde-format
 msgid "People"
 msgstr "Personne"
@@ -7411,32 +7411,32 @@ msgstr "Options GCstar"
 msgid "Goodreads Options"
 msgstr "Options Goodreads"
 
-#: src/translators/htmlexporter.cpp:430
+#: src/translators/htmlexporter.cpp:428
 #, kde-format
 msgid "(grouped by %1)"
 msgstr "(regroupés par %1)"
 
-#: src/translators/htmlexporter.cpp:592
+#: src/translators/htmlexporter.cpp:590
 #, kde-format
 msgid "HTML Options"
 msgstr "Options HTML"
 
-#: src/translators/htmlexporter.cpp:595
+#: src/translators/htmlexporter.cpp:593
 #, kde-format
 msgid "Print field headers"
 msgstr "Imprimer les en-têtes des champs"
 
-#: src/translators/htmlexporter.cpp:600
+#: src/translators/htmlexporter.cpp:598
 #, kde-format
 msgid "Group the entries"
 msgstr "Regrouper les entrées"
 
-#: src/translators/htmlexporter.cpp:605
+#: src/translators/htmlexporter.cpp:603
 #, kde-format
 msgid "Export individual entry files"
 msgstr "Exporter des fichiers d'entrée individuels"
 
-#: src/translators/htmlexporter.cpp:606
+#: src/translators/htmlexporter.cpp:604
 #, kde-format
 msgid "If checked, individual files will be created for each entry."
 msgstr ""

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 03:25+0000\n"
+"POT-Creation-Date: 2026-12-21 03:12+0000\n"
 "PO-Revision-Date: 2026-09-21 11:36+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -2508,7 +2508,7 @@ msgstr "Da &formato a titulos e nomines"
 msgid "&Print field headers"
 msgstr "&Imprime capites de campo"
 
-#: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:596
+#: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:594
 #, kde-format
 msgid "If checked, the field names will be printed as table headers."
 msgstr ""
@@ -2524,7 +2524,7 @@ msgstr "Optiones de gruppar"
 msgid "&Group the entries"
 msgstr "&Gruppa le entratas"
 
-#: src/configdialog.cpp:365 src/translators/htmlexporter.cpp:601
+#: src/configdialog.cpp:365 src/translators/htmlexporter.cpp:599
 #, kde-format
 msgid "If checked, the entries will be grouped by the selected field."
 msgstr "Si marcate, le entratas essera gruppate per le campo seligite."
@@ -4908,7 +4908,7 @@ msgid "Group"
 msgstr "Gruppo"
 
 #: src/groupview.cpp:425 src/mainwindow.cpp:1080 src/mainwindow.cpp:1723
-#: src/mainwindow.cpp:1760 src/translators/htmlexporter.cpp:425
+#: src/mainwindow.cpp:1760 src/translators/htmlexporter.cpp:423
 #, kde-format
 msgid "People"
 msgstr "Gente"
@@ -7322,32 +7322,32 @@ msgstr "Optiones de GCstar"
 msgid "Goodreads Options"
 msgstr "Optiones de Goodreads"
 
-#: src/translators/htmlexporter.cpp:430
+#: src/translators/htmlexporter.cpp:428
 #, kde-format
 msgid "(grouped by %1)"
 msgstr "(gruppate per %1)"
 
-#: src/translators/htmlexporter.cpp:592
+#: src/translators/htmlexporter.cpp:590
 #, kde-format
 msgid "HTML Options"
 msgstr "Optiones HTML"
 
-#: src/translators/htmlexporter.cpp:595
+#: src/translators/htmlexporter.cpp:593
 #, kde-format
 msgid "Print field headers"
 msgstr "Imprime capites de campo"
 
-#: src/translators/htmlexporter.cpp:600
+#: src/translators/htmlexporter.cpp:598
 #, kde-format
 msgid "Group the entries"
 msgstr "Gruppa le entratas"
 
-#: src/translators/htmlexporter.cpp:605
+#: src/translators/htmlexporter.cpp:603
 #, kde-format
 msgid "Export individual entry files"
 msgstr "Exporta files de entrata individual"
 
-#: src/translators/htmlexporter.cpp:606
+#: src/translators/htmlexporter.cpp:604
 #, kde-format
 msgid "If checked, individual files will be created for each entry."
 msgstr "Si marcate, files individual essera create pro cata entrata."
