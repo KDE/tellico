@@ -53,15 +53,6 @@ SpinBox::SpinBox(qint64 min_, qint64 max_, QWidget* parent_)
   });
 }
 
-void SpinBox::checkValue(const QString& text_) {
-  Q_UNUSED(text_);
-  // if we delete everything in the lineedit, then we want to have an empty value
-  // which is equivalent to the minimum, or special value text
-  if(cleanText().isEmpty()) {
-    setValue(minimum());
-  }
-}
-
 QValidator::State SpinBox::validate(QString& text_, int& pos_) const {
   if(text_.isEmpty() || text_ == QLatin1StringView(" ")) {
     text_.clear();
@@ -107,6 +98,11 @@ void SpinBox::setValue(qint64 val_) {
 
 QString SpinBox::cleanText() const {
   return lineEdit()->text().trimmed();
+}
+
+void SpinBox::clear() {
+  setValue(minimum());
+  QAbstractSpinBox::clear();
 }
 
 QAbstractSpinBox::StepEnabled SpinBox::stepEnabled() const {

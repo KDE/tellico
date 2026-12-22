@@ -346,6 +346,7 @@ void FieldWidgetTest::testNumber() {
   QCOMPARE(w.text(), QStringLiteral("1"));
   w.clear();
   QVERIFY(w.text().isEmpty());
+  QCOMPARE(sb->value(), sb->minimum());
   QCOMPARE(spy.count(), 0);
 
   sb->setValue(3);
