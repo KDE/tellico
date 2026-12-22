@@ -54,15 +54,15 @@ public:
   qint64 maximum() const { return m_max; }
   QString cleanText() const;
 
+public Q_SLOTS:
+   virtual void clear() override;
+
 protected:
   StepEnabled stepEnabled() const override;
 
 Q_SIGNALS:
   void valueChanged(qint64 newValue);
   void textChanged(const QString &text);
-
-private Q_SLOTS:
-  void checkValue(const QString&);
 
 private:
   QValidator::State validate(QString& text, int& pos) const override;
