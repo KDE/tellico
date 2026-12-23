@@ -67,17 +67,22 @@ void ComparisonTest::testNumber_data() {
   QTest::newRow("> 1") << QStringLiteral("1") << QStringLiteral("0") << 1;
   QTest::newRow("> -1") << QStringLiteral("0") << QStringLiteral("-1") << 1;
   QTest::newRow("< -1") << QStringLiteral("-1") << QStringLiteral("0") << -1;
-  QTest::newRow("> 10") << QStringLiteral("10") << QStringLiteral("5") << 5;
-  QTest::newRow("< 10") << QStringLiteral("5") << QStringLiteral("10") << -5;
+  QTest::newRow("> 10") << QStringLiteral("10") << QStringLiteral("5") << 1;
+  QTest::newRow("< 10") << QStringLiteral("5") << QStringLiteral("10") << -1;
   QTest::newRow("multiple1") << QStringLiteral("1; 2") << QStringLiteral("2") << -1;
   QTest::newRow("multiple2") << QStringLiteral("3; 2") << QStringLiteral("2") << 1;
   QTest::newRow("multiple3") << QStringLiteral("2") << QStringLiteral("2; 3") << -1;
   QTest::newRow("multiple4") << QStringLiteral("1; 2") << QStringLiteral("1; 3") << -1;
-  QTest::newRow("float1") << QStringLiteral("5.1") << QStringLiteral("6.9") << -2;
+  QTest::newRow("empty") << QString() << QStringLiteral("1; 3") << -1;
+  QTest::newRow("float1") << QStringLiteral("5.1") << QStringLiteral("6.9") << -1;
   QTest::newRow("float2") << QStringLiteral("5.1") << QStringLiteral("5.2") << -1;
   QTest::newRow("float3") << QStringLiteral("5.2") << QStringLiteral("5.1") << 1;
   QTest::newRow("float4") << QStringLiteral("5.1") << QStringLiteral("5.1") << 0;
   QTest::newRow("small") << QStringLiteral("0.2") << QStringLiteral("0.4") << -1;
+  const qlonglong bigTen = 1000000000000;
+  QTest::newRow("fuzzy") << QString::number(bigTen) << QString::number(bigTen + 1) << -1;
+  QTest::newRow("above-2^53") << QStringLiteral("9007199254740993") << QStringLiteral("9007199254740992") << 1;
+
   QString limit = QString::number(std::numeric_limits<int>::min());
   QTest::newRow("-limit") << limit << QStringLiteral("0") << -1;
   limit = QString::number(std::numeric_limits<int>::max());

@@ -65,6 +65,8 @@
 #include <QLoggingCategory>
 #include <QClipboard>
 
+#include <limits>
+
 // needs a GUI
 QTEST_MAIN( FieldWidgetTest )
 
@@ -364,6 +366,30 @@ void FieldWidgetTest::testNumber() {
   QVERIFY(w.text().isEmpty());
   QCOMPARE(spy.count(), 3);
 
+  // test range
+  sb->setMinimum(0);
+  sb->setValue(31);
+  sb->setMaximum(28);
+  QCOMPARE(sb->value(), 28); // now value is new maximum
+  QCOMPARE(sb->cleanText(), QStringLiteral("28"));
+  sb->setMinimum(30);
+  QCOMPARE(sb->maximum(), 30);
+  QCOMPARE(sb->value(), 30);
+  QVERIFY(sb->cleanText().isEmpty());
+  sb->setMinimum(-100);
+  sb->setValue(30);
+  QCOMPARE(sb->cleanText(), QStringLiteral("30"));
+
+  // test limits with stepBy
+  sb->setMinimum(std::numeric_limits<qint64>::min());
+  sb->setMaximum(std::numeric_limits<qint64>::max());
+  sb->setValue(sb->maximum() - 1);
+  sb->stepBy(10);
+  QCOMPARE(sb->value(), sb->maximum());
+  sb->setValue(sb->minimum() + 1);
+  sb->stepBy(-10);
+  QCOMPARE(sb->value(), sb->minimum());
+
   // check validate responses
   QString text;
   int pos = 0;
@@ -383,12 +409,18 @@ void FieldWidgetTest::testNumber() {
   text = QStringLiteral("x");
   pos = 1;
   QCOMPARE(sb->validate(text, pos), QValidator::Invalid);
+  sb->setMinimum(-1);
   text = QStringLiteral("-1");
   pos = 2;
   QCOMPARE(sb->validate(text, pos), QValidator::Acceptable); // minimum
   text = QStringLiteral("-2");
   pos = 2;
   QCOMPARE(sb->validate(text, pos), QValidator::Invalid); // less than minimum
+  text = QStringLiteral("-");
+  pos = 1;
+  QCOMPARE(sb->validate(text, pos), QValidator::Intermediate); // less than minimum
+
+  int spyCount = spy.count();
 
   // now set AllowMultiple and check that the spinbox is deleted and a line edit is used
   field->setFlags(Tellico::Data::Field::AllowMultiple);
@@ -399,14 +431,14 @@ void FieldWidgetTest::testNumber() {
   QVERIFY(le);
   // value should be unchanged
   QCOMPARE(w.text(), QStringLiteral("1"));
-  QCOMPARE(spy.count(), 3);
+  QCOMPARE(spy.count(), spyCount);
   w.setText(QStringLiteral("1;2"));
   QCOMPARE(w.text(), QStringLiteral("1; 2"));
-  QCOMPARE(spy.count(), 3);
+  QCOMPARE(spy.count(), spyCount);
 
   le->setText(QStringLiteral("2"));
   QCOMPARE(w.text(), QStringLiteral("2"));
-  QCOMPARE(spy.count(), 4);
+  QCOMPARE(spy.count(), ++spyCount);
 
   w.clear();
   QVERIFY(w.text().isEmpty());

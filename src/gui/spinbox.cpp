@@ -29,12 +29,13 @@
 using Tellico::GUI::SpinBox;
 
 SpinBox::SpinBox(qint64 min_, qint64 max_, QWidget* parent_)
-    : QAbstractSpinBox(parent_), m_value(0), m_min(min_), m_max(max_)
+    : QAbstractSpinBox(parent_), m_min(min_), m_max(max_)
 {
   setAlignment(Qt::AlignRight);
   // I want to be able to have an empty value at the minimum
   // an empty string just removes the special value, so set white space
   setSpecialValueText(QStringLiteral(" "));
+  setValue(0); // initial value, adjusted by limits
 
   connect(lineEdit(), &QLineEdit::textEdited, this, [this](const QString& text) {
     if(text.isEmpty()) {
@@ -64,6 +65,10 @@ QValidator::State SpinBox::validate(QString& text_, int& pos_) const {
     text_.chop(1);
   }
 
+  if(text_ == QLatin1StringView("-") && minimum() < 0) {
+    return QValidator::Intermediate;
+  }
+
   bool ok;
   const qint64 val = text_.toLongLong(&ok);
 
@@ -74,26 +79,46 @@ QValidator::State SpinBox::validate(QString& text_, int& pos_) const {
 }
 
 void SpinBox::stepBy(int steps_) {
-  setValue(m_value + steps_);
+  qint64 value;
+  if(qAddOverflow(m_value, qint64(steps_), &value)) {
+    value = steps_ > 0 ? maximum() : minimum();
+  }
+  setValue(value);
 }
 
 void SpinBox::setValue(qint64 val_) {
   if(val_ < m_min) val_ = m_min;
   if(val_ > m_max) val_ = m_max;
 
-  if(m_value != val_) {
-    m_value = val_;
+  const bool valChanged = m_value != val_;
+  m_value = val_;
 
-    if(m_value == m_min) {
-      lineEdit()->setText(specialValueText());
-    } else {
-      const QString textVal = QString::number(m_value);
-      lineEdit()->setText(textVal);
-    }
+  const auto oldText = lineEdit()->text();
+  if(m_value == m_min) {
+    lineEdit()->setText(specialValueText());
+  } else {
+    const QString textVal = QString::number(m_value);
+    lineEdit()->setText(textVal);
+  }
 
+  if(valChanged) {
     Q_EMIT valueChanged(m_value);
+  }
+  if(oldText != lineEdit()->text()) {
     Q_EMIT textChanged(lineEdit()->text());
   }
+}
+
+void SpinBox::setMinimum(qint64 min_) {
+  m_min = min_;
+  if(m_max < m_min) m_max = m_min;
+  setValue(m_value);
+}
+
+void SpinBox::setMaximum(qint64 max_) {
+  m_max = max_;
+  if(m_min > m_max) m_min = m_max;
+  setValue(m_value);
 }
 
 QString SpinBox::cleanText() const {
