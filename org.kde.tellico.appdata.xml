@@ -198,7 +198,7 @@
       <li xml:lang="it">Supporta collezioni standard di libri, voci bibliografiche, video, musica, videogiochi, fumetti, monete, francobolli, carte da gioco, vini, giochi da tavolo e collezioni di file</li>
       <li xml:lang="ka">აქვს ნაგულისხმევი მხარდაჭერა წიგნების, ბიბლიოგრაფიული ჩანაწერების, ვიდეოს, მუსიკის, თამაშების, კომიქსების, მონეტების, საფოსტო მარკების, სავაჭრო ნიშნებს, ღვინოების, სამაგიდო თამაშებისა და ფაილების კატალოგების</li>
       <li xml:lang="ko">서적, 서지 정보 항목, 비디오, 음악, 비디오 게임, 만화책, 동전, 우표, 트레이딩 카드, 와인, 보드 게임 및 파일 카탈로그의 기본 소장품 지원</li>
-      <li xml:lang="lv">Atbalsta noklusējuma kolekcijas grāmatām, bibliogrāfijas ierakstiem, videoklipiem, mūzikai, datorspēlēm, komiksiem, monētām pastmarkām, sporta kārtīm, vīniem, galda spēlēm un datņu katalogiem</li>
+      <li xml:lang="lv">Atbalsta noklusējuma kolekcijas grāmatām, bibliogrāfijas ierakstiem, videoklipiem, mūzikai, datorspēlēm, komiksiem, monētām, pastmarkām, sporta kartiņām, vīniem, galda spēlēm un datņu katalogiem</li>
       <li xml:lang="nl">Ondersteunt standaard verzamelingen van boeken, bibliografie-items, video's, muziek, videogames, strips, munten, postzegels, visitekaartjes, wijnen, bordspellen en catalogs van bestanden</li>
       <li xml:lang="nn">Støttar samlingar av bøker, litteraturlister, filmar, musikk, spel, teikneseriar, myntar, frimerke, samlekort, vin, brettspel og filkatalogar</li>
       <li xml:lang="pl">Obsługa domyślnych zbiorów książek, bibliografii, filmów, muzyki, gier wideo, monet, znaczków, kart handlowych, komiksów i win, gier planszowych oraz katalogów plików</li>
@@ -398,7 +398,7 @@
       <li xml:lang="it">Supporta ricerche nella collezione e filtraggio della vista</li>
       <li xml:lang="ka">აქვს კოლექციაში ძებნისა და ხედის ფილტრის საშუალება</li>
       <li xml:lang="ko">소장품 검색 및 보기 필터링 지원</li>
-      <li xml:lang="lv">Atbalsta kolekciju meklēšana un skata filtrēšanu</li>
+      <li xml:lang="lv">Atbalsta kolekciju meklēšanu un skata filtrēšanu</li>
       <li xml:lang="nl">Ondersteunt zoeken in verzamelingen en filtering op weergave</li>
       <li xml:lang="nn">Støttar søk og filtrering i samlingar</li>
       <li xml:lang="pl">Obsługa przedukiwania zbiorów i filtrowanych widoków</li>
@@ -438,7 +438,7 @@
       <li xml:lang="it">Ordina e raggruppa la collezione in base a varie proprietà</li>
       <li xml:lang="ka">შეუძლია კოლექციის დალაგება და ბევრი პირობით დაჯგუფება</li>
       <li xml:lang="ko">다양한 속성별 소장품 정렬 및 그룹</li>
-      <li xml:lang="lv">Kolekciju kārtošana un grupēšana pēc dažādām īpašībām</li>
+      <li xml:lang="lv">Kārto un grupē kolekciju pēc dažādām īpašībām</li>
       <li xml:lang="nl">Sorteert en groepeert verzameling door verschillende eigenschappen</li>
       <li xml:lang="nn">Sorterer og grupperer automatisk samlingane</li>
       <li xml:lang="pl">Szeregowanie i grupowanie zbiorów według różnych właściwości</li>
@@ -478,7 +478,7 @@
       <li xml:lang="it">Permette modelli di immissione personalizzabili attraverso XSLT</li>
       <li xml:lang="ka">XSLT-ის საშუალებით შეგიძლიათ შაბლონები მოირგოთ</li>
       <li xml:lang="ko">XSLT를 통해 사용자 정의 가능한 항목 템플릿 허용</li>
-      <li xml:lang="lv">Ļauj pielāgojamas datu veidnes caur XSLT</li>
+      <li xml:lang="lv">Ļauj pielāgot ierakstu veidnes, izmantojot XSLT</li>
       <li xml:lang="nl">Staat aanpasbare sjablonen van items toe via XSLT</li>
       <li xml:lang="nn">Kan tilpassa oppføringsmalar ved hjelp av XSLT-stilsett</li>
       <li xml:lang="pl">Własne szablony wpisów dzięki XSLT</li>
@@ -518,7 +518,7 @@
       <li xml:lang="it">Importa MODS, Bibtex, RIS, CSV, metadati dei PDF, e molti altri formati</li>
       <li xml:lang="ka">შეუძლია MODS, Bibtex, RIS, CSV, PDF-ის და ბევრი სხვა ფორმატის მეტამონაცემების შემოტანა</li>
       <li xml:lang="ko">MODS, Bibtex, RIS, CSV, PDF 메타데이터 및 기타 다양한 형식 가져오기</li>
-      <li xml:lang="lv">Importē MODS, „Bibtex“, RIS CSV, PDF metadatus un daudzus citus formātus</li>
+      <li xml:lang="lv">Importē MODS, „Bibtex“, RIS, CSV, PDF metadatus un daudzus citus formātus</li>
       <li xml:lang="nl">Importeert MODS, Bibtex, RIS, CSV, PDF metadata en vele andere formaten</li>
       <li xml:lang="nn">Kan importera metadata frå blant anna MODS-, BibTeX-, RIS-, CSV- og PDF-filer</li>
       <li xml:lang="pl">Importowanie MODS, Bibtex, RIS, CSV, metadanych PDF i wielu innych formatów</li>
@@ -597,7 +597,7 @@
       <li xml:lang="it">Importa informazioni direttamente da Amazon.com, IMDb, server z39.50, PubMed, server SRU, CrossRef.org, svariati altri siti web, e da script esterni</li>
       <li xml:lang="ka">შეუძლია ინფორმაციის პირდაპირ Amazon.com, IMDb, z39.50, PubMed, SRU, CrossRef.org და სხვა ვებგვერდებიდან ასევე გარე დამატებებიდან შემოტანა</li>
       <li xml:lang="ko">Amazon.com, IMDb, z39.50 서버, PubMed, SRU 서버, CrossRef.org, 기타 여러 웹사이트 및 외부 스크립트에서 직접 정보 가져오기</li>
-      <li xml:lang="lv">Importē informāciju tiešā veidā no „Amazon.com“, IMDB, z39.50 servera, „PubMed“, SRU servera, „CrossRef.org“, dažādām citām tīmekļa vietnēm un ārējiem skriptiem</li>
+      <li xml:lang="lv">Importē informāciju tiešā veidā no „Amazon.com“, IMDb, z39.50 serveriem, „PubMed“, SRU serveriem, „CrossRef.org“, dažādām citām tīmekļa vietnēm un ārējiem skriptiem</li>
       <li xml:lang="nl">Importeert informatie direct uit Amazon.com, IMDb, z39.50-servers, PubMed, SRU-servers, CrossRef.org, verschillende andere websites en uit externe scripts</li>
       <li xml:lang="nn">Kan henta informasjon frå Amazon.com, IMDb, z39.50-tenarar, PubMed, SRU-tenarar, CrossRef.org, ymse andre nettstadar og eksterne skript</li>
       <li xml:lang="pl">Importowanie szczegółów bezpośrednio z Amazon.com, IMDb, serwerów z39.50, PubMed, serwerów SRU, CrossRef.org i różnych innych stron sieciowych, a także z zewnętrznych skryptów</li>
@@ -728,7 +728,7 @@
       <caption xml:lang="it">La finestra principale che mostra una collezione di film</caption>
       <caption xml:lang="ka">მთავარი ფანჯარა ფილმების კოლექციას აჩვენებს</caption>
       <caption xml:lang="ko">영화 소장품의 간단한 항목을 표시하는 주 창</caption>
-      <caption xml:lang="lv">Pamata logs ar filmu kolekciju</caption>
+      <caption xml:lang="lv">Galvenais logs ar filmu kolekciju</caption>
       <caption xml:lang="nl">Het hoofdvenster dat een filmverzameling toont</caption>
       <caption xml:lang="nn">Hovudvindauget som viser ei filmsamling</caption>
       <caption xml:lang="pl">Okno główne pokazujące zbiór filmów</caption>
@@ -770,7 +770,7 @@
       <caption xml:lang="it">La finestra principale che mostra un semplice elemento in una collezione di libri</caption>
       <caption xml:lang="ka">მთავარი ფანჯარა წიგნების კოლექციაში მარტივ ელემენტს აჩვენებს</caption>
       <caption xml:lang="ko">도서 소장품의 간단한 항목을 표시하는 주 창</caption>
-      <caption xml:lang="lv">Pamata logs ar vienkāršu vienumu grāmatu kolekcijā</caption>
+      <caption xml:lang="lv">Galvenais logs ar vienkāršu vienumu grāmatu kolekcijā</caption>
       <caption xml:lang="nl">Het hoofdvenster die een eenvoudig item in een boekenverzameling toont</caption>
       <caption xml:lang="nn">Hovudvindauget som viser ei enkel oppføring i ei boksamling</caption>
       <caption xml:lang="pl">Okno główne pokazujące prosty element w zbiorze książek</caption>
@@ -812,7 +812,7 @@
       <caption xml:lang="it">La finestra principale che mostra le viste affiancate di una collezione di libri</caption>
       <caption xml:lang="ka">მთავარი ფანჯარა თამაშების კოლექციას გვერდიგვერდ აჩვენებს</caption>
       <caption xml:lang="ko">게임 소장품을 나란히 표시하는 주 창</caption>
-      <caption xml:lang="lv">Pamata logs ar blakus esošiem skatiem spēļu kolekcijā</caption>
+      <caption xml:lang="lv">Galvenais logs ar blakus esošiem spēļu kolekcijas skatiem</caption>
       <caption xml:lang="nl">Het hoofdvenster die een spellenverzameling naast elkaar toont</caption>
       <caption xml:lang="nn">Hovudvindauget som viser side-ved-side-visingaar av ei spelsamling</caption>
       <caption xml:lang="pl">Okno główne pokazujące widoki zbioru gier obok siebie</caption>
