@@ -48,8 +48,8 @@ public:
   void setValue(qint64 val);
   qint64 value() const { return m_value; }
 
-  void setMinimum(qint64 min) { m_min = min; }
-  void setMaximum(qint64 max) { m_max = max; }
+  void setMinimum(qint64 min);
+  void setMaximum(qint64 max);
   qint64 minimum() const { return m_min; }
   qint64 maximum() const { return m_max; }
   QString cleanText() const;
