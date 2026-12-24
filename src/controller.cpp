@@ -394,6 +394,9 @@ void Controller::slotDeleteSelectedEntries() {
 //  }
 //  slotUpdateSelection(m_mainWindow->m_detailedView, newList);
   slotClearSelection();
+  // the entry view is not clear when the selection is cleared
+  // but when the entry is deleted, it should be
+  m_mainWindow->m_entryView->clear();
 }
 
 void Controller::slotMergeSelectedEntries() {
