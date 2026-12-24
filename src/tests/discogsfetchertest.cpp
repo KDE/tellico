@@ -50,7 +50,7 @@ void DiscogsFetcherTest::initTestCase() {
 }
 
 void DiscogsFetcherTest::testTitle() {
-  QString groupName = QStringLiteral("Discogs");
+  const QString groupName = QStringLiteral("Discogs");
   if(!m_hasConfigFile || !m_config->hasGroup(groupName)) {
     QSKIP("This test requires a config file with Discogs settings.", SkipAll);
   }
@@ -91,7 +91,7 @@ void DiscogsFetcherTest::testTitle() {
 }
 
 void DiscogsFetcherTest::testPerson() {
-  QString groupName = QStringLiteral("Discogs");
+  const QString groupName = QStringLiteral("Discogs");
   if(!m_hasConfigFile || !m_config->hasGroup(groupName)) {
     QSKIP("This test requires a config file with Discogs settings.", SkipAll);
   }
@@ -120,7 +120,7 @@ void DiscogsFetcherTest::testPerson() {
 }
 
 void DiscogsFetcherTest::testKeyword() {
-  QString groupName = QStringLiteral("Discogs");
+  const QString groupName = QStringLiteral("Discogs");
   if(!m_hasConfigFile || !m_config->hasGroup(groupName)) {
     QSKIP("This test requires a config file with Discogs settings.", SkipAll);
   }
@@ -150,7 +150,7 @@ void DiscogsFetcherTest::testKeyword() {
 }
 
 void DiscogsFetcherTest::testBarcode() {
-  QString groupName = QStringLiteral("Discogs");
+  const QString groupName = QStringLiteral("Discogs");
   if(!m_hasConfigFile || !m_config->hasGroup(groupName)) {
     QSKIP("This test requires a config file with Discogs settings.", SkipAll);
   }
@@ -182,7 +182,7 @@ void DiscogsFetcherTest::testBarcode() {
 
 // use the Raw query type to fully test the data for a Discogs release
 void DiscogsFetcherTest::testRawData() {
-  QString groupName = QStringLiteral("Discogs");
+  const QString groupName = QStringLiteral("Discogs");
   if(!m_hasConfigFile || !m_config->hasGroup(groupName)) {
     QSKIP("This test requires a config file with Discogs settings.", SkipAll);
   }
@@ -221,7 +221,7 @@ void DiscogsFetcherTest::testRawData() {
 
 // do another check to make sure the Vinyl format is captured
 void DiscogsFetcherTest::testRawDataVinyl() {
-  QString groupName = QStringLiteral("Discogs");
+  const QString groupName = QStringLiteral("Discogs");
   if(!m_hasConfigFile || !m_config->hasGroup(groupName)) {
     QSKIP("This test requires a config file with Discogs settings.", SkipAll);
   }
@@ -270,7 +270,7 @@ void DiscogsFetcherTest::testUpdate() {
 
 // bug 479503, https://bugs.kde.org/show_bug.cgi?id=479503
 void DiscogsFetcherTest::testMultiDisc() {
-  QString groupName = QStringLiteral("Discogs");
+  const QString groupName = QStringLiteral("Discogs");
   if(!m_hasConfigFile || !m_config->hasGroup(groupName)) {
     QSKIP("This test requires a config file with Discogs settings.", SkipAll);
   }
@@ -303,7 +303,7 @@ void DiscogsFetcherTest::testMultiDisc() {
 // https://bugs.kde.org/show_bug.cgi?id=499401
 void DiscogsFetcherTest::testMultiDiscOldWay() {
   // group 2 has config to use old single track approach
-  QString groupName = QStringLiteral("Discogs2");
+  const QString groupName = QStringLiteral("Discogs2");
   if(!m_hasConfigFile || !m_config->hasGroup(groupName)) {
     QSKIP("This test requires a config file with Discogs settings.", SkipAll);
   }
