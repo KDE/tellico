@@ -340,6 +340,9 @@ void EntryView::copy() {
 }
 
 void EntryView::slotRefresh() {
+  if(m_xsltFile.isEmpty()) {
+    return;
+  }
   setXSLTFile(m_xsltFile);
 }
 

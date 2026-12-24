@@ -251,6 +251,8 @@ void DocumentTest::testView() {
   }
 #endif
   Tellico::EntryView view(nullptr);
+  QTest::failOnWarning("EntryView was given an empty xslt file name");
+  view.slotRefresh();
   view.setXSLTFile(QStringLiteral("Fancy.xsl"));
 
   Tellico::Config::setImageLocation(Tellico::Config::ImagesInLocalDir);
