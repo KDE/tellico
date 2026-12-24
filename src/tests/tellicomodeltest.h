@@ -36,6 +36,7 @@ private Q_SLOTS:
   void testEntryModelImageRequest();
   void testEntryModelFailedImageRequest();
   void testFilterModel();
+  void testSavedFilterRow();
   void testGroupModel();
   void testSelectionModel();
   void testSelectionModelFilter();
