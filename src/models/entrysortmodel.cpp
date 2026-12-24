@@ -61,8 +61,7 @@ bool EntrySortModel::filterAcceptsRow(int row_, const QModelIndex& parent_) cons
   QModelIndex index = sourceModel()->index(row_, 0, parent_);
   Q_ASSERT(index.isValid());
   Data::EntryPtr entry = index.data(EntryPtrRole).value<Data::EntryPtr>();
-  Q_ASSERT(entry);
-  return m_filter->matches(entry);
+  return !entry || m_filter->matches(entry);
 }
 
 bool EntrySortModel::lessThan(const QModelIndex& left_, const QModelIndex& right_) const {

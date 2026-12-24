@@ -414,6 +414,33 @@ void TellicoModelTest::testFilterModel() {
   filterModel.addFilters({});
 }
 
+void TellicoModelTest::testSavedFilterRow() {
+  Tellico::FilterModel filterModel(this);
+  Tellico::EntrySortModel sortModel(this);
+  sortModel.setSourceModel(&filterModel);
+
+  Tellico::FilterPtr filter(new Tellico::Filter(Tellico::Filter::MatchAny));
+  filter->setName(QStringLiteral("No Cover"));
+  filter->append(new Tellico::FilterRule(QStringLiteral("cover"),
+                                         QStringLiteral(".+"),
+                                         Tellico::FilterRule::FuncNotRegExp));
+  const QModelIndex sourceIndex = filterModel.addFilter(filter);
+
+  // Saved filters are top-level rows with no entry. An unfiltered proxy must keep them.
+  QVERIFY(sourceIndex.isValid());
+  QVERIFY(!filterModel.entry(sourceIndex));
+  QCOMPARE(sortModel.rowCount(), 1);
+  const QModelIndex proxyIndex = sortModel.index(0, 0);
+  QCOMPARE(sortModel.mapToSource(proxyIndex), sourceIndex);
+  QCOMPARE(proxyIndex.data().toString(), filter->name());
+
+  // An active entry filter must also account for empty filters
+  sortModel.setFilter(filter);
+  QCOMPARE(sortModel.filter()->count(), 1);
+  QCOMPARE(sortModel.rowCount(), 1);
+  QVERIFY(!proxyIndex.data(Tellico::EntryPtrRole).value<Tellico::Data::EntryPtr>());
+}
+
 void TellicoModelTest::testGroupModel() {
   Tellico::Data::CollPtr coll(new Tellico::Data::BookCollection(true)); // add default fields
   Tellico::Data::EntryPtr entry1(new Tellico::Data::Entry(coll));
