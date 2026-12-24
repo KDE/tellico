@@ -62,6 +62,12 @@ void DiscogsTest::initTestCase() {
 
 void DiscogsTest::testImport() {
   if(!hasNetwork()) QSKIP("This test requires network access", SkipSingle);
+  const QString groupName = QStringLiteral("Discogs");
+  auto fetchConfig = KSharedConfig::openConfig(QFINDTESTDATA("tellicotest_private.config"), KConfig::SimpleConfig);
+  if(!fetchConfig->hasGroup(groupName)) {
+    QSKIP("This test requires a config file with Discogs settings.", SkipAll);
+  }
+  KConfigGroup fetchConfigGroup(fetchConfig, groupName);
 
   Tellico::Import::DiscogsImporter imp;
   QVERIFY(!imp.canImport(Tellico::Data::Collection::Book));
@@ -70,7 +76,7 @@ void DiscogsTest::testImport() {
   KSharedConfig::Ptr config = KSharedConfig::openConfig(QString(), KConfig::SimpleConfig);
   KConfigGroup cg(config, QStringLiteral("ImportOptions - Discogs"));
   cg.writeEntry("User ID", QStringLiteral("tellico-robby"));
-  // need to add token to get images
+  cg.writeEntry("API Key", fetchConfigGroup.readEntry("API Key"));
   config->sync();
   imp.setConfig(config);
 
@@ -88,11 +94,11 @@ void DiscogsTest::testImport() {
   QCOMPARE(entry->field(QStringLiteral("label")), QStringLiteral("First Night Records"));
   QCOMPARE(entry->field(QStringLiteral("genre")), QStringLiteral("Musical"));
   QCOMPARE(entry->field(QStringLiteral("artist")), QStringLiteral("Alain Boublil; Claude-Michel Schönberg"));
-//  QCOMPARE(entry->field(QStringLiteral("rating")), QStringLiteral("4"));
+  QCOMPARE(entry->field(QStringLiteral("rating")), QStringLiteral("4"));
 
-//  QVERIFY(!entry->field(QStringLiteral("cover")).isEmpty());
-//  QVERIFY(!entry->field(QStringLiteral("cover")).contains(QLatin1Char('/')));
-//  QVERIFY(!entry->field(QStringLiteral("comments")).isEmpty());
+  QVERIFY(!entry->field(QStringLiteral("cover")).isEmpty());
+  QVERIFY(!entry->field(QStringLiteral("cover")).contains(QLatin1Char('/')));
+  QVERIFY(!entry->field(QStringLiteral("comments")).isEmpty());
 }
 
 void DiscogsTest::testWidget() {
@@ -101,7 +107,6 @@ void DiscogsTest::testWidget() {
   KSharedConfig::Ptr config = KSharedConfig::openConfig(QString(), KConfig::SimpleConfig);
   KConfigGroup cg(config, QStringLiteral("ImportOptions - Discogs"));
   cg.writeEntry("User ID", QStringLiteral("tellico-robby"));
-  // need to add token to get images
   config->sync();
   importer.setConfig(config);
 
