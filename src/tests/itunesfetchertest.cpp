@@ -128,7 +128,7 @@ void ItunesFetcherTest::testFirefly() {
   cg.writeEntry("Custom Fields", QStringLiteral("itunes,episode"));
 
   Tellico::Fetch::FetchRequest request(Tellico::Data::Collection::Video, Tellico::Fetch::Keyword,
-                                       QStringLiteral("Firefly"));
+                                       QStringLiteral("Firefly serenity"));
   Tellico::Fetch::Fetcher::Ptr fetcher(new Tellico::Fetch::ItunesFetcher(this));
   fetcher->readConfig(cg);
 
