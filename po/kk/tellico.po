@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 03:12+0000\n"
+"POT-Creation-Date: 2026-12-25 03:10+0000\n"
 "PO-Revision-Date: 2013-07-11 02:26+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -2860,52 +2860,52 @@ msgstr "Шынымен осы жазуларын өшірмексіз бе?"
 msgid "Delete Multiple Entries"
 msgstr "Бірнеше жазуларын өшіру"
 
-#: src/controller.cpp:525
+#: src/controller.cpp:528
 #, kde-format
 msgid "&Sort By"
 msgstr "&Не бойынша реттеу"
 
-#: src/controller.cpp:587 src/mainwindow.cpp:576
+#: src/controller.cpp:590 src/mainwindow.cpp:576
 #, kde-format
 msgid "&Edit Entry..."
 msgstr "Жа&зуды өңдеу..."
 
-#: src/controller.cpp:588 src/mainwindow.cpp:583
+#: src/controller.cpp:591 src/mainwindow.cpp:583
 #, kde-format
 msgid "D&uplicate Entry"
 msgstr "Жазуды қ&осарлау"
 
-#: src/controller.cpp:589 src/mainwindow.cpp:667
+#: src/controller.cpp:592 src/mainwindow.cpp:667
 #, kde-format
 msgid "&Update Entry"
 msgstr "&Жазуды жаңарту"
 
-#: src/controller.cpp:590 src/mainwindow.cpp:590
+#: src/controller.cpp:593 src/mainwindow.cpp:590
 #, kde-format
 msgid "&Delete Entry"
 msgstr "Жазуды ө&шіру"
 
-#: src/controller.cpp:593
+#: src/controller.cpp:596
 #, kde-format
 msgid "&Edit Entries..."
 msgstr "Жазуларын &өзгерту..."
 
-#: src/controller.cpp:594
+#: src/controller.cpp:597
 #, kde-format
 msgid "D&uplicate Entries"
 msgstr "Жазуын қ&осарлау"
 
-#: src/controller.cpp:595
+#: src/controller.cpp:598
 #, kde-format
 msgid "&Update Entries"
 msgstr "Жазуларын ж&аңарту"
 
-#: src/controller.cpp:596
+#: src/controller.cpp:599
 #, kde-format
 msgid "&Delete Entries"
 msgstr "Жазуларын ө&шіру"
 
-#: src/controller.cpp:653
+#: src/controller.cpp:656
 #, kde-format
 msgid ""
 "The following items are already loaned, but Tellico does not currently "
