@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tellico 1.2\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 01:02+0000\n"
+"POT-Creation-Date: 2026-12-25 01:03+0000\n"
 "PO-Revision-Date: 2025-10-05 00:41+0100\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -2800,52 +2800,52 @@ msgstr ""
 msgid "Delete Multiple Entries"
 msgstr "Șterge carte"
 
-#: src/controller.cpp:525
+#: src/controller.cpp:528
 #, fuzzy, kde-format
 msgid "&Sort By"
 msgstr "Ies..."
 
-#: src/controller.cpp:587 src/mainwindow.cpp:576
+#: src/controller.cpp:590 src/mainwindow.cpp:576
 #, fuzzy, kde-format
 msgid "&Edit Entry..."
 msgstr "Șterge carte"
 
-#: src/controller.cpp:588 src/mainwindow.cpp:583
+#: src/controller.cpp:591 src/mainwindow.cpp:583
 #, fuzzy, kde-format
 msgid "D&uplicate Entry"
 msgstr "Șterge carte"
 
-#: src/controller.cpp:589 src/mainwindow.cpp:667
+#: src/controller.cpp:592 src/mainwindow.cpp:667
 #, fuzzy, kde-format
 msgid "&Update Entry"
 msgstr "Șterge carte"
 
-#: src/controller.cpp:590 src/mainwindow.cpp:590
+#: src/controller.cpp:593 src/mainwindow.cpp:590
 #, fuzzy, kde-format
 msgid "&Delete Entry"
 msgstr "Șterge carte"
 
-#: src/controller.cpp:593
+#: src/controller.cpp:596
 #, fuzzy, kde-format
 msgid "&Edit Entries..."
 msgstr "Șterge carte"
 
-#: src/controller.cpp:594
+#: src/controller.cpp:597
 #, fuzzy, kde-format
 msgid "D&uplicate Entries"
 msgstr "Șterge carte"
 
-#: src/controller.cpp:595
+#: src/controller.cpp:598
 #, fuzzy, kde-format
 msgid "&Update Entries"
 msgstr "Șterge carte"
 
-#: src/controller.cpp:596
+#: src/controller.cpp:599
 #, fuzzy, kde-format
 msgid "&Delete Entries"
 msgstr "Șterge carte"
 
-#: src/controller.cpp:653
+#: src/controller.cpp:656
 #, kde-format
 msgid ""
 "The following items are already loaned, but Tellico does not currently "

@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tellico\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 01:02+0000\n"
+"POT-Creation-Date: 2026-12-25 01:03+0000\n"
 "PO-Revision-Date: 2026-10-11 15:52+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -2841,52 +2841,52 @@ msgstr "Haluatko varmasti poistaa nämä tietueet?"
 msgid "Delete Multiple Entries"
 msgstr "Poista useita tietueita"
 
-#: src/controller.cpp:525
+#: src/controller.cpp:528
 #, kde-format
 msgid "&Sort By"
 msgstr "La&jittelu"
 
-#: src/controller.cpp:587 src/mainwindow.cpp:576
+#: src/controller.cpp:590 src/mainwindow.cpp:576
 #, kde-format
 msgid "&Edit Entry..."
 msgstr "&Muokkaa tietuetta…"
 
-#: src/controller.cpp:588 src/mainwindow.cpp:583
+#: src/controller.cpp:591 src/mainwindow.cpp:583
 #, kde-format
 msgid "D&uplicate Entry"
 msgstr "&Monista tietue"
 
-#: src/controller.cpp:589 src/mainwindow.cpp:667
+#: src/controller.cpp:592 src/mainwindow.cpp:667
 #, kde-format
 msgid "&Update Entry"
 msgstr "Päi&vitä tietue"
 
-#: src/controller.cpp:590 src/mainwindow.cpp:590
+#: src/controller.cpp:593 src/mainwindow.cpp:590
 #, kde-format
 msgid "&Delete Entry"
 msgstr "&Poista tietue"
 
-#: src/controller.cpp:593
+#: src/controller.cpp:596
 #, kde-format
 msgid "&Edit Entries..."
 msgstr "&Muokkaa tietueita…"
 
-#: src/controller.cpp:594
+#: src/controller.cpp:597
 #, kde-format
 msgid "D&uplicate Entries"
 msgstr "Monista tietueet (x2)"
 
-#: src/controller.cpp:595
+#: src/controller.cpp:598
 #, kde-format
 msgid "&Update Entries"
 msgstr "Pä&ivitä tietueet"
 
-#: src/controller.cpp:596
+#: src/controller.cpp:599
 #, kde-format
 msgid "&Delete Entries"
 msgstr "Pois&ta tietueet"
 
-#: src/controller.cpp:653
+#: src/controller.cpp:656
 #, kde-format
 msgid ""
 "The following items are already loaned, but Tellico does not currently "

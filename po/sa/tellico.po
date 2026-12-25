@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tellico\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 01:02+0000\n"
+"POT-Creation-Date: 2026-12-25 01:03+0000\n"
 "PO-Revision-Date: 2024-12-25 19:40+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -2818,52 +2818,52 @@ msgstr "किं भवान् वास्तवमेव एताः प�
 msgid "Delete Multiple Entries"
 msgstr "अनेकाः प्रविष्टयः विलोपयन्तु"
 
-#: src/controller.cpp:525
+#: src/controller.cpp:528
 #, kde-format
 msgid "&Sort By"
 msgstr "&Sort By"
 
-#: src/controller.cpp:587 src/mainwindow.cpp:576
+#: src/controller.cpp:590 src/mainwindow.cpp:576
 #, kde-format
 msgid "&Edit Entry..."
 msgstr "&प्रविष्टिः सम्पादयतु..."
 
-#: src/controller.cpp:588 src/mainwindow.cpp:583
+#: src/controller.cpp:591 src/mainwindow.cpp:583
 #, kde-format
 msgid "D&uplicate Entry"
 msgstr "D&uplicate प्रविष्टि"
 
-#: src/controller.cpp:589 src/mainwindow.cpp:667
+#: src/controller.cpp:592 src/mainwindow.cpp:667
 #, kde-format
 msgid "&Update Entry"
 msgstr "&प्रविष्टि अद्यतन करें"
 
-#: src/controller.cpp:590 src/mainwindow.cpp:590
+#: src/controller.cpp:593 src/mainwindow.cpp:590
 #, kde-format
 msgid "&Delete Entry"
 msgstr "&प्रविष्टिः विलोपयतु"
 
-#: src/controller.cpp:593
+#: src/controller.cpp:596
 #, kde-format
 msgid "&Edit Entries..."
 msgstr "&प्रविष्टयः सम्पादयतु..."
 
-#: src/controller.cpp:594
+#: src/controller.cpp:597
 #, kde-format
 msgid "D&uplicate Entries"
 msgstr "D&uplicate प्रविष्टयः"
 
-#: src/controller.cpp:595
+#: src/controller.cpp:598
 #, kde-format
 msgid "&Update Entries"
 msgstr "&प्रविष्टियों अद्यतन करें"
 
-#: src/controller.cpp:596
+#: src/controller.cpp:599
 #, kde-format
 msgid "&Delete Entries"
 msgstr "&प्रविष्टयः विलोपयन्तु"
 
-#: src/controller.cpp:653
+#: src/controller.cpp:656
 #, kde-format
 msgid ""
 "The following items are already loaned, but Tellico does not currently "

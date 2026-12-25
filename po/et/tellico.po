@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tellico\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 01:02+0000\n"
+"POT-Creation-Date: 2026-12-25 01:03+0000\n"
 "PO-Revision-Date: 2020-06-03 20:36+0300\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -2857,52 +2857,52 @@ msgstr "Kas tõesti kustutada need kirjed?"
 msgid "Delete Multiple Entries"
 msgstr "Mitme kirje kustutamine"
 
-#: src/controller.cpp:525
+#: src/controller.cpp:528
 #, kde-format
 msgid "&Sort By"
 msgstr "&Sorteerimine"
 
-#: src/controller.cpp:587 src/mainwindow.cpp:576
+#: src/controller.cpp:590 src/mainwindow.cpp:576
 #, kde-format
 msgid "&Edit Entry..."
 msgstr "&Muuda kirjet..."
 
-#: src/controller.cpp:588 src/mainwindow.cpp:583
+#: src/controller.cpp:591 src/mainwindow.cpp:583
 #, kde-format
 msgid "D&uplicate Entry"
 msgstr "Kl&ooni kirje"
 
-#: src/controller.cpp:589 src/mainwindow.cpp:667
+#: src/controller.cpp:592 src/mainwindow.cpp:667
 #, kde-format
 msgid "&Update Entry"
 msgstr "Kirje &uuendamine"
 
-#: src/controller.cpp:590 src/mainwindow.cpp:590
+#: src/controller.cpp:593 src/mainwindow.cpp:590
 #, kde-format
 msgid "&Delete Entry"
 msgstr "&Kustuta kirje"
 
-#: src/controller.cpp:593
+#: src/controller.cpp:596
 #, kde-format
 msgid "&Edit Entries..."
 msgstr "&Muuda kirjeid..."
 
-#: src/controller.cpp:594
+#: src/controller.cpp:597
 #, kde-format
 msgid "D&uplicate Entries"
 msgstr "Kl&ooni kirjed"
 
-#: src/controller.cpp:595
+#: src/controller.cpp:598
 #, kde-format
 msgid "&Update Entries"
 msgstr "&Uuenda kirjeid"
 
-#: src/controller.cpp:596
+#: src/controller.cpp:599
 #, kde-format
 msgid "&Delete Entries"
 msgstr "&Kustuta kirjed"
 
-#: src/controller.cpp:653
+#: src/controller.cpp:656
 #, kde-format
 msgid ""
 "The following items are already loaned, but Tellico does not currently "

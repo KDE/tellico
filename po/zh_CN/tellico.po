@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 01:02+0000\n"
+"POT-Creation-Date: 2026-12-25 01:03+0000\n"
 "PO-Revision-Date: 2024-04-22 16:05\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -2772,52 +2772,52 @@ msgstr "您真的想要删除这些条目吗？"
 msgid "Delete Multiple Entries"
 msgstr "删除多个条目"
 
-#: src/controller.cpp:525
+#: src/controller.cpp:528
 #, kde-format
 msgid "&Sort By"
 msgstr "排序方式(&S)"
 
-#: src/controller.cpp:587 src/mainwindow.cpp:576
+#: src/controller.cpp:590 src/mainwindow.cpp:576
 #, kde-format
 msgid "&Edit Entry..."
 msgstr "编辑条目(&E)..."
 
-#: src/controller.cpp:588 src/mainwindow.cpp:583
+#: src/controller.cpp:591 src/mainwindow.cpp:583
 #, kde-format
 msgid "D&uplicate Entry"
 msgstr "复制条目(&U)"
 
-#: src/controller.cpp:589 src/mainwindow.cpp:667
+#: src/controller.cpp:592 src/mainwindow.cpp:667
 #, kde-format
 msgid "&Update Entry"
 msgstr "更新条目(&U)"
 
-#: src/controller.cpp:590 src/mainwindow.cpp:590
+#: src/controller.cpp:593 src/mainwindow.cpp:590
 #, kde-format
 msgid "&Delete Entry"
 msgstr "删除条目(&D)"
 
-#: src/controller.cpp:593
+#: src/controller.cpp:596
 #, kde-format
 msgid "&Edit Entries..."
 msgstr "编辑条目(&E)..."
 
-#: src/controller.cpp:594
+#: src/controller.cpp:597
 #, kde-format
 msgid "D&uplicate Entries"
 msgstr "复制条目(&U)"
 
-#: src/controller.cpp:595
+#: src/controller.cpp:598
 #, kde-format
 msgid "&Update Entries"
 msgstr "更新条目(&U)"
 
-#: src/controller.cpp:596
+#: src/controller.cpp:599
 #, kde-format
 msgid "&Delete Entries"
 msgstr "删除条目(&D)"
 
-#: src/controller.cpp:653
+#: src/controller.cpp:656
 #, kde-format
 msgid ""
 "The following items are already loaned, but Tellico does not currently "
