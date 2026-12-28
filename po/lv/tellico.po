@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the tellico package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: tellico\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 01:03+0000\n"
-"PO-Revision-Date: 2025-11-11 18:58+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -132,7 +133,7 @@ msgstr "Atsauču atslēgu pārvaldnieks"
 #: src/bibtexkeydialog.cpp:59 src/bibtexkeydialog.cpp:97
 #, kde-format
 msgid "Checking for entries with duplicate citation keys..."
-msgstr "Pārbauda ierakstus, kuros dublējas atsauču atslēgas..."
+msgstr "Pārbauda ierakstus, kuros dublējas atsauču atslēgas…"
 
 #: src/bibtexkeydialog.cpp:69
 #, kde-format
@@ -147,15 +148,15 @@ msgstr "Filtrēt dublikātus"
 #: src/bibtexkeydialog.cpp:107
 #, kde-format
 msgid "There are no duplicate citation keys."
-msgstr "Nav dublējošos atsauču atslēgu."
+msgstr "Nav dublētu atsauču atslēgu."
 
 #: src/bibtexkeydialog.cpp:110
 #, kde-format
 msgid "There is %1 duplicate citation key."
 msgid_plural "There are %1 duplicate citation keys."
-msgstr[0] "%1 atsauču atslēga dublējas"
-msgstr[1] "%1 atsauču atslēgas dublējas"
-msgstr[2] "%1 atsauču atslēgas dublējas"
+msgstr[0] "%1 atsauču atslēga dublējas."
+msgstr[1] "%1 atsauču atslēgas dublējas."
+msgstr[2] "%1 atsauču atslēgas dublējas."
 
 #: src/borrowerdialog.cpp:74
 #, kde-format
@@ -207,7 +208,7 @@ msgstr "Grupu kopsavilkuma ziņojums"
 #: src/charts/yeardistributionreport.cpp:134
 #, kde-format
 msgid "Year Distribution"
-msgstr "Izdošanas gads"
+msgstr "Gadu sadalījums"
 
 #: src/charts/yeardistributionreport.cpp:159
 #, kde-format
@@ -286,7 +287,7 @@ msgstr "Datorspēļu kolekcija"
 #: src/collectionfactory.cpp:94
 #, kde-format
 msgid "File Catalog"
-msgstr "Dokumentu katalogs"
+msgstr "Datņu katalogs"
 
 #: src/collectionfactory.cpp:95
 #, kde-format
@@ -351,7 +352,7 @@ msgid ""
 "Move this field down in the list. The list order is important for the layout "
 "of the entry editor."
 msgstr ""
-"Pārvietot šo lauku zemāk sarakstā. Saraksta kārtība ir svarīga ieraktu "
+"Pārvietot šo lauku lejup sarakstā. Saraksta kārtība ir svarīga ierakstu "
 "redaktora izkārtojumam."
 
 #: src/collectionfieldsdialog.cpp:153
@@ -432,7 +433,7 @@ msgstr "<i>Datuma</i> lauku var izmantot ar dienas, mēneša un gada vērtībām
 #: src/collectionfieldsdialog.cpp:188
 #, kde-format
 msgid "A <i>Rating</i> field uses stars to show a rating number. "
-msgstr "<i>Reitinga</i> lauks satur zvaigznītes, kas norāda reitingu. "
+msgstr "<i>Vērtējuma</i> lauks satur zvaigznītes, kas norāda vērtējumu. "
 
 #: src/collectionfieldsdialog.cpp:198
 #, kde-format
@@ -447,7 +448,7 @@ msgstr "Lauka kategorija nosaka, kur redaktorā atradīsies lauks."
 #: src/collectionfieldsdialog.cpp:220
 #, kde-format
 msgid "Set &properties..."
-msgstr "Iestatīt ī&pašības..."
+msgstr "Iestatīt ī&pašības…"
 
 #: src/collectionfieldsdialog.cpp:224
 #, kde-format
@@ -497,8 +498,9 @@ msgid ""
 "value template. Named fields, such as \"%{year} %{title}\", get substituted "
 "in the value."
 msgstr ""
-"Atvasinātā vērtības veidojas no lauku vērtībā saskaņā ar to vērtības veidni. "
-"Nosauktus lauki, piemēram, „%{year} %{title}“ programma vērtībā aizvieto."
+"Atvasinātās vērtības veido no citu lauku vērtībām saskaņā ar vērtības "
+"veidni. Nosauktie lauki, piemēram, „%{year} %{title}“, vērtībā tiek aizstāti "
+"ar to vērtībām."
 
 #: src/collectionfieldsdialog.cpp:270
 #, kde-format
@@ -529,12 +531,12 @@ msgstr "Formāta opcijas:"
 #: src/collectionfieldsdialog.cpp:294
 #, kde-format
 msgid "No formatting"
-msgstr "Bez formatējums"
+msgstr "Bez formatējuma"
 
 #: src/collectionfieldsdialog.cpp:295
 #, kde-format
 msgid "Allow auto-capitalization only"
-msgstr "Atļaut tikai automātiskus lielos un mazos burtus"
+msgstr "Atļaut tikai automātiskus lielos sākumburtus"
 
 #: src/collectionfieldsdialog.cpp:296
 #, kde-format
@@ -576,7 +578,7 @@ msgid ""
 "If checked, Tellico will parse the values in the field for multiple values, "
 "separated by a semi-colon."
 msgstr ""
-"Ja atzīmēts, „Tellico“, analizēs lauku, meklējot vairākas vērtības, kas "
+"Ja atzīmēts, „Tellico“ analizēs lauku, meklējot vairākas vērtības, kas "
 "atdalītas ar semikolu."
 
 #: src/collectionfieldsdialog.cpp:310
@@ -609,13 +611,13 @@ msgid ""
 "modified values or cancel and revert to the current ones?</qt>"
 msgstr ""
 "<qt>Atļauto vērtību noņemšana no <i>%1</i> lauka, kas jau eksistē kolekcijā, "
-"var sabojāt datus. Vai vēlaties paturēt modificētās vērtības vai tās atcelt "
-"un atgriezties pie pašreizējām?</qt>"
+"var sabojāt datus. Vai vēlaties paturēt mainītās vērtības vai tās atcelt un "
+"atgriezties pie pašreizējām?</qt>"
 
 #: src/collectionfieldsdialog.cpp:416
 #, kde-format
 msgid "Keep modified values"
-msgstr "Paturēt modificētās vērtības"
+msgstr "Paturēt mainītās vērtības"
 
 #: src/collectionfieldsdialog.cpp:519 src/collectionfieldsdialog.cpp:523
 #, kde-format
@@ -633,8 +635,8 @@ msgid ""
 "<qt><p>Do you really want to revert the properties for the <em>%1</em> field "
 "back to their default values?</p></qt>"
 msgstr ""
-"<qt><p>Vai tiešām vēlaties atiestatīt īpašības <em>%1</em> laukam uz to "
-"noklusējuma vērtību?</p></qt>"
+"<qt><p>Vai tiešām vēlaties atiestatīt lauka <em>%1</em> īpašības uz to "
+"noklusējuma vērtībām?</p></qt>"
 
 #: src/collectionfieldsdialog.cpp:836
 #, kde-format
@@ -665,7 +667,7 @@ msgstr "Lauks ar šādu nosaukumu jau pastāv. Ievadiet citu nosaukumu."
 #: src/collectionfieldsdialog.cpp:955
 #, kde-format
 msgid "<qt>The category may not be empty. Please enter a category.</qt>"
-msgstr "<qt>Šī kategorija var nebūt tukša. Ievadiet kategoriju.</qt>"
+msgstr "<qt>Kategorija nedrīkst būt tukša. Ievadiet kategoriju.</qt>"
 
 #: src/collectionfieldsdialog.cpp:963
 #, kde-format
@@ -693,7 +695,7 @@ msgid ""
 "must be less than the higher bound. Please enter different low and high "
 "properties."
 msgstr ""
-"Reitinga lauka vērtības diapazonam jābūt starp 1 un 10, kā arī zemākajai "
+"Vērtējuma lauka vērtības diapazonam jābūt starp 1 un 10, kā arī zemākajai "
 "vērtībai ir jābūt zemākai par augstāko vērtību. Ievadiet atšķirīgas zemākās "
 "un augstākās vērtības."
 
@@ -762,7 +764,7 @@ msgstr "„Bibtex“ atslēga"
 #: src/translators/gcstarimporter.cpp:118
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: src/collections/bibtexcollection.cpp:101
 #, kde-format
@@ -846,7 +848,7 @@ msgstr "Mēnesis"
 #: src/collections/bibtexcollection.cpp:186 src/field.cpp:247
 #, kde-format
 msgid "Number"
-msgstr "Skaits"
+msgstr "Numurs"
 
 #: src/collections/bibtexcollection.cpp:191
 #, kde-format
@@ -912,7 +914,7 @@ msgstr "URL"
 #: src/fetch/z3950fetcher.cpp:574
 #, kde-format
 msgid "Abstract"
-msgstr "Abstrakts"
+msgstr "Anotācija"
 
 #: src/collections/bibtexcollection.cpp:245
 #, kde-format
@@ -989,7 +991,7 @@ msgstr "Apraksts"
 #: src/collections/winecollection.cpp:109 src/field.cpp:252
 #, kde-format
 msgid "Rating"
-msgstr "Reitings"
+msgstr "Vērtējums"
 
 #: src/collections/boardgamecollection.cpp:99
 #: src/collections/bookcollection.cpp:72 src/collections/cardcollection.cpp:89
@@ -1047,7 +1049,7 @@ msgstr "Aizdots"
 #: src/collections/videocollection.cpp:214
 #, kde-format
 msgid "Cover"
-msgstr "Vāciņš"
+msgstr "Vāks"
 
 #: src/collections/boardgamecollection.cpp:119
 #: src/collections/bookcollection.cpp:178
@@ -1352,8 +1354,7 @@ msgctxt ""
 "Poor"
 msgid "Mint,Near Mint,Very Fine,Fine,Very Good,Good,Fair,Poor"
 msgstr ""
-"Nevainojama,Gandrīz nevainojama, Izcila, Lieliska, Ļoti laba, Laba, Vidēja, "
-"Slikta"
+"Nevainojama,Gandrīz nevainojama,Izcila,Lieliska,Ļoti laba,Laba,Vidēja,Slikta"
 
 #: src/collections/filecatalog.cpp:34
 #, kde-format
@@ -1374,7 +1375,7 @@ msgstr "Mape"
 #: src/collections/filecatalog.cpp:69
 #, kde-format
 msgid "Mimetype"
-msgstr "MIME tipes"
+msgstr "MIME tips"
 
 #: src/collections/filecatalog.cpp:74
 #, kde-format
@@ -1404,7 +1405,7 @@ msgstr "Izveidota"
 #: src/collections/filecatalog.cpp:98
 #, kde-format
 msgid "Modified"
-msgstr "Modificēta"
+msgstr "Mainīta"
 
 #: src/collections/filecatalog.cpp:102
 #, kde-format
@@ -1440,13 +1441,13 @@ msgstr "Izstrādātājs"
 #: src/collections/gamecollection.cpp:86
 #, kde-format
 msgid "ESRB Rating"
-msgstr "ESRB reitings"
+msgstr "ESRB vērtējums"
 
 #: src/collections/gamecollection.cpp:94
 #: src/collections/videocollection.cpp:187
 #, kde-format
 msgid "Personal Rating"
-msgstr "Personīgais reitings"
+msgstr "Personīgais vērtējums"
 
 #: src/collections/gamecollection.cpp:99
 #, kde-format
@@ -1725,7 +1726,7 @@ msgstr "Krāsa"
 #: src/collections/stampcollection.cpp:83
 #, kde-format
 msgid "Scott#"
-msgstr "Skota Nr."
+msgstr "Scott Nr."
 
 #: src/collections/stampcollection.cpp:89
 #, kde-format
@@ -1737,12 +1738,12 @@ msgstr "Nevainojama,Izcila,Lieliska,Laba,Vidēja,Slikta"
 #: src/collections/stampcollection.cpp:96
 #, kde-format
 msgid "Cancelled"
-msgstr "Atcelts"
+msgstr "Dzēsta"
 
 #: src/collections/stampcollection.cpp:101
 #, kde-format
 msgid "Hinged"
-msgstr "Ar robiņiem"
+msgstr "Ar līmlapiņu"
 
 #: src/collections/stampcollection.cpp:106
 #, kde-format
@@ -1768,7 +1769,7 @@ msgstr "Mani video"
 #: src/fetch/upcitemdbfetcher.cpp:464
 #, kde-format
 msgid "VHS"
-msgstr " "
+msgstr "VHS"
 
 #: src/collections/videocollection.cpp:48
 #, kde-format
@@ -1943,7 +1944,7 @@ msgstr "Subtitru valodas"
 #: src/collections/videocollection.cpp:153
 #, kde-format
 msgid "Audio Tracks"
-msgstr "Audio valodas"
+msgstr "Audio celiņi"
 
 #: src/collections/videocollection.cpp:159
 #, kde-format
@@ -1996,17 +1997,17 @@ msgstr "Ražotājs"
 #: src/collections/winecollection.cpp:56
 #, kde-format
 msgid "Appellation"
-msgstr "Apelācija"
+msgstr "Cilmes vieta"
 
 #: src/collections/winecollection.cpp:62
 #, kde-format
 msgid "Varietal"
-msgstr "Viena vīnogu šķirne"
+msgstr "Vīnogu šķirne"
 
 #: src/collections/winecollection.cpp:68
 #, kde-format
 msgid "Vintage"
-msgstr "Vintāža"
+msgstr "Ražas gads"
 
 #: src/collections/winecollection.cpp:74
 #, kde-format
@@ -2068,7 +2069,7 @@ msgstr "Sapludināt kolekciju"
 #: src/commands/collectioncommand.cpp:62
 #, kde-format
 msgid "Replace Collection"
-msgstr "Aizvietot kolekciju"
+msgstr "Aizstāt kolekciju"
 
 #: src/commands/fieldcommand.cpp:59
 #, kde-format
@@ -2320,7 +2321,7 @@ msgstr "Datu avoti"
 #: src/configdialog.cpp:199
 #, kde-format
 msgid "General Options"
-msgstr "Pamata opcijas"
+msgstr "Vispārīgās opcijas"
 
 #: src/configdialog.cpp:210
 #, kde-format
@@ -2332,7 +2333,7 @@ msgstr "&Ieslēdzot, atvērt pēdējo atvērto datni"
 msgid ""
 "If checked, the file that was last open will be re-opened at program start-"
 "up."
-msgstr "Ja atzīmēs, palaižot programmu, atvērsies pēdējā atvērtā datne."
+msgstr "Ja atzīmēts, palaižot lietotni, atvērsies pēdējā atvērtā datne."
 
 #: src/configdialog.cpp:216
 #, kde-format
@@ -2372,7 +2373,7 @@ msgstr "Saglabāt attēlus datnēs kopā ar datiem"
 #: src/configdialog.cpp:231
 #, kde-format
 msgid "Store images in common application directory"
-msgstr "Saglabāt attēlos kopējā programmas mapē"
+msgstr "Saglabāt attēlus kopējā lietotnes mapē"
 
 #: src/configdialog.cpp:232
 #, kde-format
@@ -2387,8 +2388,8 @@ msgid ""
 "directory in the same location as the data file."
 msgstr ""
 "Attēlus var saglabāt pašā datu datnē, kas var palēnināt „Tellico“ darbību. "
-"Tāpat attēlus var saglabāt atsevišķi „Tellico“ programmas mapē, vai arī tajā "
-"pašā mapē, kur atrodas datu mapes."
+"Tāpat attēlus var saglabāt atsevišķi „Tellico“ lietotnes mapē vai arī mapē, "
+"kas atrodas tajā pašā vietā, kur datu datne."
 
 #: src/configdialog.cpp:260 src/configdialog.cpp:344
 #, kde-format
@@ -2398,7 +2399,7 @@ msgstr "Formatēšanas opcijas"
 #: src/configdialog.cpp:265
 #, kde-format
 msgid "Auto capitalize &titles and names"
-msgstr "Au&tomātiski nosaukumu un vārdu lielie burti"
+msgstr "Au&tomātiski lielie sākumburti nosaukumos un vārdos"
 
 #: src/configdialog.cpp:266
 #, kde-format
@@ -2413,7 +2414,7 @@ msgstr "Automātiski &formatēt nosaukumus un vārdus"
 #: src/configdialog.cpp:272 src/configdialog.cpp:350
 #, kde-format
 msgid "If checked, titles and names will be automatically formatted."
-msgstr "Ja atzīmēts, programma automātiski formatēs nosaukumus un vārdus."
+msgstr "Ja atzīmēts, lietotne automātiski formatēs nosaukumus un vārdus."
 
 #: src/configdialog.cpp:282
 #, kde-format
@@ -2441,7 +2442,7 @@ msgid ""
 "first word in a title. Multiple values should be separated by a semi-colon.</"
 "qt>"
 msgstr ""
-"<qt>vārdu saraksts, kas ir uzskatāmi par rakstiem, ja tie ir nosaukuma "
+"<qt>Vārdu saraksts, kas uzskatāmi par artikuliem, ja tie ir nosaukuma "
 "pirmais vārds. Vērtības ir atdalāmas ar semikolu.</qt>"
 
 #: src/configdialog.cpp:305
@@ -2455,7 +2456,7 @@ msgid ""
 "<qt>A list of suffixes which might be used in personal names. Multiple "
 "values should be separated by a semi-colon.</qt>"
 msgstr ""
-"<qt>Saraksts ar sufiksiem, ko var izmantot personvārdus. Vērtības ir "
+"<qt>Saraksts ar sufiksiem, ko var izmantot personvārdos. Vērtības ir "
 "atdalāmas ar semikolu.</qt>"
 
 #: src/configdialog.cpp:316
@@ -2470,7 +2471,7 @@ msgid ""
 "should be separated by a semi-colon.</qt>"
 msgstr ""
 "<qt>Saraksts ar prefiksiem, ko var izmantot uzvārdos. Vērtības ir atdalāmas "
-"ar semikolu</qt>"
+"ar semikolu.</qt>"
 
 #: src/configdialog.cpp:336
 #, kde-format
@@ -2490,7 +2491,7 @@ msgstr "&Drukāt lauku galvenes"
 #: src/configdialog.cpp:355 src/translators/htmlexporter.cpp:594
 #, kde-format
 msgid "If checked, the field names will be printed as table headers."
-msgstr "Ja atzīmēts, lauku nosaukumus izdrukās kā tabulu galvenes"
+msgstr "Ja atzīmēts, lauku nosaukumus izdrukās kā tabulu galvenes."
 
 #: src/configdialog.cpp:359
 #, kde-format
@@ -2515,7 +2516,7 @@ msgstr "Attēlu opcijas"
 #: src/configdialog.cpp:375
 #, kde-format
 msgid "Maximum image &width:"
-msgstr "Maksimālais attēla &platums"
+msgstr "Maksimālais attēla &platums:"
 
 #: src/configdialog.cpp:384
 #, kde-format
@@ -2567,7 +2568,7 @@ msgstr ""
 #: src/configdialog.cpp:446
 #, kde-format
 msgid "&Preview..."
-msgstr "&Priekšskatījums..."
+msgstr "&Priekšskatījums…"
 
 #: src/configdialog.cpp:447
 #, kde-format
@@ -2592,7 +2593,7 @@ msgstr "Fonts:"
 #: src/configdialog.cpp:477
 #, kde-format
 msgid "This font is passed to the template used in the Entry View."
-msgstr "Šis fonts ir padots uz veidni, kas izmantot ieraksta skatā."
+msgstr "Šis fonts tiek nodots veidnei, ko izmanto ieraksta skatā."
 
 #: src/configdialog.cpp:481
 #, kde-format
@@ -2612,7 +2613,7 @@ msgstr "Fona krāsa:"
 #: src/configdialog.cpp:506
 #, kde-format
 msgid "This color is passed to the template used in the Entry View."
-msgstr "Šī krāsa ir padota uz ieraksta skatā izmantoto veidni."
+msgstr "Šī krāsa tiek nodota veidnei, ko izmanto ieraksta skatā."
 
 #: src/configdialog.cpp:510
 #, kde-format
@@ -2642,7 +2643,7 @@ msgstr "Pārvaldīt veidnes"
 #: src/configdialog.cpp:556
 #, kde-format
 msgid "Install..."
-msgstr "Instalēt..."
+msgstr "Instalēt…"
 
 #: src/configdialog.cpp:560
 #, kde-format
@@ -2652,7 +2653,7 @@ msgstr "Klikšķiniet, lai tiešā veidā instalētu jaunu veidni."
 #: src/configdialog.cpp:564 src/configdialog.cpp:567
 #, kde-format
 msgid "Download..."
-msgstr "Lejupielādēt..."
+msgstr "Lejupielādēt…"
 
 #: src/configdialog.cpp:572
 #, kde-format
@@ -2662,12 +2663,12 @@ msgstr "Klikšķiniet, lai lejupielādētu papildu veidnes."
 #: src/configdialog.cpp:575
 #, kde-format
 msgid "Delete..."
-msgstr "Dzēst..."
+msgstr "Dzēst…"
 
 #: src/configdialog.cpp:579
 #, kde-format
 msgid "Click to select and remove installed templates."
-msgstr "Klikšķiniet, lai atlasītu no noņemtu instalētās veidnes."
+msgstr "Klikšķiniet, lai atlasītu un noņemtu instalētās veidnes."
 
 #: src/configdialog.cpp:611
 #, kde-format
@@ -2701,7 +2702,7 @@ msgstr "Filtrēt pēc tipa:"
 #: src/configdialog.cpp:665
 #, kde-format
 msgid "&New..."
-msgstr "&Jauns..."
+msgstr "&Jauns…"
 
 #: src/configdialog.cpp:667
 #, kde-format
@@ -2711,7 +2712,7 @@ msgstr "Klikšķiniet, lai pievienotu jaunu datu avotu."
 #: src/configdialog.cpp:668
 #, kde-format
 msgid "&Modify..."
-msgstr "&Modificēt..."
+msgstr "&Modificēt…"
 
 #: src/configdialog.cpp:670
 #, kde-format
@@ -2744,7 +2745,7 @@ msgstr "XSL datnes"
 #: src/configdialog.cpp:1124
 #, kde-format
 msgid "Template Packages"
-msgstr "Veidnes pakotnes"
+msgstr "Veidņu pakotnes"
 
 #: src/configdialog.cpp:1125 src/importdialog.cpp:486 src/mainwindow.cpp:1249
 #: src/mainwindow.cpp:1430 src/reportdialog.cpp:424 src/reportdialog.cpp:439
@@ -2787,19 +2788,19 @@ msgstr "Šobrīd attēli ir saglabāti <em>%1</em>"
 #, kde-format
 msgctxt "%1 refers to a directory, %2 to a file name"
 msgid "Images will be moved from <em>%1</em> to <em>%2</em>"
-msgstr "Attēlus programma pārvietos no <em>%1</em> uz <em>%2</em>"
+msgstr "Attēlus lietotne pārvietos no <em>%1</em> uz <em>%2</em>"
 
 #: src/configdialog.cpp:1209
 #, kde-format
 msgctxt "%1 refers to a file name, %2 to a directory"
 msgid "Images will be moved from <em>%1</em> to <em>%2</em>"
-msgstr "Attēlus programma pārvietos no <em>%1</em> uz <em>%2</em>"
+msgstr "Attēlus lietotne pārvietos no <em>%1</em> uz <em>%2</em>"
 
 #: src/configdialog.cpp:1213
 #, kde-format
 msgctxt "%1 and %2 are both directories"
 msgid "Images will be moved from <em>%1</em> to <em>%2</em>"
-msgstr "Attēlus programma pārvietos no <em>%1</em> uz <em>%2</em>"
+msgstr "Attēlus lietotne pārvietos no <em>%1</em> uz <em>%2</em>"
 
 #: src/controller.cpp:137 src/controller.cpp:189 src/fetchdialog.cpp:320
 #: src/fetchdialog.cpp:421 src/fetchdialog.cpp:556 src/fetchdialog.cpp:617
@@ -2821,7 +2822,7 @@ msgstr "Dzēst ierakstu"
 #: src/controller.cpp:371
 #, kde-format
 msgid "Do you really want to delete these entries?"
-msgstr "Vai tiešām vēlies dzēst šos ierakstus?"
+msgstr "Vai tiešām vēlaties dzēst šos ierakstus?"
 
 #: src/controller.cpp:375
 #, kde-format
@@ -2836,7 +2837,7 @@ msgstr "&Kārtot pēc"
 #: src/controller.cpp:590 src/mainwindow.cpp:576
 #, kde-format
 msgid "&Edit Entry..."
-msgstr "&Rediģēt ierakstu..."
+msgstr "&Rediģēt ierakstu…"
 
 #: src/controller.cpp:591 src/mainwindow.cpp:583
 #, kde-format
@@ -2856,7 +2857,7 @@ msgstr "&Dzēst ierakstu"
 #: src/controller.cpp:596
 #, kde-format
 msgid "&Edit Entries..."
-msgstr "&Rediģēt ierakstus..."
+msgstr "&Rediģēt ierakstus…"
 
 #: src/controller.cpp:597
 #, kde-format
@@ -2881,13 +2882,13 @@ msgid ""
 "of items to lend."
 msgstr ""
 "Šīs vienības ir jau aizdotas, bet „Tellico“ šobrīd neatbalsta vienas "
-"vienības aizdošanu vairākas reizes. Programma tās noņems no aizdodamo "
-"vienību saraksta."
+"vienības aizdošanu vairākas reizes. Lietotne tās noņems no aizdodamo vienību "
+"saraksta."
 
 #: src/core/filehandler.cpp:155
 #, kde-format
 msgid "There is an XML parsing error in line %1, column %2."
-msgstr "XML parsēšanas kļūda %1. rindiņā, %2. kolonnā"
+msgstr "XML parsēšanas kļūda %1. rindiņā, %2. kolonnā."
 
 #: src/core/filehandler.cpp:159
 #, kde-format
@@ -2931,7 +2932,7 @@ msgid ""
 "appended. No changes are being made to the current collection."
 msgstr ""
 "Pievienot iespējams tikai kolekcijas ar tādu pašu ierakstu tipu, kāds ir "
-"pašreizējai. Šoreiz pašreizējā kolekcijā programma nekādas izmaiņas neveiks."
+"pašreizējai. Šoreiz pašreizējā kolekcijā lietotne nekādas izmaiņas neveiks."
 
 #: src/core/tellico_strings.cpp:34
 msgid ""
@@ -2939,7 +2940,7 @@ msgid ""
 "merged. No changes are being made to the current collection."
 msgstr ""
 "Sapludināt iespējams tikai kolekcijas ar tādu pašu ierakstu tipu, kāds ir "
-"pašreizējai. Šoreiz pašreizējā kolekcijā programma nekādas izmaiņas neveiks."
+"pašreizējai. Šoreiz pašreizējā kolekcijā lietotne nekādas izmaiņas neveiks."
 
 #: src/core/tellico_strings.cpp:37
 #, kde-format
@@ -2948,7 +2949,7 @@ msgstr "„Tellico“ neizdodas ielādēt attēlu no datnes — „%1“."
 
 #: src/core/tellico_strings.cpp:39
 msgid "Untitled"
-msgstr "Nenosaukts"
+msgstr "Bez nosaukuma"
 
 #: src/core/tellico_strings.cpp:40
 #, kde-format
@@ -2956,16 +2957,15 @@ msgid "This information was freely provided by <a href=\"%1\">%2</a>."
 msgstr "Šo informāciju brīvi sniedza <a href=\"%1\">%2</a>."
 
 #: src/core/tellico_strings.cpp:41
-#, fuzzy
-#| msgid "The rate limit has been exceeded."
 msgid "The data request limit has been reached."
-msgstr "Ir pārsniegts izmantošanas ierobežojums."
+msgstr "Ir sasniegts datu pieprasījumu ierobežojums."
 
 #: src/core/tellico_strings.cpp:43
 #, kde-format
 msgctxt "%1 is the remaining minutes"
 msgid "The data request limit has been reached and will reset in %1 min(s)."
 msgstr ""
+"Ir sasniegts datu pieprasījumu ierobežojums; tas tiks atiestatīts pēc %1 min."
 
 #: src/core/tellico_strings.cpp:46
 msgid "Features"
@@ -2980,7 +2980,7 @@ msgstr "Citi cilvēki"
 #: src/translators/pdfimporter.cpp:232
 #, kde-format
 msgid "Publishing"
-msgstr "Izdevums"
+msgstr "Izdošana"
 
 #: src/core/tellico_strings.cpp:49
 msgid "Classification"
@@ -3011,7 +3011,7 @@ msgstr "Paslēpt šo kolonnu"
 #: src/detailedlistview.cpp:539
 #, kde-format
 msgid "Resize to Content"
-msgstr "Mainīt izmēru uz saturu"
+msgstr "Pielāgot izmēru saturam"
 
 #: src/detailedlistview.cpp:544
 #, kde-format
@@ -3026,7 +3026,7 @@ msgstr "Slēpt visas kolonnas"
 #: src/document.cpp:216 src/mainwindow.cpp:1374
 #, kde-format
 msgid "Saving file..."
-msgstr "Saglabā datni..."
+msgstr "Saglabā datni…"
 
 #: src/entryeditdialog.cpp:71 src/entryeditdialog.cpp:404
 #: src/entryeditdialog.cpp:426 src/entryeditdialog.cpp:521
@@ -3119,7 +3119,7 @@ msgid ""
 "<qt><b>%1</b> returned multiple results which could match <b>%2</b>, the "
 "entry currently in the collection. Please select the correct match.</qt>"
 msgstr ""
-"<qt><b>%1</b> atgrieza vairākus rezultātus, kas varēt atbilst <b>%2</b> — "
+"<qt><b>%1</b> atgrieza vairākus rezultātus, kas varētu atbilst <b>%2</b> — "
 "ierakstam, kas šobrīd ir kolekcijā. Atlasiet pareizo atbilsmi.</qt>"
 
 #: src/entrymerger.cpp:53 src/tellico_kernel.cpp:331
@@ -3130,22 +3130,22 @@ msgstr "Sapludināt ierakstus"
 #: src/entrymerger.cpp:55
 #, kde-format
 msgid "Merging entries..."
-msgstr "Sapludina ierakstus..."
+msgstr "Sapludina ierakstus…"
 
 #: src/entrymerger.cpp:74
 #, kde-format
 msgid "Total merged/scanned entries: %1/%2"
-msgstr "Kopē sapludinātie/skenētie ieraksti: %1/%2"
+msgstr "Kopā sapludināti/skenēti ieraksti: %1/%2"
 
 #: src/entryupdater.cpp:95
 #, kde-format
 msgid "Updating <b>%1</b>..."
-msgstr "Atjaunina <b>%1</b>..."
+msgstr "Atjaunina <b>%1</b>…"
 
 #: src/entryupdater.cpp:97
 #, kde-format
 msgid "Updating entries..."
-msgstr "Atjaunina ierakstus..."
+msgstr "Atjaunina ierakstus…"
 
 #: src/entryupdater.cpp:99
 #, kde-format
@@ -3155,7 +3155,7 @@ msgstr "Atjaunināt ierakstus"
 #: src/entryupdater.cpp:116
 #, kde-format
 msgid "Updating <b>%1</b> from <i>%2</i>..."
-msgstr "Atjaunina <b>%1</b> no <i>%2</i>..."
+msgstr "Atjaunina <b>%1</b> no <i>%2</i>…"
 
 #: src/entryview.cpp:282
 #, kde-format
@@ -3188,7 +3188,7 @@ msgid ""
 "If checked, the values of the fields will be automatically formatted "
 "according to their format type."
 msgstr ""
-"Ja atzīmēts, lauku vērtības programma automātiski formatēs saskaņā ar to "
+"Ja atzīmēts, lauku vērtības lietotne automātiski formatēs saskaņā ar to "
 "formāta tipu."
 
 #: src/exportdialog.cpp:83
@@ -3199,7 +3199,7 @@ msgstr "Eksportēt tikai atlasītos ierakstus"
 #: src/exportdialog.cpp:85
 #, kde-format
 msgid "If checked, only the currently selected entries will be exported."
-msgstr "Ja atzīmēts, programma eksportēs tikai atlasītos ierakstus"
+msgstr "Ja atzīmēts, lietotne eksportēs tikai atlasītos ierakstus."
 
 #: src/exportdialog.cpp:89
 #, kde-format
@@ -3210,12 +3210,12 @@ msgstr "Eksportēt tikai redzamos laukus"
 #, kde-format
 msgid ""
 "If checked, only the fields currently visible in the view will be exported."
-msgstr "Ja atzīmēts, programma eksportēs tikai šobrīd redzamos laukus."
+msgstr "Ja atzīmēts, lietotne eksportēs tikai šobrīd redzamos laukus."
 
 #: src/exportdialog.cpp:95
 #, kde-format
 msgid "Encoding"
-msgstr "Kodēšana"
+msgstr "Kodējums"
 
 #: src/exportdialog.cpp:100
 #, kde-format
@@ -3252,8 +3252,9 @@ msgid ""
 "terms and conditions, <a href='%1'>sign up for an account</a>, and enter "
 "your information below."
 msgstr ""
-"Lai piekļūtu šim datu avotam, ir jāreģistrējas. Ja piekrītot noteikumiem, <a "
-"href='%1'>reģistrējiet kontu</a> un ievadiet informāciju par sevi."
+"Lai piekļūtu šim datu avotam, ir jāreģistrējas. Ja piekrītat noteikumiem un "
+"nosacījumiem, <a href='%1'>reģistrējiet kontu</a> un ievadiet savu "
+"informāciju zemāk."
 
 #: src/fetch/abstractbggfetcher.cpp:264 src/fetch/adsfetcher.cpp:369
 #: src/fetch/amazonfetcher.cpp:1107 src/fetch/bibliosharefetcher.cpp:194
@@ -3487,7 +3488,7 @@ msgstr "Apvienotie Arābu Emirāti"
 #: src/fetch/springerfetcher.cpp:62
 #, kde-format
 msgid "This data is licensed under <a href=%1>specific terms</a>."
-msgstr "Šie dati ir licencēti ar <a href=%1>specifiskiem noteikumiem</a>."
+msgstr "Šie dati ir licencēti saskaņā ar <a href=%1>īpašiem noteikumiem</a>."
 
 #: src/fetch/amazonfetcher.cpp:269 src/fetch/amazonfetcher.cpp:1112
 #, kde-format
@@ -3495,7 +3496,7 @@ msgid ""
 "Access to data from Amazon.com requires an AWS Access Key ID and a Secret "
 "Key."
 msgstr ""
-"Piekļuvei datiem no „Amazon.com“ nepieciešams AWS piekļuves atslēgas ID un "
+"Piekļuvei datiem no „Amazon.com“ nepieciešami AWS piekļuves atslēgas ID un "
 "slepenā atslēga."
 
 #: src/fetch/amazonfetcher.cpp:271 src/fetch/discogsfetcher.cpp:168
@@ -3582,7 +3583,7 @@ msgstr ""
 #: src/fetch/amazonfetcher.cpp:1162
 #, kde-format
 msgid "&Associate's ID: "
-msgstr "&Saistītais ID: "
+msgstr "&Partnera ID: "
 
 #: src/fetch/amazonfetcher.cpp:1168
 #, kde-format
@@ -3590,14 +3591,15 @@ msgid ""
 "The associate's id identifies the person accessing the Amazon.com Web "
 "Services, and is included in any links to the Amazon.com site."
 msgstr ""
-"Saistītais ID („associate's id“) identificē personu, kura piekļūst „Amazon."
-"com Web Services“, un ir iekļauts visās saitēs uz „Amazon.com“ vietni."
+"Partnera ID („associate's id“) identificē personu, kura piekļūst „Amazon.com "
+"Web Services“, un ir iekļauts visās saitēs uz „Amazon.com“ vietni."
 
 #: src/fetch/arxivfetcher.cpp:77
 #, kde-format
 msgctxt "Acknowledgment from https://info.arxiv.org/help/api/index.html"
 msgid "Thank you to arXiv for use of its open access interoperability."
-msgstr "Pateicamies „arXiv“ par tā atvērtā koda savietojamības izmantošanu."
+msgstr ""
+"Pateicamies „arXiv“ par iespēju izmantot tā atvērtās piekļuves sadarbspēju."
 
 #: src/fetch/arxivfetcher.cpp:380 src/fetch/bedethequefetcher.cpp:442
 #: src/fetch/bibsonomyfetcher.cpp:190 src/fetch/dbcfetcher.cpp:165
@@ -3645,7 +3647,7 @@ msgstr "„Colnect“ saite"
 #: src/fetch/colnectfetcher.cpp:591 src/fetch/colnectfetcher.cpp:892
 #, kde-format
 msgid "Mintage"
-msgstr "Monētu kalšana"
+msgstr "Tirāža"
 
 #: src/fetch/colnectfetcher.cpp:629 src/fetch/colnectfetcher.cpp:894
 #, kde-format
@@ -3664,7 +3666,7 @@ msgstr "Michel"
 #: src/fetch/vgcollectfetcher.cpp:368 src/field.cpp:383
 #, kde-format
 msgid "PEGI Rating"
-msgstr "PEGI reitings"
+msgstr "PEGI vērtējums"
 
 #: src/fetch/colnectfetcher.cpp:1008 src/fetch/filmaffinityfetcher.cpp:491
 #: src/fetch/numistafetcher.cpp:447 src/fetch/themoviedbfetcher.cpp:660
@@ -3686,7 +3688,7 @@ msgstr "„Comic Vine“ saite"
 #: src/fetch/configwidget.cpp:41
 #, kde-format
 msgid "Source Options"
-msgstr "Avots opcijas"
+msgstr "Avota opcijas"
 
 #: src/fetch/configwidget.cpp:69
 #, kde-format
@@ -3707,7 +3709,7 @@ msgstr "&Lietotājvārds: "
 #, kde-format
 msgid "A username and password is required to access the CrossRef service."
 msgstr ""
-"Lai piekļūtu „CrossRef“ servisam, nepieciešams lietotājvārds un parole."
+"Lai piekļūtu „CrossRef“ pakalpojumam, nepieciešams lietotājvārds un parole."
 
 #: src/fetch/crossreffetcher.cpp:319
 #, kde-format
@@ -3717,7 +3719,7 @@ msgstr "&Parole: "
 #: src/fetch/crossreffetcher.cpp:329
 #, kde-format
 msgid "For some accounts, only an email address is required."
-msgstr "Dažiem kontiem ir nepieciešama e-pasta adrese."
+msgstr "Dažiem kontiem nepieciešama tikai e-pasta adrese."
 
 #: src/fetch/crossreffetcher.cpp:332
 #, kde-format
@@ -3808,13 +3810,13 @@ msgstr "Institūcija"
 #: src/fetch/execexternalfetcher.cpp:369
 #, kde-format
 msgid "External Application"
-msgstr "Ārējā programma"
+msgstr "Ārējā lietotne"
 
 #: src/fetch/execexternalfetcher.cpp:390
 #, kde-format
 msgid ""
 "Set the collection type of the data returned from the external application."
-msgstr "Nosakiet datu kolekcijas tipu, kas ir atgriezts no ārējas programmas."
+msgstr "Nosakiet datu kolekcijas tipu, kas ir atgriezts no ārējas lietotnes."
 
 #: src/fetch/execexternalfetcher.cpp:395
 #, kde-format
@@ -3824,12 +3826,12 @@ msgstr "&Rezultāta tips: "
 #: src/fetch/execexternalfetcher.cpp:404
 #, kde-format
 msgid "Set the result type of the data returned from the external application."
-msgstr "Nosakiet no ārējās programmas atgriezto datu tipu."
+msgstr "Nosakiet no ārējās lietotnes atgriezto datu tipu."
 
 #: src/fetch/execexternalfetcher.cpp:418
 #, kde-format
 msgid "Application &path: "
-msgstr "Programmas &ceļš: "
+msgstr "Lietotnes &ceļš: "
 
 #: src/fetch/execexternalfetcher.cpp:423
 #, kde-format
@@ -3837,7 +3839,7 @@ msgid ""
 "Set the path of the application to run that should output a valid Tellico "
 "data file."
 msgstr ""
-"Norādiet ceļu uz programmu, ko palaist un kas izvadīs derīgu „Tellico“ datni."
+"Norādiet ceļu uz lietotni, ko palaist un kas izvadīs derīgu „Tellico“ datni."
 
 #: src/fetch/execexternalfetcher.cpp:428 src/fetch/execexternalfetcher.cpp:694
 #, kde-format
@@ -3985,10 +3987,9 @@ msgid "GiantBomb Link"
 msgstr "„GiantBomb“ saite"
 
 #: src/fetch/goodreadsfetcher.cpp:149
-#, fuzzy, kde-format
-#| msgid "Goodreads Options"
+#, kde-format
 msgid "Goodreads Link"
-msgstr "„Goodreads“ opcijas"
+msgstr "„Goodreads“ saite"
 
 #: src/fetch/googlebookfetcher.cpp:265 src/fetch/googlebookfetcher.cpp:389
 #, kde-format
@@ -4001,10 +4002,9 @@ msgid "Google Book Search"
 msgstr "„Google Book“ meklēšana"
 
 #: src/fetch/hardcoverfetcher.cpp:478
-#, fuzzy, kde-format
-#| msgid "MovieMeter Link"
+#, kde-format
 msgid "Hardcover Link"
-msgstr "„MovieMeter“ saite"
+msgstr "„Hardcover“ saite"
 
 #: src/fetch/hathitrustfetcher.cpp:300 src/fetch/z3950fetcher.cpp:575
 #, kde-format
@@ -4049,7 +4049,7 @@ msgstr "Ekrānattēls"
 #: src/fetch/imdbfetcher.cpp:478 src/fetch/imdbfetcher.cpp:544
 #, kde-format
 msgid "IMDb Rating"
-msgstr "IMDb reitings"
+msgstr "IMDb vērtējums"
 
 #: src/fetch/imdbfetcher.cpp:532 src/fetch/imdbfetcher.cpp:650
 #, kde-format
@@ -4112,8 +4112,7 @@ msgstr "ISBNdb.com"
 #: src/fetch/isbndbfetcher.cpp:410
 #, kde-format
 msgid "Enable batch ISBN searching (requires Premium or Pro plan)"
-msgstr ""
-"Ieslēgt ISBN sērijveida meklēšanu (nepieciešamas „Premium“ vai „Pro“ plāns)"
+msgstr "Ieslēgt ISBN pakešmeklēšanu (nepieciešams „Premium“ vai „Pro“ plāns)"
 
 #: src/fetch/isbndbfetcher.cpp:414
 #, kde-format
@@ -4121,8 +4120,8 @@ msgid ""
 "Batch searching for ISBN values is faster but only available for Premium or "
 "Pro plans."
 msgstr ""
-"ISBN vērtību sērijveida meklēšana ir ātrāka, bet pieejama tikai „Premium“ un "
-"„Pro“ plāniem."
+"ISBN vērtību pakešmeklēšana ir ātrāka, bet pieejama tikai „Premium“ un „Pro“ "
+"plāniem."
 
 #: src/fetch/isfdbfetcher.cpp:161
 #, kde-format
@@ -4187,20 +4186,19 @@ msgstr "Datu avots:"
 #: src/fetch/musicbrainzfetcher.cpp:452
 #, kde-format
 msgid "MusicBrainz Link"
-msgstr ""
+msgstr "„MusicBrainz“ saite"
 
 #: src/fetch/numistafetcher.cpp:372
 #, kde-format
 msgctxt "Currency type"
 msgid "Banknote"
-msgstr ""
+msgstr "Banknote"
 
 #: src/fetch/numistafetcher.cpp:373
-#, fuzzy, kde-format
-#| msgid "My Coins"
+#, kde-format
 msgctxt "Currency type"
 msgid "Coin"
-msgstr "Manas monētas"
+msgstr "Monēta"
 
 #: src/fetch/numistafetcher.cpp:421
 #, kde-format
@@ -4214,10 +4212,9 @@ msgid "Krause-Mishler"
 msgstr "Krause-Mishler"
 
 #: src/fetch/numistafetcher.cpp:427
-#, fuzzy, kde-format
-#| msgid "Cate&gory:"
+#, kde-format
 msgid "Category"
-msgstr "Kate&gorija:"
+msgstr "Kategorija"
 
 #: src/fetch/numistafetcher.cpp:486
 #, kde-format
@@ -4227,7 +4224,7 @@ msgstr "Numista (%1)"
 #: src/fetch/opdsfetcher.cpp:210 src/fetch/opdsfetcher.cpp:220
 #, kde-format
 msgid "Tellico is unable to read the search description in the OPDS catalog."
-msgstr "„Tellico“ neizdodas nolasīt OPDS kataloga meklēšanas aprakstu"
+msgstr "„Tellico“ neizdodas nolasīt OPDS kataloga meklēšanas aprakstu."
 
 #: src/fetch/opdsfetcher.cpp:435
 #, kde-format
@@ -4312,7 +4309,7 @@ msgstr "Formāts: "
 #: src/fetch/srufetcher.cpp:629
 #, kde-format
 msgid "Enter the result format used by the server."
-msgstr "Ievadiet servera izmantot rezultātu formātu."
+msgstr "Ievadiet servera izmantoto rezultātu formātu."
 
 #: src/fetch/srufetcher.cpp:638
 #, kde-format
@@ -4365,7 +4362,7 @@ msgstr "Cits nosaukums"
 #: src/fetch/vndbfetcher.cpp:302
 #, kde-format
 msgid "Visual Novel"
-msgstr "Grafiskais romāns"
+msgstr "Vizuālā novele"
 
 #: src/fetch/z3950connection.cpp:182
 #, kde-format
@@ -4410,7 +4407,7 @@ msgstr "Ievadiet servera izmantotās datubāzes nosaukumu."
 #: src/fetch/z3950fetcher.cpp:635
 #, kde-format
 msgid "Query character set: "
-msgstr "Vaicāt rakstzīmju kopu: "
+msgstr "Vaicājumu rakstzīmju kopa: "
 
 #: src/fetch/z3950fetcher.cpp:644
 #, kde-format
@@ -4452,8 +4449,8 @@ msgid ""
 "Enter the data format used by the z39.50 server. Tellico will attempt to "
 "automatically detect the best setting if <i>auto-detect</i> is selected."
 msgstr ""
-"Ievadiet „z39.50“ servera lietoto datuma formātu. Ja atzīmējat <i>Noteikt "
-"automātiski</i>, „Tellico“ mēģinās pats uzminēt piemērotāko iestatījumu."
+"Ievadiet „z39.50“ servera lietoto datu formātu. Ja atzīmējat <i>Noteikt "
+"automātiski</i>, „Tellico“ mēģinās pats noteikt piemērotāko iestatījumu."
 
 #: src/fetch/z3950fetcher.cpp:683
 #, kde-format
@@ -4544,7 +4541,7 @@ msgstr "Atzīmējiet šo lauciņu, lai meklētu vairākas ISBN vai UPC vērtība
 #: src/fetchdialog.cpp:211
 #, kde-format
 msgid "Edit ISBN/UPC values..."
-msgstr "Rediģēt ISBN/UPC vērtības..."
+msgstr "Rediģēt ISBN/UPC vērtības…"
 
 #: src/fetchdialog.cpp:215
 #, kde-format
@@ -4621,12 +4618,12 @@ msgstr "%p %"
 #: src/fetchdialog.cpp:387
 #, kde-format
 msgid "Cancelling the search..."
-msgstr "Atceļ meklēšanu..."
+msgstr "Atceļ meklēšanu…"
 
 #: src/fetchdialog.cpp:400 src/fetchdialog.cpp:581
 #, kde-format
 msgid "Searching..."
-msgstr "Meklē..."
+msgstr "Meklē…"
 
 #: src/fetchdialog.cpp:460
 #, kde-format
@@ -4642,10 +4639,9 @@ msgstr[1] "Meklēšana atrada %1 vienumus."
 msgstr[2] "Meklēšana atrada %1 vienumu."
 
 #: src/fetchdialog.cpp:492
-#, fuzzy, kde-format
-#| msgid "No results were found for the following ISBN values:"
+#, kde-format
 msgid "No results were found for the following values:"
-msgstr "Šīm ISBN vērtībām rezultāti nav atrasti:"
+msgstr "Šīm vērtībām rezultāti nav atrasti:"
 
 #: src/fetchdialog.cpp:494
 #, kde-format
@@ -4655,7 +4651,7 @@ msgstr "Nav rezultātu"
 #: src/fetchdialog.cpp:548 src/fetchdialog.cpp:604
 #, kde-format
 msgid "Fetching %1..."
-msgstr "Saņem %1..."
+msgstr "Saņem %1…"
 
 #: src/fetchdialog.cpp:621
 #, kde-format
@@ -4680,7 +4676,7 @@ msgstr "<qt>Ievadiet ISBN vai UPC vērtības — vienu vērtību rindiņā.</qt>
 #: src/fetchdialog.cpp:798
 #, kde-format
 msgid "&Load From File..."
-msgstr "&Ielādēt no datnes..."
+msgstr "&Ielādēt no datnes…"
 
 #: src/fetchdialog.cpp:799
 #, kde-format
@@ -4799,7 +4795,7 @@ msgstr "Epizode"
 #: src/field.cpp:408
 #, kde-format
 msgid "Front Cover"
-msgstr "Priekšējais vāciņš"
+msgstr "Priekšējais vāks"
 
 #: src/filterdialog.cpp:59
 #, kde-format
@@ -4840,7 +4836,7 @@ msgstr "Filtrs"
 #: src/filterview.cpp:193
 #, kde-format
 msgid "Filter (Sort by Count)"
-msgstr "Filtrs (meklēt pēc skaita)"
+msgstr "Filtrs (kārtot pēc skaita)"
 
 #: src/groupview.cpp:263
 #, kde-format
@@ -4994,17 +4990,17 @@ msgstr "nesatur"
 #: src/gui/imagewidget.cpp:106
 #, kde-format
 msgid "Select Image..."
-msgstr "Atlasīt attēlu..."
+msgstr "Atlasīt attēlu…"
 
 #: src/gui/imagewidget.cpp:111
 #, kde-format
 msgid "Scan Image..."
-msgstr "Skenēt attēlu..."
+msgstr "Skenēt attēlu…"
 
 #: src/gui/imagewidget.cpp:120
 #, kde-format
 msgid "Open With..."
-msgstr "Atvērt ar..."
+msgstr "Atvērt ar…"
 
 #: src/gui/imagewidget.cpp:153
 #, kde-format
@@ -5030,7 +5026,7 @@ msgstr "Neizdevās atvērt atlasīto skeneri."
 #: src/gui/imagewidget.cpp:366
 #, kde-format
 msgid "Opening image in %1..."
-msgstr "Atvērt attēlu ar „%1“..."
+msgstr "Atver attēlu ar „%1“…"
 
 #: src/gui/imagewidget.cpp:402
 #, kde-format
@@ -5052,7 +5048,7 @@ msgstr "Mazāk"
 #: src/gui/lineedit.cpp:63
 #, kde-format
 msgid "Copy Without Hyphens"
-msgstr ""
+msgstr "Kopēt bez defisēm"
 
 #: src/gui/previewdialog.cpp:46
 #, kde-format
@@ -5094,7 +5090,7 @@ msgstr "Kolonna %1"
 #: src/gui/tablefieldwidget.cpp:240 src/gui/tablefieldwidget.cpp:274
 #, kde-format
 msgid "Rename Column..."
-msgstr "Pārdēvēt kolonnu..."
+msgstr "Pārdēvēt kolonnu…"
 
 #: src/gui/tablefieldwidget.cpp:242 src/gui/tablefieldwidget.cpp:280
 #, kde-format
@@ -5134,12 +5130,12 @@ msgstr "Importēšanas opcijas"
 #: src/importdialog.cpp:95
 #, kde-format
 msgid "&Replace current collection"
-msgstr "&Aizvietot aktīvo kolekciju"
+msgstr "&Aizstāt aktīvo kolekciju"
 
 #: src/importdialog.cpp:96
 #, kde-format
 msgid "Replace the current collection with the contents of the imported file."
-msgstr "Aizvieto aktīvo kolekciju ar importētās datnes saturu."
+msgstr "Aizstāt aktīvo kolekciju ar importētās datnes saturu."
 
 #: src/importdialog.cpp:98
 #, kde-format
@@ -5168,32 +5164,28 @@ msgid ""
 "order to be merged."
 msgstr ""
 "Sapludināt importētās datnes saturu ar pašreizējo aktīvo kolekciju. Tas ir "
-"iespējams tikai tad, ja kolekciju tipi sakrīt. Lai sapludināšanas izdotos, "
-"ierakstu secībai ir jāatbilst."
+"iespējams tikai tad, ja kolekciju tipi sakrīt. Lai ierakstus sapludinātu, "
+"tiem ir precīzi jāsakrīt."
 
 #: src/importdialog.cpp:132
-#, fuzzy, kde-format
-#| msgid "Import File"
+#, kde-format
 msgid "Import filters"
-msgstr "Importēt datni"
+msgstr "Importēt filtrus"
 
 #: src/importdialog.cpp:133
-#, fuzzy, kde-format
-#| msgid "Remove a field from the collection"
+#, kde-format
 msgid "Include filters from imported collection."
-msgstr "Noņemt lauku no kolekcijas"
+msgstr "Iekļaut filtrus no importētās kolekcijas."
 
 #: src/importdialog.cpp:136
-#, fuzzy, kde-format
-#| msgid "Import Options"
+#, kde-format
 msgid "Import loans"
-msgstr "Importēšanas opcijas"
+msgstr "Importēt aizdevumus"
 
 #: src/importdialog.cpp:137
-#, fuzzy, kde-format
-#| msgid "Remove a field from the collection"
+#, kde-format
 msgid "Include loans from imported collection."
-msgstr "Noņemt lauku no kolekcijas"
+msgstr "Iekļaut aizdevumus no importētās kolekcijas."
 
 #: src/importdialog.cpp:163 src/mainwindow.cpp:351
 #, kde-format
@@ -5260,7 +5252,7 @@ msgstr "„VinoXML“ datnes"
 #: src/importdialog.cpp:466
 #, kde-format
 msgid "eBook Files"
-msgstr "„eBook“ datnes"
+msgstr "E-grāmatu datnes"
 
 #: src/importdialog.cpp:470 src/translators/librarythingimporter.cpp:185
 #, kde-format
@@ -5270,7 +5262,7 @@ msgstr "JSON datnes"
 #: src/loandialog.cpp:67
 #, kde-format
 msgid "Loan Dialog"
-msgstr "Aizdošanas lodziņš"
+msgstr "Aizdošanas dialoglodziņš"
 
 #: src/loandialog.cpp:119
 #, kde-format
@@ -5293,8 +5285,8 @@ msgid ""
 "Enter the name of the person borrowing the items from you. Clicking the "
 "button allows you to select from your address book."
 msgstr ""
-"Ievadiet personas vārdu, kura no jums šo priekšmetu aizņemas. Klikšķiniet uz "
-"bultām, lai izvēlētos personu no adrešu grāmatas."
+"Ievadiet tās personas vārdu, kura no jums aizņemas priekšmetus. Noklikšķinot "
+"uz pogas, varat izvēlēties personu no adrešu grāmatas."
 
 #: src/loandialog.cpp:159
 #, kde-format
@@ -5321,8 +5313,8 @@ msgid ""
 "The due date is when the items are due to be returned. The due date is not "
 "required, unless you want to add the loan to your active calendar."
 msgstr ""
-"Termiņš ir laiks, kas priekšmets ir jāatgriež īpašniekam. Termiņš nav "
-"jānorāda obligāti, izņemot, ja vēlaties šo datumu pievienot savam aktīvajam "
+"Termiņš ir laiks, kad priekšmeti ir jāatdod atpakaļ. Termiņš nav jānorāda "
+"obligāti, izņemot, ja vēlaties šo aizdevumu pievienot savam aktīvajam "
 "kalendāram."
 
 #: src/loandialog.cpp:188
@@ -5333,7 +5325,7 @@ msgstr "&Piezīme:"
 #: src/loandialog.cpp:196
 #, kde-format
 msgid "You can add notes about the loan."
-msgstr "Varat pievienot piezīmi par šo aizdošanu:"
+msgstr "Varat pievienot piezīmi par šo aizdevumu."
 
 #: src/loandialog.cpp:200
 #, kde-format
@@ -5359,7 +5351,7 @@ msgstr "Atgriezt"
 #: src/loanview.cpp:119
 #, kde-format
 msgid "Modify Loan..."
-msgstr "Mainīt aizdošanu..."
+msgstr "Mainīt aizdošanu…"
 
 #: src/loanview.cpp:198 xslt/entry-templates/Album.xsl:422
 #: xslt/entry-templates/Compact.xsl:306 xslt/entry-templates/Default.xsl:371
@@ -5367,17 +5359,17 @@ msgstr "Mainīt aizdošanu..."
 #: xslt/report-templates/Loan_View.xsl:143
 #, kde-format
 msgid "Borrower"
-msgstr "Aizdevējs"
+msgstr "Aizņēmējs"
 
 #: src/loanview.cpp:200
 #, kde-format
 msgid "Borrower (Sort by Count)"
-msgstr "Aizdevējs (kārtot pēc skaita)"
+msgstr "Aizņēmējs (kārtot pēc skaita)"
 
 #: src/main.cpp:88
 #, kde-format
 msgid "Tellico - collection management software, free and simple"
-msgstr "„Tellico“ — kolekciju pārvaldības programma — brīva un vienkārša"
+msgstr "„Tellico“ — kolekciju pārvaldības lietotne — brīva un vienkārša"
 
 #: src/main.cpp:90
 #, kde-format
@@ -5442,7 +5434,7 @@ msgstr "Importēt <filename> kā PDF datni"
 #: src/main.cpp:116
 #, kde-format
 msgid "Log diagnostic output"
-msgstr "Garā diagnosticējošā izvade"
+msgstr "Žurnalēt diagnostikas izvadi"
 
 #: src/main.cpp:117
 #, kde-format
@@ -5605,10 +5597,9 @@ msgid "Open a recently used file"
 msgstr "Atvērt nesen lietotu datni"
 
 #: src/mainwindow.cpp:326
-#, fuzzy, kde-format
-#| msgid "&Merge with current collection"
+#, kde-format
 msgid "Close the current collection"
-msgstr "&Sapludināt ar aktīvo kolekciju"
+msgstr "Aizvērt pašreizējo kolekciju"
 
 #: src/mainwindow.cpp:328
 #, kde-format
@@ -5618,12 +5609,12 @@ msgstr "Saglabāt dokumentu"
 #: src/mainwindow.cpp:330
 #, kde-format
 msgid "Save the document as a different file..."
-msgstr "Saglabāt dokumentu citā datnē..."
+msgstr "Saglabāt dokumentu citā datnē…"
 
 #: src/mainwindow.cpp:334
 #, kde-format
 msgid "Save As Template..."
-msgstr "Saglabāt kā veidni..."
+msgstr "Saglabāt kā veidni…"
 
 #: src/mainwindow.cpp:336
 #, kde-format
@@ -5633,17 +5624,17 @@ msgstr "Saglabāt kā kolekcijas veidni"
 #: src/mainwindow.cpp:339
 #, kde-format
 msgid "Print the contents of the collection..."
-msgstr "Drukāt kolekcijas saturu..."
+msgstr "Drukāt kolekcijas saturu…"
 
 #: src/mainwindow.cpp:341
 #, kde-format
 msgid "Preview the contents of the collection..."
-msgstr "Priekšskatīt kolekcijas saturu..."
+msgstr "Priekšskatīt kolekcijas saturu…"
 
 #: src/mainwindow.cpp:344
 #, kde-format
 msgid "Quit the application"
-msgstr "Iziet no programmas"
+msgstr "Iziet no lietotnes"
 
 #: src/mainwindow.cpp:353
 #, kde-format
@@ -5653,7 +5644,7 @@ msgstr "Importēt kolekcijas datus no citiem formātiem"
 #: src/mainwindow.cpp:365
 #, kde-format
 msgid "Import Tellico Data..."
-msgstr "Importēt „Tellico“ datus..."
+msgstr "Importēt „Tellico“ datus…"
 
 #: src/mainwindow.cpp:366
 #, kde-format
@@ -5663,7 +5654,7 @@ msgstr "Importēt citu „Tellico“ datni"
 #: src/mainwindow.cpp:369
 #, kde-format
 msgid "Import CSV Data..."
-msgstr "Importēt CSV datus..."
+msgstr "Importēt CSV datus…"
 
 #: src/mainwindow.cpp:370
 #, kde-format
@@ -5673,7 +5664,7 @@ msgstr "Importēt CSV datni"
 #: src/mainwindow.cpp:372
 #, kde-format
 msgid "Import MODS Data..."
-msgstr "Importēt MODS datus..."
+msgstr "Importēt MODS datus…"
 
 #: src/mainwindow.cpp:373
 #, kde-format
@@ -5683,7 +5674,7 @@ msgstr "Importēt MODS datni"
 #: src/mainwindow.cpp:375
 #, kde-format
 msgid "Import Alexandria Data..."
-msgstr "Importēt „Alexandria“ datus..."
+msgstr "Importēt „Alexandria“ datus…"
 
 #: src/mainwindow.cpp:376
 #, kde-format
@@ -5693,7 +5684,7 @@ msgstr "Importēt datus no „Alexandria“ grāmatu kolekciju pārvaldītāja"
 #: src/mainwindow.cpp:379
 #, kde-format
 msgid "Import Delicious Library Data..."
-msgstr "Importēt „Delicious Library“ datus..."
+msgstr "Importēt „Delicious Library“ datus…"
 
 #: src/mainwindow.cpp:380
 #, kde-format
@@ -5703,7 +5694,7 @@ msgstr "Importēt datus no „Delicious Library“"
 #: src/mainwindow.cpp:383
 #, kde-format
 msgid "Import Collectorz Data..."
-msgstr "Importēt „Collectorz“ datus..."
+msgstr "Importēt „Collectorz“ datus…"
 
 #: src/mainwindow.cpp:384
 #, kde-format
@@ -5713,7 +5704,7 @@ msgstr "Importēt datus no „Collectorz“"
 #: src/mainwindow.cpp:387
 #, kde-format
 msgid "Import Data Crow Data..."
-msgstr "Importēt „Data Crow“ datus..."
+msgstr "Importēt „Data Crow“ datus…"
 
 #: src/mainwindow.cpp:388
 #, kde-format
@@ -5723,7 +5714,7 @@ msgstr "Importēt datus no „Data Crow“"
 #: src/mainwindow.cpp:391
 #, kde-format
 msgid "Import OnMyShelf Data..."
-msgstr "Importēt „OnMyShelf“ datus..."
+msgstr "Importēt „OnMyShelf“ datus…"
 
 #: src/mainwindow.cpp:392
 #, kde-format
@@ -5733,7 +5724,7 @@ msgstr "Importēt datus no „OnMyShelf“"
 #: src/mainwindow.cpp:395
 #, kde-format
 msgid "Import Referencer Data..."
-msgstr "Importēt „Referencer“ datus..."
+msgstr "Importēt „Referencer“ datus…"
 
 #: src/mainwindow.cpp:396
 #, kde-format
@@ -5743,7 +5734,7 @@ msgstr "Importēt datus no „Referencer“"
 #: src/mainwindow.cpp:399
 #, kde-format
 msgid "Import Bibtex Data..."
-msgstr "Importēt „Bibtex“ datus..."
+msgstr "Importēt „Bibtex“ datus…"
 
 #: src/mainwindow.cpp:400
 #, kde-format
@@ -5753,7 +5744,7 @@ msgstr "Importēt „bibtex“ bibliogrāfijas datni"
 #: src/mainwindow.cpp:405
 #, kde-format
 msgid "Import Bibtexml Data..."
-msgstr "Importēt „Bibtexml“ datus..."
+msgstr "Importēt „Bibtexml“ datus…"
 
 #: src/mainwindow.cpp:406
 #, kde-format
@@ -5763,7 +5754,7 @@ msgstr "Importēt „Bibtexml“ bibliogrāfijas datni"
 #: src/mainwindow.cpp:408
 #, kde-format
 msgid "Import RIS Data..."
-msgstr "Importēt RIS datus..."
+msgstr "Importēt RIS datus…"
 
 #: src/mainwindow.cpp:409
 #, kde-format
@@ -5773,7 +5764,7 @@ msgstr "Importēt RIS atsauču datni"
 #: src/mainwindow.cpp:411
 #, kde-format
 msgid "Import MARC Data..."
-msgstr "Importēt MARC datus..."
+msgstr "Importēt MARC datus…"
 
 #: src/mainwindow.cpp:412
 #, kde-format
@@ -5783,7 +5774,7 @@ msgstr "Importēt MARC datus"
 #: src/mainwindow.cpp:419
 #, kde-format
 msgid "Import Goodreads Collection..."
-msgstr "Importēt „Goodreads“ kolekciju..."
+msgstr "Importēt „Goodreads“ kolekciju…"
 
 #: src/mainwindow.cpp:420
 #, kde-format
@@ -5793,7 +5784,7 @@ msgstr "Importēt kolekciju no „Goodreads.com“"
 #: src/mainwindow.cpp:422
 #, kde-format
 msgid "Import LibraryThing Collection..."
-msgstr "Importēt „LibraryThing“ kolekciju..."
+msgstr "Importēt „LibraryThing“ kolekciju…"
 
 #: src/mainwindow.cpp:423
 #, kde-format
@@ -5803,7 +5794,7 @@ msgstr "Importēt kolekciju no „LibraryThing.com“"
 #: src/mainwindow.cpp:425
 #, kde-format
 msgid "Import PDF File..."
-msgstr "Importēt PDF datni..."
+msgstr "Importēt PDF datni…"
 
 #: src/mainwindow.cpp:426
 #, kde-format
@@ -5813,17 +5804,17 @@ msgstr "Importēt PDF datni"
 #: src/mainwindow.cpp:428
 #, kde-format
 msgid "Import Audio File Metadata..."
-msgstr "Importēt audio datnes metadatus..."
+msgstr "Importēt audio datnes metadatus…"
 
 #: src/mainwindow.cpp:429
 #, kde-format
 msgid "Import meta-data from audio files"
-msgstr "Importēt medatatus no audio datnēm"
+msgstr "Importēt metadatus no audio datnēm"
 
 #: src/mainwindow.cpp:434
 #, kde-format
 msgid "Import Audio CD Data..."
-msgstr "Importēt audio CD datus..."
+msgstr "Importēt audio CD datus…"
 
 #: src/mainwindow.cpp:435
 #, kde-format
@@ -5833,7 +5824,7 @@ msgstr "Importēt audio CD informāciju"
 #: src/mainwindow.cpp:440
 #, kde-format
 msgid "Import Discogs Collection..."
-msgstr "Importēt „Discogs“ kolekciju..."
+msgstr "Importēt „Discogs“ kolekciju…"
 
 #: src/mainwindow.cpp:441
 #, kde-format
@@ -5843,7 +5834,7 @@ msgstr "Importēt kolekciju no „Discogs.com“"
 #: src/mainwindow.cpp:443
 #, kde-format
 msgid "Import GCstar Data..."
-msgstr "Importēt „GCstar“ datus..."
+msgstr "Importēt „GCstar“ datus…"
 
 #: src/mainwindow.cpp:444
 #, kde-format
@@ -5853,7 +5844,7 @@ msgstr "Importēt „GCstar“ datni"
 #: src/mainwindow.cpp:447
 #, kde-format
 msgid "Import Griffith Data..."
-msgstr "Importēt „Griffith“ datus..."
+msgstr "Importēt „Griffith“ datus…"
 
 #: src/mainwindow.cpp:448
 #, kde-format
@@ -5863,7 +5854,7 @@ msgstr "Importēt „Griffith“ datubāzi"
 #: src/mainwindow.cpp:451
 #, kde-format
 msgid "Import Ant Movie Catalog Data..."
-msgstr "Importēt „Ant Movie Catalog“ datus..."
+msgstr "Importēt „Ant Movie Catalog“ datus…"
 
 #: src/mainwindow.cpp:452
 #, kde-format
@@ -5873,7 +5864,7 @@ msgstr "Importēt „Ant Movie Catalog“ datni"
 #: src/mainwindow.cpp:455
 #, kde-format
 msgid "Import BoardGameGeek Collection..."
-msgstr "Importēt „BoardGameGeek“ kolekciju..."
+msgstr "Importēt „BoardGameGeek“ kolekciju…"
 
 #: src/mainwindow.cpp:456
 #, kde-format
@@ -5883,7 +5874,7 @@ msgstr "Importēt kolekciju no „BoardGameGeek.com“"
 #: src/mainwindow.cpp:458
 #, kde-format
 msgid "Import VinoXML..."
-msgstr "Importēt „VinoXML“..."
+msgstr "Importēt „VinoXML“…"
 
 #: src/mainwindow.cpp:459
 #, kde-format
@@ -5893,7 +5884,7 @@ msgstr "Importēt VinoXML datus"
 #: src/mainwindow.cpp:461
 #, kde-format
 msgid "Import File Listing..."
-msgstr "Importēt datņu uzskaitījumu..."
+msgstr "Importēt datņu uzskaitījumu…"
 
 #: src/mainwindow.cpp:462
 #, kde-format
@@ -5903,7 +5894,7 @@ msgstr "Importēt informāciju par datnēm mapē"
 #: src/mainwindow.cpp:464
 #, kde-format
 msgid "Import XSL Transform..."
-msgstr "Importēt XSL transformāciju..."
+msgstr "Importēt XSL transformāciju…"
 
 #: src/mainwindow.cpp:465
 #, kde-format
@@ -5923,7 +5914,7 @@ msgstr "Eksportēt kolekcijas datus uz citiem formātiem"
 #: src/mainwindow.cpp:488
 #, kde-format
 msgid "Export to XML..."
-msgstr "Eksportēt uz XML..."
+msgstr "Eksportēt uz XML…"
 
 #: src/mainwindow.cpp:489
 #, kde-format
@@ -5933,7 +5924,7 @@ msgstr "Eksportēt uz „Tellico“ XML datni"
 #: src/mainwindow.cpp:492
 #, kde-format
 msgid "Export to Zip..."
-msgstr "Eksportēt uz ZIP..."
+msgstr "Eksportēt uz ZIP…"
 
 #: src/mainwindow.cpp:493
 #, kde-format
@@ -5943,7 +5934,7 @@ msgstr "Eksportēt uz „Tellico“ ZIP datni"
 #: src/mainwindow.cpp:496
 #, kde-format
 msgid "Export to HTML..."
-msgstr "Eksportēt uz HTML..."
+msgstr "Eksportēt uz HTML…"
 
 #: src/mainwindow.cpp:497
 #, kde-format
@@ -5953,7 +5944,7 @@ msgstr "Eksportēt uz HTML datni"
 #: src/mainwindow.cpp:499
 #, kde-format
 msgid "Export to CSV..."
-msgstr "Eksportēt uz CSV..."
+msgstr "Eksportēt uz CSV…"
 
 #: src/mainwindow.cpp:500
 #, kde-format
@@ -5963,7 +5954,7 @@ msgstr "Eksportēt uz ar komatu atdalītu vērtību datni"
 #: src/mainwindow.cpp:502
 #, kde-format
 msgid "Export to Alexandria..."
-msgstr "Eksportēt uz „Alexandria“..."
+msgstr "Eksportēt uz „Alexandria“…"
 
 #: src/mainwindow.cpp:503
 #, kde-format
@@ -5973,7 +5964,7 @@ msgstr "Eksportēt uz „Alexandria“ bibliotēku"
 #: src/mainwindow.cpp:506
 #, kde-format
 msgid "Export to Bibtex..."
-msgstr "Eksportēt uz „Bibtex“..."
+msgstr "Eksportēt uz „Bibtex“…"
 
 #: src/mainwindow.cpp:507
 #, kde-format
@@ -5983,7 +5974,7 @@ msgstr "Eksportēt uz „bibtex“ datni"
 #: src/mainwindow.cpp:509
 #, kde-format
 msgid "Export to Bibtexml..."
-msgstr "Eksportēt uz „Bibtexml“..."
+msgstr "Eksportēt uz „Bibtexml“…"
 
 #: src/mainwindow.cpp:510
 #, kde-format
@@ -5993,7 +5984,7 @@ msgstr "Eksportēt uz „Bibtexml“ datni"
 #: src/mainwindow.cpp:512
 #, kde-format
 msgid "Export to ONIX..."
-msgstr "Eksportēt uz ONIX..."
+msgstr "Eksportēt uz ONIX…"
 
 #: src/mainwindow.cpp:513
 #, kde-format
@@ -6003,7 +5994,7 @@ msgstr "Eksportēt uz ONIX datni"
 #: src/mainwindow.cpp:515
 #, kde-format
 msgid "Export to GCstar..."
-msgstr "Eksportēt uz „GCstar“..."
+msgstr "Eksportēt uz „GCstar“…"
 
 #: src/mainwindow.cpp:516
 #, kde-format
@@ -6013,17 +6004,17 @@ msgstr "Eksportēt uz „GCstar“ datni"
 #: src/mainwindow.cpp:519
 #, kde-format
 msgid "Export XSL Transform..."
-msgstr "Eksportēt XSL transformāciju..."
+msgstr "Eksportēt XSL transformāciju…"
 
 #: src/mainwindow.cpp:520
 #, kde-format
 msgid "Export using an XSL Transform"
-msgstr "Eksportēt, izmantojot XSL tranformāciju"
+msgstr "Eksportēt, izmantojot XSL transformāciju"
 
 #: src/mainwindow.cpp:531
 #, kde-format
 msgid "Cut the selected text and puts it in the clipboard"
-msgstr "Izgriež atlasīto tekstu un to ievieto starpliktuvē"
+msgstr "Izgriezt atlasīto tekstu un ievietot to starpliktuvē"
 
 #: src/mainwindow.cpp:533
 #, kde-format
@@ -6033,7 +6024,7 @@ msgstr "Kopēt atlasīto tekstu starpliktuvē"
 #: src/mainwindow.cpp:535
 #, kde-format
 msgid "Paste the clipboard contents"
-msgstr "Ievietot starpliktuves saturu"
+msgstr "Ielīmēt starpliktuves saturu"
 
 #: src/mainwindow.cpp:537
 #, kde-format
@@ -6048,7 +6039,7 @@ msgstr "Noņemt atlasi visiem ierakstiem kolekcijā"
 #: src/mainwindow.cpp:542
 #, kde-format
 msgid "Advanced &Filter..."
-msgstr "Papildu &filtrs..."
+msgstr "Papildu &filtrs…"
 
 #: src/mainwindow.cpp:546 src/mainwindow.cpp:758
 #, kde-format
@@ -6058,7 +6049,7 @@ msgstr "Filtrēt kolekciju"
 #: src/mainwindow.cpp:553
 #, kde-format
 msgid "&New Entry..."
-msgstr "&Jauns ieraksts..."
+msgstr "&Jauns ieraksts…"
 
 #: src/mainwindow.cpp:555
 #, kde-format
@@ -6078,12 +6069,12 @@ msgstr "Pievienot ierakstu"
 #: src/mainwindow.cpp:565
 #, kde-format
 msgid "Internet Search..."
-msgstr "Interneta meklēšana..."
+msgstr "Interneta meklēšana…"
 
 #: src/mainwindow.cpp:569
 #, kde-format
 msgid "Search the internet..."
-msgstr "Meklēt internetā..."
+msgstr "Meklēt internetā…"
 
 #: src/mainwindow.cpp:579
 #, kde-format
@@ -6113,12 +6104,12 @@ msgstr "Sapludināt atlasītos ierakstus"
 #: src/mainwindow.cpp:605
 #, kde-format
 msgid "Check-&out..."
-msgstr "&Aizdot..."
+msgstr "&Aizdot…"
 
 #: src/mainwindow.cpp:607
 #, kde-format
 msgid "Check-out the selected items"
-msgstr "Aizdot atlasītus vienumus"
+msgstr "Aizdot atlasītos vienumus"
 
 #: src/mainwindow.cpp:610
 #, kde-format
@@ -6133,7 +6124,7 @@ msgstr "Atgriezt atlasītos vienumus"
 #: src/mainwindow.cpp:615
 #, kde-format
 msgid "&Rename Collection..."
-msgstr "&Pārdēvēt kolekciju..."
+msgstr "&Pārdēvēt kolekciju…"
 
 #: src/mainwindow.cpp:618
 #, kde-format
@@ -6143,7 +6134,7 @@ msgstr "Pārdēvēt kolekciju"
 #: src/mainwindow.cpp:621
 #, kde-format
 msgid "Collection &Fields..."
-msgstr "Kolekcijas &lauki..."
+msgstr "Kolekcijas &lauki…"
 
 #: src/mainwindow.cpp:622
 #, kde-format
@@ -6158,7 +6149,7 @@ msgstr "Modificēt kolekcijas laukus"
 #: src/mainwindow.cpp:628
 #, kde-format
 msgid "&Generate Reports..."
-msgstr "Ģ&enerēt ziņojumus..."
+msgstr "Ģ&enerēt ziņojumus…"
 
 #: src/mainwindow.cpp:629
 #, kde-format
@@ -6183,7 +6174,7 @@ msgstr "Konvertēt grāmatas kolekciju uz bibliogrāfiju"
 #: src/mainwindow.cpp:639
 #, kde-format
 msgid "String &Macros..."
-msgstr "&Makrokomandu virkne..."
+msgstr "Virkņu &makrokomandas…"
 
 #: src/mainwindow.cpp:641
 #, kde-format
@@ -6193,12 +6184,12 @@ msgstr "Rediģēt „bibtex“ virkņu makrokomandas"
 #: src/mainwindow.cpp:644
 #, kde-format
 msgid "Check for Duplicate Keys..."
-msgstr "Pārbaudīt dublējošas atslēgas..."
+msgstr "Pārbaudīt dublētas atslēgas…"
 
 #: src/mainwindow.cpp:646
 #, kde-format
 msgid "Check for duplicate citation keys"
-msgstr "Pārbaudīt dublējošas atsauču atslēgas"
+msgstr "Pārbaudīt dublētas atsauču atslēgas"
 
 #: src/mainwindow.cpp:652
 #, kde-format
@@ -6213,7 +6204,7 @@ msgstr "Starpliktuvē kopēt „bibtex“ atsauces"
 #: src/mainwindow.cpp:658
 #, kde-format
 msgid "Cite Entry in &LyX"
-msgstr "Citēt „&LyX“ ierakstu"
+msgstr "Citēt ierakstu „&LyX“"
 
 #: src/mainwindow.cpp:659
 #, kde-format
@@ -6234,7 +6225,7 @@ msgstr "Visi avoti"
 #: src/mainwindow.cpp:675
 #, kde-format
 msgid "Update entry data from all available sources"
-msgstr "Atjaunināt ienākošos datus no visiem pieejamajiem avotiem"
+msgstr "Atjaunināt ieraksta datus no visiem pieejamajiem avotiem"
 
 #: src/mainwindow.cpp:690
 #, kde-format
@@ -6289,7 +6280,7 @@ msgstr "Mainīt grupēšanu"
 #: src/mainwindow.cpp:733
 #, kde-format
 msgid "&Group Selection"
-msgstr "&Pamatgrupas"
+msgstr "&Grupēšanas izvēle"
 
 #: src/mainwindow.cpp:734
 #, kde-format
@@ -6299,7 +6290,7 @@ msgstr "Mainīt kolekcijas grupēšanu"
 #: src/mainwindow.cpp:743
 #, kde-format
 msgid "Filter here..."
-msgstr "Filtrēt te..."
+msgstr "Filtrēt te…"
 
 #: src/mainwindow.cpp:807
 #, kde-format
@@ -6319,7 +6310,7 @@ msgid ""
 "<qt>The <i>Column View</i> shows the value of multiple fields for each entry."
 "</qt>"
 msgstr ""
-"<qt><i>Kolonnas skats</i> parāda vairāku lauku vērtību katram ierakstam.</qt>"
+"<qt><i>Kolonnu skats</i> parāda vairāku lauku vērtības katram ierakstam.</qt>"
 
 #: src/mainwindow.cpp:836
 #, kde-format
@@ -6336,19 +6327,17 @@ msgstr "Grupas"
 msgid ""
 "<qt>The <i>Group View</i> sorts the entries into groupings based on a "
 "selected field.</qt>"
-msgstr ""
-"<qt><i>Grupu skats</i> kārto ierakstus grupās, balstoties atlasītajos laukos."
-"</qt>"
+msgstr "<qt><i>Grupu skats</i> kārto ierakstus grupās pēc atlasītā lauka.</qt>"
 
 #: src/mainwindow.cpp:926
 #, kde-format
 msgid "Collection management software, free and simple"
-msgstr "Kolekciju pārvaldības programma — brīva un vienkārša"
+msgstr "Kolekciju pārvaldības lietotne — brīva un vienkārša"
 
 #: src/mainwindow.cpp:928
 #, kde-format
 msgid "Welcome to the Tellico Collection Manager"
-msgstr "Laipni lūgti „Tellico“ kolekciju pārvaldniekā"
+msgstr "Laipni lūdzam „Tellico“ kolekciju pārvaldniekā"
 
 #: src/mainwindow.cpp:930
 #, kde-format
@@ -6359,8 +6348,8 @@ msgid ""
 "by <a href=\"tc:///edit_search_internet\">downloading data</a> from various "
 "Internet sources.</h3>"
 msgstr ""
-"<h3>„Tellico“ ir rīks grāmatu, videoceliņu, mūzikas ierakstu un jebkādu citu "
-"kolekciju pārvaldīšanai.</h3><h3>Jaunus ierakstus varat pievienot "
+"<h3>„Tellico“ ir rīks grāmatu, video, mūzikas un jebkādu citu kolekciju "
+"katalogizēšanai un pārvaldīšanai.</h3><h3>Jaunus ierakstus varat pievienot "
 "kolekcijai, <a href=\"tc:///coll_new_entry\">datus ievadot manuāli</a> vai "
 "<a href=\"tc:///edit_search_internet\">lejupielādējot</a> no dažādiem "
 "resursiem internetā.</h3>"
@@ -6381,18 +6370,18 @@ msgid ""
 "The current file has been modified.\n"
 "Do you want to save it?"
 msgstr ""
-"Pašreizējā datne ir modificēta.\n"
+"Pašreizējā datne ir mainīta.\n"
 "Vai vēlaties to saglabāt?"
 
 #: src/mainwindow.cpp:1188 src/mainwindow.cpp:1221
 #, kde-format
 msgid "Creating new collection..."
-msgstr "Veido jaunu kolekciju..."
+msgstr "Veido jaunu kolekciju…"
 
 #: src/mainwindow.cpp:1242 src/mainwindow.cpp:1265 src/mainwindow.cpp:1283
 #, kde-format
 msgid "Opening file..."
-msgstr "Atver datni..."
+msgstr "Atver datni…"
 
 #: src/mainwindow.cpp:1253
 #, kde-format
@@ -6400,10 +6389,9 @@ msgid "Open File"
 msgstr "Atvērt datni"
 
 #: src/mainwindow.cpp:1360
-#, fuzzy, kde-format
-#| msgid "Loading %1..."
+#, kde-format
 msgid "Closing ..."
-msgstr "Ielādē „%1“..."
+msgstr "Aizver…"
 
 #: src/mainwindow.cpp:1385
 #, kde-format
@@ -6414,9 +6402,9 @@ msgid ""
 "changed in the configuration dialog.</p></qt>"
 msgstr ""
 "<qt><p>Jūs saglabājat datni ar daudziem attēliem, kas var ievērojami "
-"palēnināt „Tellico“ darbību. Vai vēlaties attēlus saglabāt atsevišķi Tellico "
-"datu mapē, lai uzlabotu programmas veiktspēju?</p><p>Šo izvēli vienmēr varat "
-"mainīt konfigurācijas lodziņā.</p></qt>"
+"palēnināt „Tellico“ darbību. Vai vēlaties attēlus saglabāt atsevišķi "
+"„Tellico“ datu mapē, lai uzlabotu lietotnes veiktspēju?</p><p>Šo izvēli "
+"vienmēr varat mainīt konfigurācijas dialoglodziņā.</p></qt>"
 
 #: src/mainwindow.cpp:1390
 #, kde-format
@@ -6431,7 +6419,7 @@ msgstr "Saglabāt attēlus datnē"
 #: src/mainwindow.cpp:1426
 #, kde-format
 msgid "Saving file with a new filename..."
-msgstr "Saglabā datni ar jaunu datnes nosaukumu..."
+msgstr "Saglabā datni ar jaunu datnes nosaukumu…"
 
 #: src/mainwindow.cpp:1435
 #, kde-format
@@ -6441,7 +6429,7 @@ msgstr "Saglabāt kā"
 #: src/mainwindow.cpp:1511
 #, kde-format
 msgid "Printing..."
-msgstr "Drukā..."
+msgstr "Drukā…"
 
 #: src/mainwindow.cpp:1515
 #, kde-format
@@ -6449,13 +6437,13 @@ msgid ""
 "The collection is currently being filtered to show a limited subset of the "
 "entries. Only the visible entries will be printed. Continue?"
 msgstr ""
-"Šobrīd kolekcija ir filtrēta, parādot ierobežotu ierakstu kopu. Programma "
+"Šobrīd kolekcija ir filtrēta, parādot ierobežotu ierakstu kopu. Lietotne "
 "izdrukās tikai redzamos ierakstus. Vai turpināt?"
 
 #: src/mainwindow.cpp:1540
 #, kde-format
 msgid "Exiting..."
-msgstr "Iziet..."
+msgstr "Iziet…"
 
 #: src/mainwindow.cpp:1642
 #, kde-format
@@ -6483,7 +6471,7 @@ msgstr "„Tellico“ saskārās ar XSLT apstrādes kļūdu."
 #: src/mainwindow.cpp:1908
 #, kde-format
 msgid "Importing data..."
-msgstr "Importē datus..."
+msgstr "Importē datus…"
 
 #: src/mainwindow.cpp:1919
 #, kde-format
@@ -6498,7 +6486,7 @@ msgstr "Importēšanas mape"
 #: src/mainwindow.cpp:1956
 #, kde-format
 msgid "Exporting data..."
-msgstr "Eksportēt datus..."
+msgstr "Eksportē datus…"
 
 #: src/mainwindow.cpp:1980
 #, kde-format
@@ -6508,7 +6496,7 @@ msgstr "Eksportēt kā"
 #: src/mainwindow.cpp:2015
 #, kde-format
 msgid "String Macros"
-msgstr "Makrokomandu virkne"
+msgstr "Virkņu makrokomandas"
 
 #: src/mainwindow.cpp:2016
 #, kde-format
@@ -6523,7 +6511,7 @@ msgstr "Virkne"
 #: src/mainwindow.cpp:2102
 #, kde-format
 msgid "Creating citations..."
-msgstr "Veido atsauces..."
+msgstr "Veido atsauces…"
 
 #: src/mainwindow.cpp:2209 src/mainwindow.cpp:2216
 #, kde-format
@@ -6536,7 +6524,7 @@ msgid ""
 "<qt>The <i>Filter View</i> shows the entries which meet certain filter rules."
 "</qt>"
 msgstr ""
-"<qt><i>Filtru skats</i> parāda ierakstus, kas atbilsto noteiktiem filtra "
+"<qt><i>Filtru skats</i> parāda ierakstus, kas atbilst noteiktiem filtra "
 "nosacījumiem.</qt>"
 
 #: src/mainwindow.cpp:2237 src/mainwindow.cpp:2244
@@ -6559,8 +6547,8 @@ msgid ""
 "Some images are not saved in the configured location. The current file must "
 "be saved and the images will be transferred to the new location."
 msgstr ""
-"Atsevišķi attēli nav saglabāti konfigurētajā vietā. Lai attēlus pārkopētu uz "
-"jauno vietu, saglabājiet atvērto datni"
+"Atsevišķi attēli nav saglabāti konfigurētajā vietā. Pašreizējā datne ir "
+"jāsaglabā, un attēli tiks pārvietoti uz jauno vietu."
 
 #: src/mainwindow.cpp:2377
 #, kde-format
@@ -6573,8 +6561,8 @@ msgid ""
 "Tellico can only import one file of this type at a time. Only %1 will be "
 "imported."
 msgstr ""
-"„Tellico“ prot vienlaicīgi importēt vienu šāda tipa datni. Programma "
-"importēs tikai „%1“."
+"„Tellico“ prot vienlaicīgi importēt vienu šāda tipa datni. Lietotne importēs "
+"tikai „%1“."
 
 #: src/mainwindow.cpp:2592
 #, kde-format
@@ -6590,7 +6578,7 @@ msgstr "Kolekcijas ziņojums"
 #: src/reportdialog.cpp:95
 #, kde-format
 msgid "&Report template:"
-msgstr "&Ziņojuma veidne"
+msgstr "&Ziņojuma veidne:"
 
 #: src/reportdialog.cpp:115
 #, kde-format
@@ -6737,7 +6725,7 @@ msgid ""
 "books in that library could be overwritten.</qt>"
 msgstr ""
 "<qt>„Alexandria“ bibliotēka ar nosaukumu <i>%1</i> jau pastāv. Visas šajā "
-"bibliotēkā esošās grāmatas programma var pārrakstīt.</qt>"
+"bibliotēkā esošās grāmatas lietotne var pārrakstīt.</qt>"
 
 #: src/translators/alexandriaimporter.cpp:235
 #, kde-format
@@ -6752,7 +6740,7 @@ msgstr "&Bibliotēka:"
 #: src/translators/audiofileimporter.cpp:138
 #, kde-format
 msgid "Scanning audio files..."
-msgstr "Skenē audio datnes..."
+msgstr "Skenē audio datnes…"
 
 #: src/translators/audiofileimporter.cpp:199
 #: src/translators/audiofileimporter.cpp:202
@@ -6770,7 +6758,7 @@ msgstr "Bitātrums"
 #: src/translators/audiofileimporter.cpp:370 xslt/entry-templates/Album.xsl:248
 #, kde-format
 msgid "(Various)"
-msgstr "(dažāds)"
+msgstr "(dažādi)"
 
 #: src/translators/audiofileimporter.cpp:553
 #, kde-format
@@ -6786,7 +6774,7 @@ msgstr "&Rekursīva mapes meklēšana"
 #, kde-format
 msgid "If checked, folders are recursively searched for audio files."
 msgstr ""
-"Ja atzīmēts, programma mapē audio datnes meklē rekursīvi (apskata arī "
+"Ja atzīmēts, lietotne mapē audio datnes meklē rekursīvi (apskata arī "
 "apakšmapes)."
 
 #: src/translators/audiofileimporter.cpp:561
@@ -6814,14 +6802,12 @@ msgstr ""
 #: src/translators/audiofileimporter.cpp:571
 #, kde-format
 msgid "Include composer"
-msgstr ""
+msgstr "Iekļaut komponistu"
 
 #: src/translators/audiofileimporter.cpp:572
-#, fuzzy, kde-format
-#| msgid "If checked, the bitrate for each track is added to the entries."
+#, kde-format
 msgid "If checked, the composer is added to the entries."
-msgstr ""
-"Ja atzīmēts, katra celiņa bitu pārraides ātrums būs iekļauts pie ierakstiem."
+msgstr "Ja atzīmēts, ierakstiem tiks pievienots komponists."
 
 #: src/translators/bibtexexporter.cpp:222
 #: src/translators/bibteximporter.cpp:344
@@ -6832,7 +6818,7 @@ msgstr "„Bibtex“ opcijas"
 #: src/translators/bibtexexporter.cpp:225
 #, kde-format
 msgid "Expand string macros"
-msgstr "Paplašināt virkņu makrokomandas"
+msgstr "Izvērst virkņu makrokomandas"
 
 #: src/translators/bibtexexporter.cpp:227
 #, kde-format
@@ -6840,8 +6826,8 @@ msgid ""
 "If checked, the string macros will be expanded and no @string{} entries will "
 "be written."
 msgstr ""
-"Ja atzīmēts, virkņu makrokomandas paplašinās un nekādus „@virkne{}“ "
-"ierakstus nerakstīs."
+"Ja atzīmēts, virkņu makrokomandas tiks izvērstas un netiks rakstīti "
+"@string{} ieraksti."
 
 #: src/translators/bibtexexporter.cpp:230
 #, kde-format
@@ -6851,7 +6837,7 @@ msgstr "Izmantot URL pakotni"
 #: src/translators/bibtexexporter.cpp:232
 #, kde-format
 msgid "If checked, any URL fields will be wrapped in a \\url declaration."
-msgstr "Ja atzīmēts, URL laukus ievietos „\\url“ deklarācijā"
+msgstr "Ja atzīmēts, URL laukus ievietos „\\url“ deklarācijā."
 
 #: src/translators/bibtexexporter.cpp:235
 #, kde-format
@@ -6861,19 +6847,19 @@ msgstr "Izlaist ierakstus ar tukšām atsauču atslēgām"
 #: src/translators/bibtexexporter.cpp:237
 #, kde-format
 msgid "If checked, any entries without a bibtex citation key will be skipped."
-msgstr "Ja atzīmēs, izlaidīs visus ierakstus bez „bibtex“ atsauču atslēgas."
+msgstr "Ja atzīmēts, izlaidīs visus ierakstus bez „bibtex“ atsauču atslēgas."
 
 #: src/translators/bibtexexporter.cpp:243
 #, kde-format
 msgid "Bibtex quotation style:"
-msgstr "„Bibtex“ atsauces stils:"
+msgstr "„Bibtex“ pēdiņu stils:"
 
 #: src/translators/bibtexexporter.cpp:245
 #: src/translators/bibtexexporter.cpp:252
 #: src/translators/bibtexexporter.cpp:291
 #, kde-format
 msgid "Braces"
-msgstr "Iekavas"
+msgstr "Figūriekavas"
 
 #: src/translators/bibtexexporter.cpp:246
 #: src/translators/bibtexexporter.cpp:254
@@ -6887,8 +6873,8 @@ msgid ""
 "<qt>The quotation style used when exporting bibtex. All field values will be "
 "escaped with either braces or quotation marks.</qt>"
 msgstr ""
-"<qt>Atsauces stils, kas izmantots „bibtex“ eksportam. Visas vērtības "
-"beigsies ar iekavām vai pēdiņām.</qt>"
+"<qt>Pēdiņu stils, ko izmanto, eksportējot „bibtex“. Visas lauku vērtības "
+"tiks ietvertas figūriekavās vai pēdiņās.</qt>"
 
 #: src/translators/bibteximporter.cpp:106
 #, kde-format
@@ -6913,7 +6899,7 @@ msgstr "Importēto datni lasīt unikodā (UTF-8)."
 #: src/translators/bibteximporter.cpp:349
 #, kde-format
 msgid "Use user locale (%1) encoding"
-msgstr "Izmantot lietotāja lokāli (%1) kodējums"
+msgstr "Izmantot lietotāja lokāles (%1) kodējumu"
 
 #: src/translators/bibteximporter.cpp:353
 #, kde-format
@@ -6993,7 +6979,7 @@ msgstr "Komats"
 #: src/translators/csvexporter.cpp:160 src/translators/csvimporter.cpp:273
 #, kde-format
 msgid "Use a comma as the delimiter."
-msgstr "Kā atdalītāju izmantot komatu"
+msgstr "Kā atdalītāju izmantot komatu."
 
 #: src/translators/csvexporter.cpp:164
 #, kde-format
@@ -7061,7 +7047,7 @@ msgstr "Atlasiet importējamās kolekcijas tipu."
 #: src/translators/csvimporter.cpp:245
 #, kde-format
 msgid "&First row contains field titles"
-msgstr "&Pirmā rinda satur laika nosaukumus"
+msgstr "&Pirmā rinda satur lauku nosaukumus"
 
 #: src/translators/csvimporter.cpp:246
 #, kde-format
@@ -7079,7 +7065,7 @@ msgid ""
 "If checked, the image paths will be imported as links instead of being "
 "managed by Tellico directly."
 msgstr ""
-"Ja atzīmēts, attēlu celi tiks importēti kā saites, bet „Tellico“ tos tieši "
+"Ja atzīmēts, attēlu ceļi tiks importēti kā saites, bet „Tellico“ tos tieši "
 "nepārvaldīs."
 
 #: src/translators/csvimporter.cpp:265
@@ -7144,8 +7130,8 @@ msgid ""
 "At least one column must be assigned to a field. Only assigned columns will "
 "be imported."
 msgstr ""
-"Laukam ir jāpiešķir vismaz viena kolonna. Programma importēs tikai "
-"piešķirtos laukus."
+"Vismaz vienai kolonnai ir jābūt piešķirtai laukam. Lietotne importēs tikai "
+"piešķirtās kolonnas."
 
 #: src/translators/csvimporter.cpp:618
 #, kde-format
@@ -7165,7 +7151,7 @@ msgstr "„Discogs“ opcijas"
 #: src/translators/filelistingimporter.cpp:83
 #, kde-format
 msgid "Scanning files..."
-msgstr "Skenē datnes..."
+msgstr "Skenē datnes…"
 
 #: src/translators/filelistingimporter.cpp:174
 #, kde-format
@@ -7193,7 +7179,7 @@ msgid ""
 "If checked, previews of the file contents are generated, which can slow down "
 "the folder listing."
 msgstr ""
-"Ja atzīmēts, programma ģenerē datņu satura priekšskatījumu, bet tas var "
+"Ja atzīmēts, lietotne ģenerē datņu satura priekšskatījumu, bet tas var "
 "palēnināt mapju parādīšanu."
 
 #: src/translators/freedbimporter.cpp:103
@@ -7310,12 +7296,12 @@ msgstr "Ja atzīmēts, katram ierakstam izveidos atsevišķas datnes."
 #: src/translators/importer.cpp:53
 #, kde-format
 msgid "Loading data..."
-msgstr "Ielādē datus..."
+msgstr "Ielādē datus…"
 
 #: src/translators/importer.cpp:54
 #, kde-format
 msgid "Loading %1..."
-msgstr "Ielādē „%1“..."
+msgstr "Ielādē „%1“…"
 
 #: src/translators/librarythingimporter.cpp:176
 #, kde-format
@@ -7328,8 +7314,8 @@ msgid ""
 "Export your LibraryThing collection in <a href=\"https://www.librarything."
 "com/export.php?export_type=json\">JSON format</a>."
 msgstr ""
-"Eksportē jūsu „LibraryThing“ kolekciju <a href=\"https://www.librarything."
-"com/export.php?export_type=json\">JSON formātā</a>."
+"Eksportējiet savu „LibraryThing“ kolekciju <a href=\"https://www."
+"librarything.com/export.php?export_type=json\">JSON formātā</a>."
 
 #: src/translators/librarythingimporter.cpp:189
 #, kde-format
@@ -7392,7 +7378,7 @@ msgid ""
 msgstr ""
 "„Tellico“ spēj lejupielādēt informāciju par ierakstiem ar DOI no „CrossRef."
 "org“. Tomēr jums ir jāizveido „CrossRef“ konts un jāpievieno jauns datu "
-"avots ar jūsu konta informācija."
+"avots ar sava konta informāciju."
 
 #: src/translators/risimporter.cpp:337
 #, kde-format
@@ -7402,7 +7388,7 @@ msgstr "PDF"
 #: src/translators/tellicoimporter.cpp:185
 #, kde-format
 msgid "The file is empty."
-msgstr "Datne ir tukša"
+msgstr "Datne ir tukša."
 
 #: src/translators/tellicoimporter.cpp:198
 #, kde-format
@@ -7470,7 +7456,7 @@ msgstr "Palielināt maksimālo ikonas izmēru ikonu saraksta skatā"
 #: xslt/entry-templates/Album.xsl:175
 #, kde-format
 msgid "This template is meant for music collections only."
-msgstr "Šī veidne ir paredzēt tikai mūzikas kolekcijām."
+msgstr "Šī veidne ir paredzēta tikai mūzikas kolekcijām."
 
 #: xslt/entry-templates/Album.xsl:419 xslt/entry-templates/Default.xsl:368
 #: xslt/entry-templates/Fancy.xsl:329 xslt/entry-templates/Video.xsl:539
