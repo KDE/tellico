@@ -1,0 +1,875 @@
+<chapter id="details">
+<title
+>&appname; Ayrıntıları</title>
+
+<sect1 id="field-types">
+<title
+>Alan Türleri</title>
+
+<para
+>Her koleksiyonun sınırsız sayıda alanı olabilir. &appname;, farklı veri türlerine olanak tanıyan on bir alan türünü destekler. </para>
+
+<sect2 id="line">
+<title
+>Basit Metin</title>
+
+<para
+>En temel alan türü <emphasis
+>Basit Metin</emphasis
+> olarak adlandırılır. Alan değerlerine herhangi bir kısıtlama getirilmez ve veri girişi araç takımı, standart satır düzenleme alanıdır. Bu tür, yazar veya tür gibi uzun değerler içermesi beklenmeyen alanlar için uygundur. </para>
+
+</sect2>
+<sect2 id="number">
+<title
+>Numara</title>
+
+<para
+><emphasis
+>Sayı</emphasis
+> türü, verilerin sayısal olmasıyla sınırlanması dışında <emphasis
+>Basit Metin</emphasis
+> ile aynıdır. Sütun görünümünde bir <emphasis
+>Sayı</emphasis
+> alanının sütununa tıklanırsa girdiler sayısal olarak sıralanır. Veri girişi için değeri artıran veya azaltan küçük ok düğmeleri olan standart satır düzenleme alanı kullanılır. Hiçbir zaman biçimlendirme uygulanmaz.</para>
+
+</sect2>
+
+<sect2 id="url">
+<title
+>&URL;</title>
+
+<para
+><emphasis
+>&URL;</emphasis
+> türü, bağlantılı belgeleri açmak için standart &kde; dosya türü ilişkilendirmelerini kullanarak başka belgelere bağlantı vermeye olanak tanır. Bir <emphasis
+>&URL;</emphasis
+> alanının gerçek değeri üzerinde herhangi bir doğrulama yapılmaz; ancak geçerli olmayan bağlantılar açılmaz. Veri girişi, standart dosya açma iletişim kutusunu açan bir düğmesi olan bir satır düzenleme alanıdır; ancak herhangi bir &URL; kullanılabilir. Göreli &URL; adresleri, veri dosyası bir kez kaydedildikten sonra onun konumuna göre yorumlanır. </para>
+
+<para
+><link linkend="entry-editor"
+><interface
+>Girdi Düzenleyicisinde</interface
+></link
+> etiket, bağlantıya dönüşür; <link linkend="entry-view"
+><interface
+>Girdi Görünümünde</interface
+></link
+> ise gerçek bir köprü kullanılır. Bu alan türü, örneğin bibliyografik girdilerin <acronym
+>PDF</acronym
+> dosyalarına veya film eleştirilerine bağlantı vermek için kullanışlıdır. Hiçbir zaman biçimlendirme uygulanmaz.</para>
+
+<para
+>Göreli &URL; adresleri de kullanılabilir. Bunlar, &appname; veri dosyasının konumuna göre yorumlanır. <link linkend="entry-editor"
+><interface
+>Girdi Düzenleyicisinde</interface
+></link
+> satır düzenleme alanı, yerel dosya konumları için kendiliğinden tamamlama sağlar. &kde; Dosya Seçici İletişim Kutusundan gelen &URL; adresinin belge konumuna göre yorumlanmasını istiyorsanız &URL; alanı için bir özellik <emphasis
+>relative</emphasis
+> : <emphasis
+>true</emphasis
+> olarak ayarlanmalıdır. </para>
+
+</sect2>
+
+<sect2 id="para">
+<title
+>Paragraf</title>
+
+<para
+><emphasis
+>Paragraf</emphasis
+> türü, daha uzun metin alanları için daha büyük bir metin düzenleme alanı sunar ve her zaman kendi kategorisindedir. Bir <emphasis
+>Paragraf</emphasis
+> alanı birden çok değer içeremez ve kendiliğinden biçimlendirilmez. Gruplandırma için kullanılamaz. Özetler, konu özetleri veya eleştiriler bu alan türü kullanılarak girilmelidir.</para>
+
+<para
+>Tutarlı biçimlendirme sağlamak için satır beslemelerinin yerine bir HTML satır sonu konulur. Bu değiştirmeyi devre dışı bırakmak için alana <emphasis
+>replace-line-feeds</emphasis
+> : <emphasis
+>false</emphasis
+> değerinde bir özellik ekleyin. Yazım denetimi, <emphasis
+>spellcheck</emphasis
+> : <emphasis
+>false</emphasis
+> değerinde bir özellik ayarlanarak devre dışı bırakılabilir. </para>
+
+</sect2>
+
+<sect2 id="choice">
+<title
+>Seçim</title>
+
+<para
+>Bir alan birkaç önceden ayarlanmış değerle sınırlanacaksa <emphasis
+>Seçim</emphasis
+> türü kullanılır. Kabul edilebilir değerler, seçilmek üzere bir açılır kutuda sunulur. Birden çok değere izin verilebilir. Bibliyografya türü veya kişisel derecelendirme gibi alanlar <emphasis
+>Seçim</emphasis
+> türü alanlardır.</para>
+
+<para
+>İzin verilen değerleri ayırmak için noktalı virgül kullanılmalıdır.</para>
+
+</sect2>
+
+<sect2 id="bool">
+<title
+>Onay kutusu</title>
+
+<para
+>Evet veya hayır değeri alan alanlar için <emphasis
+>Onay Kutusu</emphasis
+> türü kullanılabilir. Alan, varsayılan olarak kapalıdır. <emphasis
+>Onay Kutusu</emphasis
+> alanları biçimlendirilmez ve tek değerle sınırlıdır. Alan değerleri, içeride <emphasis
+><constant
+>true</constant
+></emphasis
+> veya <emphasis
+><constant
+>false</constant
+></emphasis
+> olarak taşınır. Armağan veya ödünç verildi alanları, buna bazı örneklerdir.</para>
+
+</sect2>
+
+<sect2 id="date">
+<title
+>Tarih</title>
+
+<para
+>Bir <emphasis
+>Tarih</emphasis
+> alanı; gün, ay ve yıl içerebilir. Tarih, kolayca sıralanabilmesi için standart YYYY-AA-GG biçiminde gösterilir. Tarihi fareyle seçmek için standart &kde; Tarih Seçici kullanılabilir veya tarih doğrudan girilebilir. Alanın yıl, ay ve gün değerlerinin tümünün dolu olması gerekmez; örneğin, yalnızca yıl girilebilir. Birden çok değere izin verilmez. </para>
+
+</sect2>
+
+<sect2 id="table">
+<title
+>Tablo</title>
+
+<para
+><emphasis
+>Tablo</emphasis
+> alanları, bir veya daha çok değer sütunu tutar. <link linkend="entry-editor"
+><interface
+>Girdi Düzenleyicisinde</interface
+></link
+> alan, numaralı satırları olan, hesap tablosu benzeri bir görünümle sunulur. Son satır seçildiğinde fazladan bir satır eklenir. Kendiliğinden tamamlama kullanılamaz. Bu alan; bir kitaptaki bölümlerin, bir filmdeki sahnelerin veya bir albümdeki şarkıların listesi için yararlıdır. <emphasis
+>Tablo</emphasis
+> alanları her zaman kendi başlarına bir kategoridir. </para>
+
+<para
+>En çok on olabilen sütun sayısı, alan tanımına <emphasis
+>columns</emphasis
+> adlı bir özellik eklenerek tanımlanır. Sütunlar, üst bilgiye sağ tıklanarak veya <emphasis
+>column1</emphasis
+> vb. adlı bir alan özelliği ayarlanarak etiketlenebilir. </para>
+
+<para
+><emphasis
+>Tablo</emphasis
+> alanları için <interface
+>Girdi Düzenleyicisi</interface
+> kullanılırken satırlar, &Ctrl; düğmesi basılı tutulup fare sürüklenerek yeniden düzenlenebilir. Tabloya sağ tıklandığında satır eklemeye veya kaldırmaya olanak tanıyan bir açılır menü de kullanılabilir. </para>
+
+</sect2>
+
+<sect2 id="image">
+<title
+>Görsel</title>
+
+<para
+><emphasis
+>Görsel</emphasis
+> alanları, &kde; tarafından desteklenen herhangi bir biçimde bir görsel tutar. Tipik olanlardan bazıları <acronym
+>PNG</acronym
+> ve <acronym
+>JPEG</acronym
+> biçimleridir. Görsel, &appname; veri dosyasının kendisine veya uygulama veri dizinine kaydedilebilir. Standart &kde; Dosya Seçici kullanıldığından bir &URL; veya yerel olarak bulunan bir dosya kullanabilirsiniz. Görseller, bir dosya yöneticisinden veya tarayıcıdan sürüklenebilir de. </para>
+
+</sect2>
+
+<sect2 id="rating">
+<title
+>Derecelendirme</title>
+
+<para
+><emphasis
+>Derecelendirme</emphasis
+> alanları, bir girdinin sayısal derecelendirmesini belirtmek için bir dizi yıldız gösterir. Derecelendirme, varsayılan olarak en çok beştir. En küçük ve en büyük değerler, <interface
+>Koleksiyon Alanları İletişim Kutusundaki</interface
+> alan tanımında sırasıyla <emphasis
+>minimum</emphasis
+> ve <emphasis
+>maximum</emphasis
+> adlı özellikler ayarlanarak değiştirilebilir. </para>
+
+</sect2>
+
+<sect2 id="derived">
+<title
+>Türetilmiş Değer Alanları</title>
+
+<para
+>Türetilmiş değerli alanlar özel bir durumdur. Alan türü, alanın içerdiği tipik değer türüne karşılık gelir; ancak alanın değeri, alan açıklamasındaki bir biçim dizgesi kullanılarak başka alanlardan oluşturulur. Örneğin, alanın değer şablonu <userinput
+>%{title} %{year}</userinput
+> ise bu alanın değeri, başlık ve ardından yıl olur. Bu alan türü; öncelikle madenî para, pul, değiş–tokuş kartı ve şarap koleksiyonlarındaki başlık alanı için kullanılır. Biçimlendirme açıklamasında iç alan adı veya alan başlığı kullanılabilir. </para>
+
+<para
+>Birden çok değer içeren bir alanda yalnızca tek bir değer seçmek için şablona bir konum sırası ekleyin; örneğin, ilk yazar için <userinput
+>%{author:1}</userinput
+>. Konum, sondan başlayarak sayan eksi bir değer olabilir; buna göre <userinput
+>%{author:-1}</userinput
+> son yazar olur. Şablon bayrakları ayarlanarak BÜYÜK ve küçük harfli değerler kullanılabilir; örneğin, küçük harfli ilk yazar için <userinput
+>%{author:1/l}</userinput
+>, BÜYÜK harfli olanı için <userinput
+>%{author:1/u}</userinput
+>. </para>
+
+</sect2>
+
+</sect1>
+
+<sect1 id="collection-types">
+<title
+>Koleksiyon Türleri</title>
+
+<para
+>&appname;, varsayılan olarak on iki özel koleksiyon türünü destekler: kitaplar, bibliyografik girdiler, çizgi romanlar, videolar, müzik, video oyunları, değiş–tokuş kartları, madenî paralar, pullar, şaraplar, masa oyunları ve dosya katalogları. Ayrıca diğer koleksiyonluk nesneler için boş bir genel koleksiyon şablonu da vardır. Varsayılan koleksiyonlar, yalnızca genel bir alanlar kümesi içermek için tasarlanmıştır. Alanları gereksinimlerinize göre eklemeli, değiştirmeli veya silmelisiniz. Tek gereklilik, <link linkend="group-view"
+><interface
+>Grup Görünümünün</interface
+></link
+> doğru çalışması için bir koleksiyonun her zaman bir <emphasis
+>Başlık</emphasis
+> alanının olmasıdır. Bazı koleksiyon türlerinde bu, diğer alanlardan iki veya daha çoğunu birleştiren bir <link linkend="derived"
+>türetilmiş değer</link
+> alanıdır. </para>
+
+<para
+>Genel olarak koleksiyon türleri arasında işlevsel bir fark yoktur. Kitaplarınız için, varsayılan kitap koleksiyonunu kullanmak kadar kolay bir biçimde özel bir koleksiyon oluşturabilirsiniz. Ancak &appname;, simgeleri koleksiyon türüne göre seçer ve belirli bir koleksiyona özgü bazı işlevler bulunabilir; bu nedenle yapabiliyorsanız varsayılanları kullanmalısınız. Örneğin, bir şarap koleksiyonu oluşturmak istiyor ancak varsayılan alanların hiçbirini beğenmiyorsanız varsayılan bir şarap koleksiyonu oluşturun ve ardından tüm varsayılanları silin. Böylece &appname;, onun bir şarap koleksiyonu olduğunu bilmeyi sürdürür. </para>
+
+<para
+>Varsayılan olarak tüm koleksiyon türleri, girdinin kimlik numarasını gösteren bir <emphasis
+>Kimlik</emphasis
+> alanı içerir. Ayrıca dosya kataloğu dışındaki her koleksiyon, girdinin koleksiyonda oluşturulduğu tarihi ve en son değiştirildiği zamanı gösteren alanlar içerir. </para>
+
+<sect2 id="book-collection">
+<title
+>Kitap Koleksiyonları</title>
+<para
+>Kitap koleksiyonlarının 27 varsayılan alanı vardır: <emphasis
+>Başlık</emphasis
+>, <emphasis
+>Alt Başlık</emphasis
+>, <emphasis
+>Yazar</emphasis
+>, <emphasis
+>Cilt</emphasis
+>, <emphasis
+>Satın Alma Tarihi</emphasis
+>, <emphasis
+>Satın Alma Fiyatı</emphasis
+>, <emphasis
+>Yayımcı</emphasis
+>, <emphasis
+>Baskı</emphasis
+>, <emphasis
+>Telif Hakkı Yılı</emphasis
+>, <emphasis
+>Yayım Yılı</emphasis
+>, <emphasis
+>ISBN#</emphasis
+>, <emphasis
+>LCCN#</emphasis
+>, <emphasis
+>Sayfa Sayısı</emphasis
+>, <emphasis
+>Dil</emphasis
+>, <emphasis
+>Tür</emphasis
+>, <emphasis
+>Anahtar Sözcükler</emphasis
+>, <emphasis
+>Seri</emphasis
+>, <emphasis
+>Seri Numarası</emphasis
+>, <emphasis
+>Durum</emphasis
+>, <emphasis
+>İmzalı</emphasis
+>, <emphasis
+>Okundu</emphasis
+>, <emphasis
+>Armağan</emphasis
+>, <emphasis
+>Ödünç Verildi</emphasis
+>, <emphasis
+>Derecelendirme</emphasis
+>, <emphasis
+>Ön Kapak</emphasis
+>, <emphasis
+>Konu Özeti</emphasis
+> ve <emphasis
+>Yorumlar</emphasis
+>. </para>
+
+<para
+><acronym
+>ISBN</acronym
+> numaraları kendiliğinden biçimlendirildiği ve denetim basamağı hesaplandığı için <emphasis
+>ISBN#</emphasis
+> alanı özeldir. &appname;, iç alan adı <emphasis
+>isbn</emphasis
+> ise <acronym
+>ISBN</acronym
+> alanını tanır. Onu sildiyseniz veya başka türde bir koleksiyona eklemeniz gerekiyorsa alanı <emphasis
+>ISBN</emphasis
+> başlığıyla oluşturun ve değişikliği uygulayın; ardından geri dönüp başlığı istediğiniz gibi değiştirebilirsiniz. &appname;, iç adı ilk başlığa göre oluşturur; ancak başlık daha sonra güncellenirse onu asla değiştirmez. Kendiliğinden ISBN biçimlendirmesini devre dışı bırakmak için değeri <emphasis
+>false</emphasis
+> olan <emphasis
+>format</emphasis
+> adlı bir alan özelliği ekleyin. </para>
+
+</sect2>
+
+<sect2 id="bibliography">
+<title
+>Bibliyografyalar</title>
+<para
+>Bibliyografyaların 25 varsayılan alanı vardır: <emphasis
+>Başlık</emphasis
+>, <emphasis
+>Girdi Türü</emphasis
+>, <emphasis
+>Yazar</emphasis
+>, <emphasis
+>Bibtex Anahtarı</emphasis
+>, <emphasis
+>Kitap Adı</emphasis
+>, <emphasis
+>Düzenleyici</emphasis
+>, <emphasis
+>Organizasyon</emphasis
+>, <emphasis
+>Yayımcı</emphasis
+>, <emphasis
+>ISBN#</emphasis
+>, <emphasis
+>Adres</emphasis
+>, <emphasis
+>Baskı</emphasis
+>, <emphasis
+>Sayfa Sayısı</emphasis
+>, <emphasis
+>Yıl</emphasis
+>, <emphasis
+>Dergi</emphasis
+>, <emphasis
+>Ay</emphasis
+>, <emphasis
+>Sayı</emphasis
+>, <emphasis
+>Nasıl Yayımlandı</emphasis
+>, <emphasis
+>Bölüm</emphasis
+>, <emphasis
+>Seri</emphasis
+>, <emphasis
+>Seri Numarası</emphasis
+>, <emphasis
+>Cilt</emphasis
+>, <emphasis
+>Çapraz Başvuru</emphasis
+>, <emphasis
+>Anahtar Sözcükler</emphasis
+>, <emphasis
+>Özet</emphasis
+> ve <emphasis
+>Notlar</emphasis
+>. </para>
+
+<para
+>Bibliyografik koleksiyonlar özel olarak bibtex ile bağlantılı olmasa da varsayılan alanlar kümesi, tipik bir bibtex alanları kümesinden alınmıştır. Bibtex’e dışa aktarırken, karşılık gelen bibtex alanını tanımlamak için her alanda <emphasis
+>bibtex</emphasis
+> adlı bir özellik kullanılır. Bir bibliyografyaya ek bir alan ekler ve onu bibtex’e aktarmak isterseniz <emphasis
+>bibtex</emphasis
+> özelliğini ayarladığınızdan emin olun. </para>
+
+<para
+>&appname; uygulamasının bibliyografyalar için bazı özel işlevleri vardır. Bibtex dizge makroları &appname; içinden eklenebilir, değiştirilebilir veya silinebilir; bibtex dışa aktarması, makroları genişletme seçeneğini sunar. Bibtex atıfları, <emphasis
+><link linkend="hidden-bibtex-options"
+>lyxpipe</link
+></emphasis
+> adlı araç kullanılarak <application
+>LyX</application
+> veya <application
+>Kile</application
+> gibi bir dış uygulamaya gönderilebilir. </para>
+
+<para
+>Kitap koleksiyonları bibliyografyalara dönüştürülebilir. Varsayılan bibtex alanları eklenir ve bibtex özellikleri ayarlanır. Bu işlev, öncelikle bibliyografya türü kitap koleksiyonu türünden ayrılmadan önceki eski koleksiyonları dönüştürmek için vardır. </para>
+</sect2>
+
+<sect2 id="comic-book-collection">
+<title
+>Çizgi Roman Koleksiyonları</title>
+<para
+>Çizgi roman koleksiyonlarının 23 varsayılan alanı vardır: <emphasis
+>Başlık</emphasis
+>, <emphasis
+>Alt Başlık</emphasis
+>, <emphasis
+>Yazar</emphasis
+>, <emphasis
+>Sanatçı</emphasis
+>, <emphasis
+>Seri</emphasis
+>, <emphasis
+>Sayı</emphasis
+>, <emphasis
+>Yayımcı</emphasis
+>, <emphasis
+>Baskı</emphasis
+>, <emphasis
+>Yayım Yılı</emphasis
+>, <emphasis
+>Sayfa Sayısı</emphasis
+>, <emphasis
+>Ülke</emphasis
+>, <emphasis
+>Dil</emphasis
+>, <emphasis
+>Tür</emphasis
+>, <emphasis
+>Anahtar Sözcükler</emphasis
+>, <emphasis
+>Durum</emphasis
+>, <emphasis
+>Satın Alma Tarihi</emphasis
+>, <emphasis
+>Satın Alma Fiyatı</emphasis
+>, <emphasis
+>İmzalı</emphasis
+>, <emphasis
+>Armağan</emphasis
+>, <emphasis
+>Ödünç Verildi</emphasis
+>, <emphasis
+>Ön Kapak</emphasis
+>, <emphasis
+>Konu Özeti</emphasis
+> ve <emphasis
+>Yorumlar</emphasis
+>. </para>
+
+</sect2>
+
+<sect2 id="video-collection">
+<title
+>Video Koleksiyonları</title>
+<para
+>Video koleksiyonlarının 30 varsayılan alanı vardır: <emphasis
+>Başlık</emphasis
+>, <emphasis
+>Ortam</emphasis
+>, <emphasis
+>Yapım Yılı</emphasis
+>, <emphasis
+>Yaş Sınıfı</emphasis
+>, <emphasis
+>Tür</emphasis
+>, <emphasis
+>Bölge</emphasis
+>, <emphasis
+>Yapım Ülkesi</emphasis
+>, <emphasis
+>Biçim</emphasis
+>, <emphasis
+>Oyuncular</emphasis
+>, <emphasis
+>Yönetmen</emphasis
+>, <emphasis
+>Yapımcı</emphasis
+>, <emphasis
+>Yazar</emphasis
+>, <emphasis
+>Besteci</emphasis
+>, <emphasis
+>Stüdyo</emphasis
+>, <emphasis
+>Dil İzleri</emphasis
+>, <emphasis
+>Alt Yazı Dilleri</emphasis
+>, <emphasis
+>Ses İzleri</emphasis
+>, <emphasis
+>Gösterim Süresi</emphasis
+>, <emphasis
+>Görüntü Oranı</emphasis
+>, <emphasis
+>Geniş Ekran</emphasis
+>, <emphasis
+>Renk Kipi</emphasis
+>, <emphasis
+>Yönetmen Sürümü</emphasis
+>, <emphasis
+>Konu Özeti</emphasis
+>, <emphasis
+>Kişisel Derecelendirme</emphasis
+>, <emphasis
+>Satın Alma Tarihi</emphasis
+>, <emphasis
+>Satın Alma Fiyatı</emphasis
+>, <emphasis
+>Armağan</emphasis
+>, <emphasis
+>Ödünç Verildi</emphasis
+>, <emphasis
+>Kapak</emphasis
+> ve <emphasis
+>Yorumlar</emphasis
+>. </para>
+
+<para
+><emphasis
+>Oyuncular</emphasis
+> alanı, iki sütunlu bir <link linkend="table"
+>tablodur</link
+>; ilk sütunda oyuncunun adının, ikincisinde ise rolünün bulunması amaçlanmıştır. <emphasis
+>Gösterim Süresi</emphasis
+> alanının dakika olması amaçlanmıştır; ancak elbette bunu değiştirebilirsiniz. </para>
+</sect2>
+
+<sect2 id="music-collection">
+<title
+>Müzik Koleksiyonları</title>
+<para
+>Müzik koleksiyonlarının 15 varsayılan alanı vardır: <emphasis
+>Başlık</emphasis
+>, <emphasis
+>Ortam</emphasis
+>, <emphasis
+>Sanatçı</emphasis
+>, <emphasis
+>Etiket</emphasis
+>, <emphasis
+>Yıl</emphasis
+>, <emphasis
+>Tür</emphasis
+>, <emphasis
+>Parçalar</emphasis
+>, <emphasis
+>Derecelendirme</emphasis
+>, <emphasis
+>Satın Alma Tarihi</emphasis
+>, <emphasis
+>Satın Alma Fiyatı</emphasis
+>, <emphasis
+>Armağan</emphasis
+>, <emphasis
+>Ödünç Verildi</emphasis
+>, <emphasis
+>Anahtar Sözcükler</emphasis
+>, <emphasis
+>Kapak</emphasis
+> ve <emphasis
+>Yorumlar</emphasis
+>. </para>
+
+</sect2>
+
+<sect2 id="game-collection">
+<title
+>Video Oyunu Koleksiyonları</title>
+<para
+>Video oyunu koleksiyonlarının 16 varsayılan alanı vardır: <emphasis
+>Başlık</emphasis
+>, <emphasis
+>Platform</emphasis
+>, <emphasis
+>Tür</emphasis
+>, <emphasis
+>Sürüm Yılı</emphasis
+>, <emphasis
+>Yayımcı</emphasis
+>, <emphasis
+>Geliştirici</emphasis
+>, <emphasis
+>ESRB Sınıflandırması</emphasis
+>, <emphasis
+>Açıklama</emphasis
+>, <emphasis
+>Kişisel Derecelendirme</emphasis
+>, <emphasis
+>Tamamlanmış</emphasis
+>, <emphasis
+>Satın Alma Tarihi</emphasis
+>, <emphasis
+>Satın Alma Fiyatı</emphasis
+>, <emphasis
+>Armağan</emphasis
+>, <emphasis
+>Ödünç Verildi</emphasis
+>, <emphasis
+>Kapak</emphasis
+> ve <emphasis
+>Yorumlar</emphasis
+>. </para>
+
+</sect2>
+
+<sect2 id="card-collection">
+<title
+>Kart Koleksiyonları</title>
+<para
+>Değiş–tokuş kartı koleksiyonlarının 17 varsayılan alanı vardır: <emphasis
+>Başlık</emphasis
+>, <emphasis
+>Oyuncu</emphasis
+>, <emphasis
+>Takım</emphasis
+>, <emphasis
+>Marka</emphasis
+>, <emphasis
+>Kart Numarası</emphasis
+>, <emphasis
+>Yıl</emphasis
+>, <emphasis
+>Seri</emphasis
+>, <emphasis
+>Kart Türü</emphasis
+>, <emphasis
+>Satın Alma Tarihi</emphasis
+>, <emphasis
+>Satın Alma Fiyatı</emphasis
+>, <emphasis
+>Konum</emphasis
+>, <emphasis
+>Armağan</emphasis
+>, <emphasis
+>Anahtar Sözcükler</emphasis
+>, <emphasis
+>Miktar</emphasis
+>, <emphasis
+>Ön Görüntüsü</emphasis
+>, <emphasis
+>Arka Görüntüsü</emphasis
+> ve <emphasis
+>Yorumlar</emphasis
+>. </para>
+
+</sect2>
+
+<sect2 id="coin-collection">
+<title
+>Madenî Para Koleksiyonları</title>
+<para
+>Madenî para koleksiyonlarının 16 varsayılan alanı vardır: <emphasis
+>Başlık</emphasis
+>, <emphasis
+>Tür</emphasis
+>, <emphasis
+>Nominal Değer</emphasis
+>, <emphasis
+>Yıl</emphasis
+>, <emphasis
+>Darphane Damgası</emphasis
+>, <emphasis
+>Ülke</emphasis
+>, <emphasis
+>Madenî Para Dizisi</emphasis
+>, <emphasis
+>Derece</emphasis
+>, <emphasis
+>Derecelendirme Hizmeti</emphasis
+>, <emphasis
+>Satın Alma Tarihi</emphasis
+>, <emphasis
+>Satın Alma Fiyatı</emphasis
+>, <emphasis
+>Konum</emphasis
+>, <emphasis
+>Armağan</emphasis
+>, <emphasis
+>Ön Yüz</emphasis
+>, <emphasis
+>Arka Yüz</emphasis
+> ve <emphasis
+>Yorumlar</emphasis
+>. </para>
+
+</sect2>
+
+<sect2 id="stamp-collection">
+<title
+>Pul Koleksiyonları</title>
+<para
+>Pul koleksiyonlarının 18 varsayılan alanı vardır: <emphasis
+>Başlık</emphasis
+>, <emphasis
+>Açıklama</emphasis
+>, <emphasis
+>Nominal Değer</emphasis
+>, <emphasis
+>Ülke</emphasis
+>, <emphasis
+>Basım Yılı</emphasis
+>, <emphasis
+>Renk</emphasis
+>, <emphasis
+>Scott#</emphasis
+>, <emphasis
+>Derece</emphasis
+>, <emphasis
+>Damgalı</emphasis
+>, <emphasis
+>Şarnyerli</emphasis
+>, <emphasis
+>Ortalama</emphasis
+>, <emphasis
+>Zamklı</emphasis
+>, <emphasis
+>Satın Alma Tarihi</emphasis
+>, <emphasis
+>Satın Alma Fiyatı</emphasis
+>, <emphasis
+>Konum</emphasis
+>, <emphasis
+>Armağan</emphasis
+>, <emphasis
+>Görsel</emphasis
+> ve <emphasis
+>Yorumlar</emphasis
+>. </para>
+
+</sect2>
+
+<sect2 id="wine-collection">
+<title
+>Şarap Koleksiyonları</title>
+<para
+>Şarap koleksiyonlarının 15 varsayılan alanı vardır: <emphasis
+>Başlık</emphasis
+>, <emphasis
+>Yapımcı</emphasis
+>, <emphasis
+>Menşe Adı</emphasis
+>, <emphasis
+>Üzüm Çeşidi</emphasis
+>, <emphasis
+>Tür</emphasis
+>, <emphasis
+>Ülke</emphasis
+>, <emphasis
+>Satın Alma Tarihi</emphasis
+>, <emphasis
+>Satın Alma Fiyatı</emphasis
+>, <emphasis
+>Konum</emphasis
+>, <emphasis
+>Miktar</emphasis
+>, <emphasis
+>İçim Tarihi</emphasis
+>, <emphasis
+>Derecelendirme</emphasis
+>, <emphasis
+>Armağan</emphasis
+>, <emphasis
+>Etiket Görseli</emphasis
+> ve <emphasis
+>Yorumlar</emphasis
+>. </para>
+
+</sect2>
+
+<sect2 id="board-game-collection">
+<title
+>Masa Oyunu Koleksiyonları</title>
+<para
+>Masa oyunu koleksiyonlarının 17 varsayılan alanı vardır: <emphasis
+>Başlık</emphasis
+>, <emphasis
+>Tür</emphasis
+>, <emphasis
+>Mekanizma</emphasis
+>, <emphasis
+>Sürüm Yılı</emphasis
+>, <emphasis
+>Yayımcı</emphasis
+>, <emphasis
+>Tasarımcı</emphasis
+>, <emphasis
+>Oyuncu Sayısı</emphasis
+>, <emphasis
+>Oynama Süresi</emphasis
+>, <emphasis
+>En Küçük Yaş</emphasis
+>, <emphasis
+>Açıklama</emphasis
+>, <emphasis
+>Derecelendirme</emphasis
+>, <emphasis
+>Satın Alma Tarihi</emphasis
+>, <emphasis
+>Satın Alma Fiyatı</emphasis
+>, <emphasis
+>Armağan</emphasis
+>, <emphasis
+>Ödünç Verildi</emphasis
+>, <emphasis
+>Kapak</emphasis
+> ve <emphasis
+>Yorumlar</emphasis
+>. </para>
+
+</sect2>
+
+<sect2 id="file-catalog">
+<title
+>Dosya Katalogları</title>
+<para
+>Dosya kataloglarının 14 varsayılan alanı vardır: <emphasis
+>Ad</emphasis
+>, <emphasis
+>&URL;</emphasis
+>, <emphasis
+>Açıklama</emphasis
+>, <emphasis
+>Cilt</emphasis
+>, <emphasis
+>Klasör</emphasis
+>, <emphasis
+>MIME Türü</emphasis
+>, <emphasis
+>Büyüklük</emphasis
+>, <emphasis
+>İzinler</emphasis
+>, <emphasis
+>Sahip</emphasis
+>, <emphasis
+>Grup</emphasis
+>, <emphasis
+>Oluşturma</emphasis
+>, <emphasis
+>Değiştirme</emphasis
+>, <emphasis
+>Üst Bilgi</emphasis
+> ve <emphasis
+>Simge</emphasis
+>. </para>
+
+</sect2>
+
+<sect2 id="custom-collection">
+<title
+>Özel Koleksiyonlar</title>
+<para
+>Özel koleksiyonların tek varsayılan alanı <emphasis
+>Başlık</emphasis
+> alanıdır. Koleksiyonluk öge varsayılan türlerden biri olmadığında kullanılmalıdırlar. </para>
+
+</sect2>
+
+</sect1>
+
+</chapter>

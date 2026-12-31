@@ -1,0 +1,302 @@
+<?xml version="1.0" ?>
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN" "dtd/kdedbx45.dtd" [
+  <!ENTITY appname "&tellico;">
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE"
+><!-- change language only here -->
+
+  <!ENTITY robby "Robby Stephenson">
+  <!ENTITY email "robby@periapsis.org">
+  <!ENTITY homepage "https://tellico-project.org">
+  <!ENTITY maillist "https://tellico-project.org/mailing-list">
+  <!ENTITY xslt "<acronym
+>XSLT</acronym
+>">
+
+  <!ENTITY fundamentals-chapter SYSTEM "fundamentals.docbook">
+  <!ENTITY importing-exporting-chapter SYSTEM "importing-exporting.docbook">
+  <!ENTITY configuration-chapter SYSTEM "configuration.docbook">
+  <!ENTITY fields-chapter SYSTEM "fields.docbook">
+  <!ENTITY menus-chapter SYSTEM "menus.docbook">
+  <!ENTITY advanced-chapter SYSTEM "advanced.docbook">
+  <!ENTITY hacking-chapter SYSTEM "hacking.docbook">
+  <!ENTITY faqs-chapter SYSTEM "faqs.docbook">
+  <!ENTITY details-chapter SYSTEM "details.docbook">
+
+]>
+
+<!-- ................................................................ -->
+
+<!-- The language must NOT be changed here. -->
+
+<book id="tellico" lang="&language;">
+
+<!-- This header contains all of the meta-information for the document such
+as Authors, publish date, the abstract, and Keywords -->
+
+<bookinfo>
+
+<!-- Date of the documentation
+Change date/releaseinfo only if
+   docbook is updated and verified to be valid for the current app version
+   or
+   docbook is proofread and verified to be valid for the current app version
+Don't forget to include this last date.
+Please respect the format of the date (YYYY-MM-DD),it is used by scripts.
+-->
+<date
+>2026‒01‒04</date>
+
+<!--version information of Frameworks/Plasma/Applications this documentation is valid for.
+Example:
+Frameworks xx.yy for docbooks in frameworks
+Plasma xx.yy for docbooks in plasma workspace
+Applications xx.yy for docbooks released as Applications
+xx.yy (Applications xx.yy) for docbooks with own version released as Applications
+$applicationname xx.yy for applications with independent release schedule (extragear/playground)
+-->
+<releaseinfo
+>Tellico 4.2</releaseinfo>
+
+<title
+>&tellico; El Kitabı</title>
+
+<authorgroup>
+<author
+><firstname
+>Robby</firstname
+> <surname
+>Stephenson</surname
+> <affiliation
+> <address
+><email
+>&email;</email
+></address>
+</affiliation>
+</author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2001</year>
+<holder
+>&robby;</holder>
+</copyright>
+
+<!-- Translators: put here the copyright notice of the translation -->
+
+<legalnotice>
+<para
+>Yazılımın ve bu belgelendirmenin lisans bilgileri için lütfen <link linkend="credits"
+>son bölüme</link
+> bakın. </para>
+</legalnotice>
+
+<!-- Abstract about this handbook -->
+
+<abstract>
+<para
+>Bu belge, bir koleksiyon yöneticisi yazılımı olan &tellico; uygulamasının kullanımına yönelik bir el kitabıdır. </para>
+</abstract>
+
+<!-- This is a set of Keywords for indexing by search engines.
+Please at least include KDE, the KDE package it is in, the name
+ of your application, and a few relevant keywords. -->
+
+<keywordset>
+<keyword
+>KDE</keyword>
+<keyword
+>Tellico</keyword>
+<keyword
+>kitap</keyword>
+<keyword
+>Bibliyografya</keyword>
+<keyword
+>film</keyword>
+<keyword
+>Koleksiyon</keyword>
+<keyword
+>Veri tabanı</keyword>
+<keyword
+>Katalog</keyword>
+<keyword
+>extragear</keyword>
+</keywordset>
+
+</bookinfo>
+
+<!-- The contents of the documentation begin here.  Label each chapter
+so with the id attribute. This is necessary for two reasons: it allows
+you to easily reference the chapter from other chapters of your
+document, and if there is no ID, the name of the generated HTML files
+will vary from time to time making it hard to manage for maintainers
+and for the CVS system. Any chapter labelled (OPTIONAL) may be left
+out at the author's discretion. Other chapters should not be left out
+in order to maintain a consistent documentation style across all KDE
+apps. -->
+
+<chapter id="introduction">
+<title
+>Giriş</title>
+
+<!-- The introduction chapter contains a brief introduction for the
+application that explains what it does and where to report
+problems. Basically a long version of the abstract.  Don't include a
+revision history. (see installation appendix comment) -->
+
+<sect1 id="tellico-intro">
+<title
+>&tellico;</title>
+
+<para
+>&tellico;, koleksiyonları yönetmek için kullanılan bir programdır. Basit bir kitap koleksiyonu yöneticisi olarak başlamış ve bibliyografyalar, çizgi romanlar, videolar, müzik, madenî paralar, pullar, değiş–tokuş kartları, video oyunları, şaraplar, masa oyunları ve dosya listelemeleri için varsayılan koleksiyon şablonlarını içerecek biçimde genişlemiştir. Ayrıca diğer her tür koleksiyonluk nesne için özel koleksiyonlar da oluşturulabilir. </para>
+
+<sect2 id="what-tellico-is">
+<title
+>&tellico; Nedir?</title>
+
+<para
+>&tellico;, bir koleksiyondaki ögelerin kaydını tutar ve her girdi için veri girmenin kolay bir yolunu sunar. Birkaç alan türü sağlar ve sınırsız sayıda kullanıcı tanımlı alana olanak tanır. Bir koleksiyondaki girdiler, kolay düzenleme için herhangi bir alana göre gruplandırılabilir ve özelleştirilebilir görünümler, istediğiniz kadar çok veya az bilgi gösterir. </para>
+
+<para
+>Koleksiyonunuzdaki ögelerin ödünç verilmesi, teslim tarihi de içinde olmak üzere izlenebilir. Koleksiyonlar, verilerin kolayca paylaşılabilmesi veya yayımlanabilmesi için çeşitli biçimler kullanılarak içe veya dışa aktarılabilir. </para>
+
+</sect2>
+
+<sect2 id="what-tellico-is-not">
+<title
+>&tellico; Ne Değildir?</title>
+
+<para
+>&tellico;, bir ses veya video oynatıcısı değildir. Çoklu ortam dosyalarını okuma veya değiştirme olanağı sağlamaz. Herhangi bir görsel düzenleme işlevi de sunmaz. &tellico; uygulamasının bibliyografya listelerini yönetmek için bazı işlevleri olsa da tam teşekküllü bir bibliyografik başvuru yöneticisi değildir. &tellico;, tam teşekküllü bir ilişkisel veri tabanının tüm yeteneklerine sahip olduğu savında da değildir. </para>
+
+<para
+>Bir tür sorumluluk reddi olarak belirtelim: &tellico;, yazarı için bir hobidir; işlevselliği, yararlılığı veya başka bir yönü hakkında hiçbir güvence verilmez. Daha çok bilgi, <link linkend="credits"
+>lisans bildiriminde</link
+> yer alır. </para>
+
+</sect2>
+</sect1>
+
+<sect1 id="terminology">
+<title
+>Terminoloji</title>
+
+<sect2 id="collections">
+<title
+>Koleksiyonlar</title>
+<para
+>&tellico; içinde koleksiyon, belgenin kendisidir. Her &tellico; dosyasında yalnızca bir koleksiyon bulunur. Bir koleksiyon, herhangi bir sayıda <link linkend="fields"
+>alan</link
+> ve <link linkend="entries"
+>girdi</link
+> içerir. &tellico;, varsayılan olarak 12 özel koleksiyon türünü destekler: kitaplar, bibliyografik girdiler, çizgi romanlar, videolar, müzik, değiş–tokuş kartları, madenî paralar, pullar, video oyunları, şaraplar, masa oyunları ve dosya listelemeleri. Ayrıca diğer her tür koleksiyonluk nesne veya liste için boş bir genel koleksiyon şablonu da vardır. </para>
+</sect2>
+
+<sect2 id="fields">
+<title
+>Koleksiyon Alanları</title>
+<para
+>Her koleksiyonun sınırsız sayıda alanı olabilir. &tellico;, farklı veri türlerine olanak tanıyan on bir alan türünü destekler. Alanlar, <link linkend="fields-dialog"
+><interface
+>Koleksiyon Alanları İletişim Kutusu</interface
+></link
+> ile düzenlenebilir ve <link linkend="field-types"
+>Alan Türleri</link
+> bölümünde daha ayrıntılı açıklanır. </para>
+</sect2>
+
+<sect2 id="entries">
+<title
+>Koleksiyon Girdileri</title>
+
+<para
+>Girdi, &tellico; içindeki temel kayıttır. Her girdi, koleksiyondaki her alan için tek bir değer içerir. Bir koleksiyon, kuramsal olarak sınırsız sayıda girdi içerebilir; ancak koleksiyonun tümü her zaman bellekte bulunduğundan pek çok girdi, uygulamayı yavaşlatabilir. </para>
+
+<para
+>&tellico;, 10.000 girdilik bir koleksiyonla sınanmış ve hızı yeterli bulunmuştur. Ancak koleksiyonda çok sayıda büyük görsel varsa yükleme ve işleme süresi oldukça uzar. Başarım, &tellico; uygulamasının görselleri veri dosyasından ayrı olarak uygulamaya özgü klasörde veya veri dosyasına göreli bir klasörde depolamasıyla artırılabilir. Daha çok bilgi, <link linkend="configuration"
+>yapılandırma bölümünde</link
+> bulunabilir. </para>
+
+</sect2>
+
+</sect1>
+
+</chapter>
+
+&fundamentals-chapter;
+
+&details-chapter;
+
+&importing-exporting-chapter;
+
+&advanced-chapter;
+
+&configuration-chapter;
+
+&hacking-chapter;
+
+&faqs-chapter;
+
+&menus-chapter;
+
+<chapter id="credits">
+
+<!-- Include credits for the programmers, documentation writers, and
+contributors here. The license for your software should then be
+included below the credits with a reference to the appropriate license
+file included in the KDE distribution. -->
+
+<title
+>Emeği Geçenler ve Lisans</title>
+
+<para
+>&tellico; </para>
+<para
+>Program telif hakkı 2001 &robby; <email
+>&email;</email
+> </para>
+<para
+>Belgelendirme telif hakkı 2001 &robby; <email
+>&email;</email
+> </para>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underGPL; &underFDL; <para
+>Bu belgelendirmenin yazarı, dilerseniz içeriği <ulink url="http://www.freebsd.org/copyright/freebsd-doc-license.html"
+>FreeBSD Belgelendirme Lisansı</ulink
+> koşulları altında kullanmanıza da izin vermiştir. Bu içeriğin sizdeki sürümünün yalnızca FreeBSD Belgelendirme Lisansı koşulları altında kullanılmasına izin vermek ve başkalarının bu dosyanın sizdeki sürümünü GFDL koşulları altında kullanmasına izin vermemek istiyorsanız GFDL bildirimini silip yerine FreeBSD Belgelendirme Lisansının gerektirdiği bildirimi ve diğer hükümleri koyarak kararınızı belirtin. Yukarıdaki GFDL bildirimini silmezseniz bir alıcı, bu dosyanın sizdeki sürümünü GFDL veya FreeBSD Belgelendirme Lisansı koşulları altında kullanabilir.</para>
+
+</chapter>
+
+&documentation.index;
+
+</book>
+<!--
+Local Variables:
+mode: sgml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+-->

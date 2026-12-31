@@ -1,0 +1,123 @@
+<chapter id="faqs">
+<title
+>Sorular ve Yanıtlar</title>
+
+<!-- (OPTIONAL but recommended) This chapter should include all of the silly
+(and not-so-silly) newbie questions that fill up your mailbox. This chapter
+should be reserved for BRIEF questions and answers! If one question uses more
+than a page or so then it should probably be part of the
+"Using this Application" chapter instead. You should use links to
+cross-reference questions to the parts of your documentation that answer them.
+This is also a great place to provide pointers to other FAQ's if your users
+must do some complicated configuration on other programs in order for your
+application work. -->
+
+<qandaset id="faqlist">
+
+<qandaentry>
+<question>
+<para
+>Birden çok yazarı nasıl girerim?</para>
+</question>
+<answer>
+
+<para
+>Yazar adları noktalı virgülle ayrılmalıdır; örneğin: <userinput
+>Brian W. Kernighan; Dennis M. Ritchie</userinput
+>. 20 yazarınız olsa bile “ve” sözcüğünü veya benzeri bir şeyi eklemeyin. Kendiliğinden biçimlendirme seçeneği imliyse her yazar için önce soyadı gösterilir.</para>
+
+<para
+>“Tür” ve “anahtar sözcükler” gibi birden çok değere izin veren diğer özellikler, her değer noktalı virgülle (;) ayrılarak aynı biçimde girilir.</para>
+
+</answer>
+</qandaentry>
+
+<qandaentry>
+<question>
+<para
+>Araç çubuğunda listelenenlerin dışında bir özelliğe göre nasıl gruplandırırım?</para>
+</question>
+<answer>
+<para
+>Varsayılan olarak gruplandırmaya izin vermeyen bir alana göre gruplandırmaya izin vermek için “Koleksiyon Alanları” iletişim kutusunda o alanın “Gruplandırmaya izin ver” kutusunu imleyin. </para>
+</answer>
+</qandaentry>
+
+<qandaentry>
+<question
+><para
+>Hangi sütunların gösterileceğini nasıl değiştiririm?</para
+></question>
+<answer>
+<para
+>Üst bilgi çubuğuna sağ tıklayın. Sütunları yeniden sıralamak için üst bilgileri sürükleyebilir, o alana göre sıralamak için de onlara tıklayabilirsiniz.</para>
+</answer>
+</qandaentry>
+
+<qandaentry>
+<question
+><para
+>Ek bibtex alanlarını nasıl dışa aktarırım?</para
+></question>
+<answer>
+<para
+>&appname;, bibtex alanlarının nasıl dışa aktarılacağını bilmek için <emphasis
+>bibtex</emphasis
+> özelliğini kullanır. Dışa aktarılacak, özet gibi ek alanlar eklemek istiyorsanız <interface
+>Koleksiyon Alanları İletişim Kutusunu</interface
+> açın ve <guibutton
+>Özellikleri ayarla</guibutton
+> düğmesine tıklayın. Değeri <emphasis
+>abstract</emphasis
+> olan bir <emphasis
+>bibtex</emphasis
+> özelliği ekleyin. Ardından, bibtex’e veya bibtexml’ye dışa aktardığınızda bibtex alan adı için bu özellik kullanılır.</para>
+</answer>
+</qandaentry>
+
+<qandaentry>
+<question>
+<para
+>Tellico adının bunlarla ne ilgisi var?</para>
+</question>
+
+<answer>
+<para
+>Bazıları kitap koleksiyonlarıyla bağlantılı olan <ulink url="https://periapsis.org/renaming-bookcase/"
+>birkaç başka ad</ulink
+> düşündüm. Ancak Tellico, kitaplardan daha çoğunu işleyebilir; üstelik bu bir hobi olduğundan büyüdüğüm yere yakın bir kasabanın adından alınan, (bana) hoş gelen bir ad seçtim.</para>
+</answer>
+</qandaentry>
+
+<qandaentry>
+<question>
+<para
+>Arama sonuçlarına neden Amazon.com bağlantılarını ekliyorsunuz?</para>
+</question>
+
+<answer>
+<para
+><ulink url="http://www.amazon.com/gp/browse.html/002-0927720-5265623?node=3440661"
+>Amazon.com Web Hizmetlerine erişim sözleşmesi</ulink
+>, hizmetten alınan tüm görsellerin Amazon.com’a geri bağlanmasını ve ek bir bağlantıyı gerektirir. Amazon.com iş ortağı kimliği zorunlu olarak eklenir; böylece yönlendirme ödemeleri düzgünce tahsil edilir. </para>
+</answer>
+</qandaentry>
+
+<qandaentry>
+<question>
+<para
+>Neden gerçek bir veri tabanı kullanmıyorsunuz?</para>
+</question>
+
+<answer>
+<para
+>&appname; uygulamasına başlamamın nedenlerinden biri C++ öğrenmekti. O zamanlar SQL bilmiyordum ve şu anda da nasıl kullanılacağına ilişkin yalnızca belli belirsiz bir bilgim var. Kısacası &appname;, ilişkisel bir veri tabanı olarak başlamadı ve bu durum, gelecekte SQL öğrenmeye sıra gelip veri modelini değiştirecek zamanım ve isteğim olana kadar değişmeyecek. </para>
+
+<para
+>Elbette herkes, kaynak kodunda istediği değişikliği yapmakta özgürdür. </para>
+</answer>
+</qandaentry>
+
+</qandaset>
+
+</chapter>

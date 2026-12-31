@@ -1,0 +1,605 @@
+<chapter id="importing-exporting">
+<title
+>Verileri İçe ve Dışa Aktarma</title>
+
+<para
+>&appname;, çok çeşitli veri dosyalarını içe ve dışa aktarabilir ve bilgi için çeşitli internet sitelerinde arama yapabilir. </para>
+
+<sect1 id="internet-search">
+<title
+>İnternet’ten İçe Aktarma</title>
+<para
+>&appname;, <interface
+>İnternet’te Arama İletişim Kutusunu</interface
+> kullanarak çeşitli internet sitelerinde arama yapabilir. Girdiler, doğrudan içe aktarılıp geçerli koleksiyonunuza eklenebilir. Çeşitli sağlayıcılar, <link linkend="data-sources-options"
+>Veri Kaynağı Seçenekleri</link
+> aracılığıyla yapılandırılır. </para>
+
+<para
+>Aramalar farklı ölçütler kullanabilir: <guilabel
+>Başlık</guilabel
+>, <guilabel
+>Kişi</guilabel
+>, <guilabel
+>ISBN</guilabel
+>, <guilabel
+>UPC/EAN</guilabel
+>, <guilabel
+>LCCN</guilabel
+> veya <guilabel
+>Anahtar Sözcük</guilabel
+>. Belirli veri kaynaklarında tüm ölçütler kullanılamaz. <acronym
+>ISBN</acronym
+> ve <acronym
+>LCCN</acronym
+> değerleri yalnızca kitaplar içindir; <acronym
+>UPC</acronym
+> veya <acronym
+>EAN</acronym
+> değerleri ise her tür öge için geçerli olabilir.</para>
+
+<para
+>Bir arama başlatıldığında <guibutton
+>Ara</guibutton
+> düğmesi, aramayı sonlandıran <guibutton
+>Durdur</guibutton
+> düğmesine dönüşür. Sonuçlar bulundukça doğrudan arama kutusunun altındaki listeye eklenir; burada bir ögeyi seçmek, sonucu koleksiyona eklemeden gösterir. <guibutton
+>Girdiyi Ekle</guibutton
+> düğmesine tıklamak, seçili tüm ögeleri koleksiyonunuza ekler. Veri kaynağında başlangıçta istenenden daha çok sonuç varsa <guibutton
+>Daha Fazla Sonuç Al</guibutton
+> düğmesi etkinleşir. <guibutton
+>Temizle</guibutton
+> düğmesine tıklamak, geçerli tüm sonuçları kaldırır ve aramayı sıfırlar. </para>
+
+<screenshot>
+<screeninfo
+>&appname; <interface
+>İnternet’te Arama İletişim Kutusu</interface
+></screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="fetch-dialog.png"/></imageobject>
+<textobject
+><phrase
+>&appname; <interface
+>İnternet’te Arama İletişim Kutusu</interface
+></phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+<para
+>Yalnızca geçerli koleksiyon türüyle eşleşen girdiler bulunur. <guilabel
+>Açıklama</guilabel
+> sütunu, örneğin farklı biçimlerdeki videoları veya farklı ciltlerdeki kitapları ayırt etmek için girdi hakkında ek bilgi sağlar. Bir girdi koleksiyona başarıyla eklendiğinde listedeki ilk sütuna bir onay imi eklenir. </para>
+
+<para
+>Standart &kde; çoklu seçim yöntemi kullanılarak aynı anda birden çok girdi eklenebilir; bu, genellikle bir ögeye tıklarken &Shift; veya &Ctrl; düğmesini basılı tutmayı içerir. </para>
+
+<para
+>Barkod tarayıcılarının kullanımını kolaylaştırmak için aramalar, birden çok ISBN/UPC değeri içerebilir. <guilabel
+>Çoklu ISBN/UPC arama</guilabel
+> onay kutusunu seçmek, arama kutusunu devre dışı bırakır ve çok satırlı bir metin girdisi kutusu açan <guibutton
+>ISBN/UPC değerlerini düzenle…</guibutton
+> düğmesini etkinleştirir. Her ISBN, kendi başına bir satıra girilmelidir. Kutu kapatıldıktan sonra her ISBN’nin doğru biçimlendirilip biçimlendirilmediği doğrulanır. ISBN doğrulaması, 13 basamaklı EAN değerlerini ve tam <acronym
+>UPC</acronym
+> kodlarını doğru biçime dönüştürebilir. ISBN listesi, bir metin dosyasından da okunabilir. </para>
+
+</sect1>
+
+<sect1 id="importing">
+<title
+>Veriler İçe Aktarma</title>
+
+<para
+>&appname;, veriler içe aktarılırken üç farklı eylem sunar. <guilabel
+>Geçerli koleksiyonu değiştir</guilabel
+>, geçerli koleksiyonu kapatır ve içe aktarılan dosyadaki verilerle yeni bir koleksiyon oluşturur. <guilabel
+>Geçerli koleksiyona iliştir</guilabel
+>, &appname; uygulamasına içe aktarılan koleksiyondaki tüm girdileri geçerli koleksiyona eklemesini ve şu anda bulunmayan alanları eklemesini söyler. <guilabel
+>Koleksiyonu Birleştir</guilabel
+> eylemi iliştirmeyle aynıdır; ancak içe aktarılan her girdi, geçerli olanlarla karşılaştırılır ve özdeş girdiler atlanır. &appname;, önemli alanları karşılaştırarak tümüyle özdeş olmayan eşleşen girdileri belirlemeye çalışır ve ardından bu girdileri birleştirir. Örneğin, müzik koleksiyonları sanatçıyı ve albümü karşılaştırır; eşleşen girdilerin parçaları birleştirilir. <link linkend="importing-audio-files"
+>Ses dosyası içe aktarıcısı</link
+>, girdileri birleştirerek parça listelerini doğru biçimde oluşturabilir. </para>
+
+<sect2 id="alternate-software">
+<title
+>Diğer Yazılımlardan Veri İçe Aktarma</title>
+
+<para
+>&appname;; <application
+><ulink url="https://gitlab.com/GCstar/GCstar"
+>GCstar</ulink
+></application
+>, <application
+><ulink url="https://onmyshelf.app"
+>OnMyShelf</ulink
+></application
+>, <application
+><ulink url="https://www.datacrow.net/"
+>Data Crow</ulink
+></application
+>, <application
+><ulink url="https://github.com/mvz/alexandria-book-collection-manager"
+>Alexandria</ulink
+></application
+>, <application
+><ulink url="https://www.delicious-monster.com"
+>Delicious Library</ulink
+></application
+>, <application
+><ulink url="https://www.collectorz.com"
+>Collectorz</ulink
+></application
+>, <application
+><ulink url="http://www.antp.be/software/moviecatalog/"
+>Ant Movie Catalog</ulink
+></application
+>, <application
+><ulink url="https://en.wikipedia.org/wiki/Referencer"
+>Referencer</ulink
+></application
+> ve <application
+><ulink url="https://launchpad.net/griffith"
+>Griffith</ulink
+></application
+> gibi çeşitli koleksiyon yönetimi programlarından doğrudan veri içe aktarabilir.</para>
+
+</sect2>
+
+<sect2 id="import-data-files">
+<title
+>Diğer Veri Biçimleri İçe Aktarma</title>
+<para
+>&appname;; <acronym
+>CSV</acronym
+>, bibtex, ses diskleri ve dosyaları, <acronym
+>MODS</acronym
+>, &PDF; ve <acronym
+>RIS</acronym
+> gibi çeşitli dosya biçimlerinden veri içe aktarabilir.</para>
+
+<sect3 id="importing-tellico">
+<title
+>&appname; Verileri İçe Aktarma</title>
+
+<para
+>Diğer &appname; veri dosyaları doğrudan içe aktarılabilir. Bir &appname; dosyasını içe aktararak geçerli koleksiyonu değiştirmek, dosyayı açmakla aynı şeydir. &appname; verilerini içe aktarmak, asıl olarak iki koleksiyonu birbirine iliştirmek veya birleştirmek için değerlidir. </para>
+</sect3>
+
+<sect3 id="importing-csv">
+<title
+>CSV Verileri İçe Aktarma</title>
+
+<para
+>Virgülle ayrılmış değerler (<acronym
+>CSV</acronym
+>), tablo biçimindeki verileri içe ve dışa aktarmanın yaygın bir yoludur. Her alan değeri virgülle ayrılır ve her satırda bir girdi bulunur. Alan başlıkları ilk satırda yer alabilir. CSV içe aktarıcısı, ayırıcı olarak virgül kullanmakla sınırlı değildir. Herhangi bir karakter veya dizge kullanılabilir. </para>
+
+<screenshot>
+<screeninfo
+>CSV İçe Aktarma İletişim Kutusu</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="csv-dialog.png"/></imageobject>
+<textobject
+><phrase
+>CSV İçe Aktarma İletişim Kutusu</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+<para
+>Önce içe aktardığınız koleksiyonun türünü seçin. Açık koleksiyonunuza iliştiriyor veya onunla birleştiriyorsanız tür, geçerli koleksiyon türünüzle sınırlıdır. CSV dosyasının ilk satırı alan başlıklarını içeriyorsa onay kutusuna tıklayın; içe aktarıcı, başlıkları geçerli koleksiyondaki alanlarla kendiliğinden karşılaştırır. Bir alan başlığı eşleşirse o sütunun üst bilgisi, sütunun o alana atandığını gösterecek biçimde değişir. Dosya virgülden başka bir sınırlayıcı kullanıyorsa o seçeneği buna göre değiştirdiğinizden emin olun. </para>
+
+<para
+>&appname; uygulamasının dosyayı düzgünce içe aktarabilmesi için her sütuna hangi alanın karşılık geldiğini bilmesi gerekir. <emphasis
+>Sütunun üst bilgisinde yalnızca bir sayı varsa o sütundaki veriler içe aktarılmaz.</emphasis
+> Her sütuna alan atamak için sütunun içine tıklayarak veya sütun numarasını değiştirerek bir sütun seçmeli, ardından açılır kutudan atanacak alanı seçip <guibutton
+>Alan Ata</guibutton
+> düğmesine tıklamalısınız. Koleksiyona yeni bir alan eklemeniz gerekirse açılır kutudaki son öge, <link linkend="fields-dialog"
+><interface
+>Koleksiyon Alanları İletişim Kutusunu</interface
+></link
+> açar. </para>
+
+<para
+>Az yer kaplaması için içe aktarılan CSV dosyasının yalnızca ilk beş satırı iletişim kutusunda gösterilir. Ancak dosyadaki tüm satırlar içe aktarılır. </para>
+
+</sect3>
+
+<sect3 id="importing-audio">
+<title
+>Ses &CD;’si Verilerini İçe Aktarma</title>
+
+<para
+>&appname;, parça listesi de içinde olmak üzere bir &CD; hakkındaki bilgileri aramak için <ulink url="http://gnudb.org"
+>freedb.org</ulink
+> hizmetini kullanabilir. Dağıtımınıza bağlı olarak hizmete erişim ayarları, &kde; &systemsettings; içinde yapılabilir. &CD; sanatçısı, başlığı, türü, yılı ve parça listesinin tümü eklenir. </para>
+
+<para
+>Ayrıca disk &CD;-Text içeriyorsa bu bilgiler okunur ve içe aktarılan girdiye eklenir. </para>
+</sect3>
+
+<sect3 id="importing-audio-files">
+<title
+>Ses Dosyası Üst Verilerini İçe Aktarma</title>
+
+<para
+>&appname;, bir klasörü tarayabilir ve <literal role="extension"
+>mp3</literal
+> ve <literal role="extension"
+>ogg</literal
+> gibi yaygın ses dosyası biçimlerinin etiketlerini okuyabilir. Şarkılar, her girdinin bir albüm olduğu bir müzik koleksiyonuna girilir. Şarkı dosyaları parça numarasını içeriyorsa şarkı adı, parça listesinde doğru yere eklenir. Sanatçı ve tür bilgileri de girdiye eklenir. Şarkı etiketleri yorum içeriyorsa bunlar, başlarında dosya adı olacak biçimde girdideki yorumlar alanına iliştirilir. </para>
+
+<para
+>Ayrıca bir klasör, bir <filename
+>.directory</filename
+> dosyası içeriyorsa ve klasör adı bir albüm başlığıyla eşleşiyorsa masaüstü dosyasındaki <literal
+>Icon</literal
+> girdisi, albümün kapak görseli olarak kullanılır. </para>
+
+<para
+>Ses dosyası üst verisi içe aktarıcısı, tüm alt klasörlerdeki tüm ses dosyalarını bulmak için bir klasörü özyineli olarak tarayabilir; ancak sembolik bağlantılar izlenmez. &appname;, ses dosyası üst verilerini okumak için <ulink url="https://taglib.org"
+>TagLib kitaplığını</ulink
+> kullanır; dolayısıyla TagLib’in anladığı tüm dosya türlerinden veri içe aktarabilir. </para>
+
+</sect3>
+
+<sect3 id="importing-bibtex">
+<title
+>Bibtex Verilerini İçe Aktarma</title>
+
+<para
+><ulink url="http://en.wikipedia.org/wiki/Bibtex"
+>Bibtex</ulink
+>, LaTeX belge hazırlama sistemiyle kullanılan bir bibliyografya biçimidir. Dosyada çeşitli türlerde bibliyografik başvurular bulunabilir. &appname;, bibtex dosyalarını bir <link linkend="bibliography"
+>Bibliyografik koleksiyon</link
+> olarak içe aktarır. </para>
+
+<para
+>Bibtex içe aktarıcısı, dosyada varsayılan bibliyografya koleksiyonunda bulunmayan alanlarla karşılaşırsa bunlar, iki istisna dışında <link linkend="line"
+>Basit Metin</link
+> alanları olarak eklenir. Alan değeri 100’den çok karakter içeriyorsa bir <link linkend="para"
+>Paragraf</link
+> alanı olur. Alan değeri bir &URL; veya dosya başvurusu içeriyor gibi görünüyorsa bir <link linkend="url"
+>&URL;</link
+> alanı oluşturulur. &appname;, bibtex dosyalarını ayrıştırmak için <ulink url="http://www.gerg.ca/software/btOOL/"
+>btparse kitaplığının</ulink
+> kendi içindeki bir kopyasını kullanır. </para>
+
+<para
+><ulink url="http://bibtexml.sf.net"
+>Bibtexml</ulink
+>, bibtex verilerinin bir &XML; gösterimidir; içe aktarılan bibtexml dosyasındaki veriler, bibtex verileriyle aynı biçimde ele alınır. </para>
+</sect3>
+
+<sect3 id="importing-mods">
+<title
+>MODS Verilerini İçe Aktarma</title>
+
+<para
+><acronym
+><ulink url="http://www.loc.gov/standards/mods/"
+>MODS</ulink
+></acronym
+>, çeşitli ortam koleksiyonu türlerini temsil etmek için kullanılan bir biçimdir. &appname; şu anda yalnızca kitapları, bir <link linkend="bibliography"
+>Bibliyografik koleksiyon</link
+> olarak içe aktarır. </para>
+
+</sect3>
+
+<sect3 id="importing-pdf">
+<title
+>&PDF; Verilerini İçe Aktarma</title>
+<para
+>&appname;, <emphasis
+>exempi</emphasis
+> veya <emphasis
+>poppler</emphasis
+> desteğiyle derlenmişse &PDF; dosyalarındaki üst veriler içe aktarılabilir. Üst veriler; başlık, yazar ve tarih bilgilerinin yanı sıra diğer bilgileri güncellemek için kullanılan bibliyografik tanımlayıcıları içerebilir. </para>
+</sect3>
+
+<sect3 id="importing-ris">
+<title
+>RIS Verilerini İçe Aktarma</title>
+<para
+><ulink url="https://en.wikipedia.org/wiki/RIS_(file_format)"
+><acronym
+>RIS</acronym
+> biçimi</ulink
+>; <application
+>EndNote</application
+>, <application
+>Reference Manager</application
+> ve diğerleri tarafından kullanılan bir bibliyografik dosya biçimidir. &appname;, RIS dosyalarını bir <link linkend="bibliography"
+>Bibliyografik koleksiyon</link
+> olarak içe aktarır. </para>
+</sect3>
+
+</sect2>
+
+<sect2 id="import-online-collection">
+<title
+>Çevrim İçi Koleksiyonları İçe Aktarma</title>
+<para
+>&appname;, kişisel koleksiyonları yöneten web sitelerine bağlanabilir ve onlardan içe aktarma yapabilir.</para>
+
+<sect3 id="importing-boardgamegeek">
+<title
+>BoardGameGeek Koleksiyonunu İçe Aktarma</title>
+<para
+><ulink url="https://boardgamegeek.com"
+>BoardGameGeek</ulink
+>, çevrim içi bir masa oyunu kaynağı ve topluluğudur. &appname;, herkese açık olarak ayarlandığı sürece bir kullanıcının koleksiyonundaki masa oyunlarını içe aktarabilir. İçe aktarılan koleksiyon, sahip olunan olarak imlenmiş ögelerle sınırlanabilir. </para>
+</sect3>
+
+<sect3 id="importing-goodreads">
+<title
+>Goodreads Koleksiyonunu İçe Aktarma</title>
+<para
+><ulink url="https://www.goodreads.com"
+>Goodreads</ulink
+>, okuyucuların kitap koleksiyonlarını izlemesi için çevrim içi bir toplumsal ağdır. &appname;, herkese açık olarak ayarlandığı sürece kullanıcı adı veya kullanıcı kimliği verilen bir kullanıcının koleksiyonundaki kitapların listesini içe aktarabilir. </para>
+</sect3>
+
+<sect3 id="importing-librarything">
+<title
+>LibraryThing Koleksiyonunu İçe Aktarma</title>
+<para
+><ulink url="https://www.librarything.com"
+>LibraryThing</ulink
+>, insanların kitaplarını kolayca kataloglamasına yardımcı olan çevrim içi bir hizmettir. &appname;, bir kullanıcının koleksiyonundaki kitapların <ulink url="https://www.librarything.com/export.php?export_type=json"
+>JSON biçiminde dışa aktarılmış</ulink
+> listesini içe aktarabilir. </para>
+</sect3>
+
+<sect3 id="importing-discogs">
+<title
+>Discogs Koleksiyonunu İçe Aktarma</title>
+<para
+><ulink url="https://www.discogs.com"
+>Discogs</ulink
+>, müzik yayımlarının çevrim içi bir veri tabanı ve pazar yeridir. &appname;, herkese açık olarak ayarlandığı sürece kullanıcı adı verilen bir kullanıcının koleksiyonundaki müzik yayımlarının listesini içe aktarabilir. </para>
+</sect3>
+
+</sect2>
+
+<sect2 id="importing-file-listing">
+<title
+>Dosya Listelemelerini İçe Aktarma</title>
+
+<para
+>&tellico;, öncelikle bir <link linkend="file-catalog"
+>Dosya Kataloğu</link
+> koleksiyonu oluşturmak üzere dosya bilgilerini içe aktarmak için klasörleri tarayabilir. İçinde bulunan tüm dosyaları eklemek için klasör, özyineli olarak aranabilir. Bu içe aktarıcı, en çok yedekleme listelemeleri ve &CD; veya <acronym
+>DVD</acronym
+> listelemeleri gibi ortam kataloglama işleri için yararlıdır. Ayrıca dosya içeriklerinin görsel ön izlemeleri oluşturulabilir. Dosya ön izlemeleri, &kde; dosya yöneticisinde gösterilenlerle aynıdır. </para>
+
+<para
+>E-kitap ve video dosyaları içeren klasörler, kitap ve video koleksiyonları olarak da içe aktarılabilir. Dosya üst verileri okunabilir; video dosyalarında, video girdisi bilgilerini tamamlamak için var olan <literal role="extension"
+>nfo</literal
+> dosyaları kullanılır. </para>
+
+</sect2>
+
+<sect2 id="importing-xslt">
+<title
+>XSLT Aracılığıyla &XML; Verilerini İçe Aktarma</title>
+
+<para
+>Dosyayı &appname; biçimine dönüştürecek bir &XSL; stil sayfası bulunduğu sürece herhangi bir &XML; dosyası &appname; içine aktarılabilir. &appname;, stil sayfasını kendiliğinden yükler ve dosyayı yüklemek için gereken &xslt; işlemesini gerçekleştirir. </para>
+</sect2>
+
+</sect1>
+
+<sect1 id="drag-n-drop">
+<title
+>Sürükle ve Bırak</title>
+
+<para
+>Veri dosyalarını ana &appname; penceresine sürükleyip bırakmak, menülerden <link linkend="importing"
+>içe aktarma komutu</link
+> verilmiş gibi dosyaları içe aktarır. Sürükle ve bırak şu dosya biçimlerinde çalışır: Tellico, Bibtex, RIS, &PDF; ve EPub. Aynı anda birden çok dosyayı içe aktarmak da desteklenir.</para>
+
+<para
+>Örneğin, birkaç <link linkend="importing-pdf"
+>&PDF; dosyasını</link
+> kataloglamak istiyorsanız onları dosya yöneticisinde seçin ve &appname; penceresine sürükleyin. &appname;, dosyalardan olabildiğince çok üst veri içe aktarır ve ardından yapılandırılmış çeşitli internet kaynaklarından ek bilgiler getirir.</para>
+
+</sect1>
+
+<sect1 id="exporting">
+<title
+>Verileri Dışa Aktarma</title>
+
+<para
+>Koleksiyondaki veriler dışa aktarılırken girdi değerleri, girildikleri gibi veya &appname; tarafından sağlanan <link linkend="field-formatting"
+>kendiliğinden biçimlendirme</link
+> ile dışa aktarılabilir. Ayrıca dışa aktarma, koleksiyonun şu anda seçili girdileriyle de sınırlanabilir; <link linkend="status-bar"
+>durum çubuğu</link
+>, seçili girdilerin sayısını gösterir. </para>
+
+<para
+>Bibtex veya CSV gibi dışa aktarılan metin dosyaları, Unicode (UTF-8) karakter kodlamasını veya işletim sisteminin geçerli yerel ayarını kullanabilir. </para>
+
+<screenshot>
+<screeninfo
+>Genel Dışa Aktarma Seçenekleri</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="export-options.png"/></imageobject>
+<textobject
+><phrase
+>Genel Dışa Aktarma Seçenekleri</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+<sect2 id="exporting-xml">
+<title
+>&XML; Olarak Dışa Aktarma</title>
+
+<para
+>&appname; verilerinin dosya biçimi, zip ile sıkıştırılmış bir &XML; dosyasıdır. &XML; olarak dışa aktarmak, yalnızca &XML; dosyasını sıkıştırmadan oluşturur. Görseller, bir image ögesinde base64 kodlu veri olarak &XML; dosyasına eklenebilir; ancak bunu yapmak çok büyük metin dosyaları oluşturabilir. </para>
+</sect2>
+
+<sect2 id="exporting-zip">
+<title
+>Zip Olarak Dışa Aktarma</title>
+
+<para
+>&appname; uygulamasının standart dosya biçimi, &XML; koleksiyon dosyasını ve isteğe bağlı olarak koleksiyonda başvurulan tüm görselleri içeren, sıkıştırılmış bir zip dosyasıdır. Görseller bunun yerine uygulama klasöründe depolanıyorsa Zip dosyasına dışa aktarmak, koleksiyondaki tüm görselleri içeren, kendi içinde bütün bir veri dosyası oluşturur. </para>
+</sect2>
+
+<sect2 id="exporting-html">
+<title
+>&HTML; Olarak Dışa Aktarma</title>
+
+<para
+>&HTML; dışa aktarması, <filename
+>tellico2html.xsl</filename
+> stil sayfasını kullanır. Görseller, adı dışa aktarılan &HTML; dosyasıyla aynı olup sonuna <emphasis
+><filename
+>_files</filename
+></emphasis
+> eklenmiş bir klasöre aktarılır. </para>
+
+<para
+>Varsayılan biçim, yazdırılan çıktıya benzer ve &HTML; üzerinde değişiklik yapmak için çeşitli seçeneklere olanak tanır. Alan başlıkları her sütunun üstünde yazdırılabilir; ancak ne yazık ki &kde;, tablo üst bilgilerinin her sayfada yinelenmesine henüz izin vermemektedir. Girdiler, <interface
+>Grup Görünümünde</interface
+> olduğu gibi gruplandırılabilir de. </para>
+
+<para
+>Ayrıca koleksiyondaki her girdi için, en üst düzey &HTML; dosyasında bağlantıları oluşturularak ayrı dosyalar oluşturulabilir. Girdi dosyaları, görsellerle aynı klasörde oluşturulur. Girdi &HTML; dosyaları, <interface
+>Girdi Görünümünde</interface
+> gösterildiği gibi geçerli stil sayfası şablonunu kullanır. </para>
+
+<screenshot>
+<screeninfo
+>&HTML; Dışa Aktarma Seçenekleri</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="export-html.png"/></imageobject>
+<textobject
+><phrase
+>&HTML; Dışa Aktarma Seçenekleri</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+</sect2>
+
+<sect2 id="exporting-csv">
+<title
+>CSV Olarak Dışa Aktarma</title>
+
+<para
+>Virgülle ayrılmış değerler (CSV), tablo biçimindeki verileri içe ve dışa aktarmanın yaygın bir yoludur. Her alan değeri virgülle ayrılır ve her satırda bir girdi bulunur. Alan başlıkları, ilk satırda üst bilgi olarak yer alabilir. Alanları sınırlamak için virgül dışında herhangi bir karakter veya dizge de kullanılabilir. </para>
+
+<screenshot>
+<screeninfo
+>CSV Dışa Aktarma Seçenekleri</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="export-csv.png"/></imageobject>
+<textobject
+><phrase
+>CSV Dışa Aktarma Seçenekleri</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+</sect2>
+
+<sect2 id="exporting-alexandria">
+<title
+>Alexandria Olarak Dışa Aktarma</title>
+
+<para
+><application
+><ulink url="https://github.com/mvz/alexandria-book-collection-manager"
+>Alexandria</ulink
+></application
+>, <ulink url="http://www.gnome.org"
+>GNOME</ulink
+> masaüstü ortamı için bir kitap koleksiyonu yöneticisidir. &appname;, kitap koleksiyonu alanlarının sınırlı bir alt kümesini varsayılan Alexandria veri konumuna aktarabilir. </para>
+
+</sect2>
+
+<sect2 id="exporting-onix">
+<title
+>ONIX Olarak Dışa Aktarma</title>
+
+<para
+><ulink url="http://www.editeur.org/onix.html"
+>ONIX</ulink
+>, öncelikle kitap satıcıları için kitap endüstrisi ürün bilgilerini temsil etmeye ve iletmeye yarayan bir &XML; biçimidir. &appname;, kitap koleksiyonlarını ONIX’in küçük bir alt kümesini kullanarak dışa aktarabilir. </para>
+
+</sect2>
+
+<sect2 id="exporting-bibtex">
+<title
+>Bibtex Olarak Dışa Aktarma</title>
+
+<para
+><ulink url="http://en.wikipedia.org/wiki/Bibtex"
+>Bibtex</ulink
+> olarak dışa aktarırken alan değerleri, küme ayraçları veya tırnak imleriyle çevrelenebilir. Koleksiyonda dizge makroları kullanılıyorsa bunlar, isteğe bağlı olarak makro biçiminde veya genişletilerek dışa aktarılabilir. &appname;, &URL; alanlarında alan değerlerini <literal
+>\url{...}</literal
+> etiketiyle çevreleyebilir. Son olarak atıf anahtarı olmayan girdiler, &appname; uygulamasının anahtarı kendiliğinden oluşturması yerine atlanabilir. </para>
+
+<screenshot>
+<screeninfo
+>Bibtex Dışa Aktarma Seçenekleri</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="export-bibtex.png"/></imageobject>
+<textobject
+><phrase
+>Bibtex Dışa Aktarma Seçenekleri</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+</sect2>
+
+<sect2 id="exporting-gcstar">
+<title
+>GCstar Olarak Dışa Aktarma</title>
+
+<para
+><application
+><ulink url="http://www.gcstar.org"
+>GCstar</ulink
+></application
+>, bir başka film koleksiyonu yöneticisidir. &appname;, çoğu koleksiyon türünü bir GCstar veri dosyasına aktarabilir. </para>
+
+</sect2>
+
+<sect2 id="exporting-xslt">
+<title
+>&xslt; Aracılığıyla &XML; Olarak Dışa Aktarma</title>
+
+<para
+>Son olarak &appname;, koleksiyon verilerinin iç &XML; gösterimini dışa aktarmadan önce dış bir &XSL; stil sayfasıyla işleyebilir. Bu tür dışa aktarma, metin raporları veya başka dosya türleri oluşturmak için yararlı olabilir. </para>
+</sect2>
+
+</sect1>
+
+<sect1 id="citations">
+<title
+>Atıflarla Çalışma</title>
+<para
+>Bir <link linkend="bibliography"
+>bibliyografya</link
+> ile çalışırken şu anda seçili girdiler için atıflar oluşturulabilir ve çeşitli başka uygulamalarda kullanılabilir. Bibtex biçimindeki bir atıf, panoya kopyalanabilir ve ardından bir latex dosyasına yapıştırılabilir. Bibtex atıfları, <emphasis
+><link linkend="hidden-bibtex-options"
+>lyxpipe</link
+></emphasis
+> adlı araç kullanılarak <application
+>LyX</application
+> veya <application
+>Kile</application
+> gibi bir dış uygulamaya gönderilebilir. </para>
+
+</sect1>
+
+</chapter>

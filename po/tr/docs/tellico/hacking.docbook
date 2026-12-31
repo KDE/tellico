@@ -1,0 +1,762 @@
+<chapter id="hacking">
+<title
+>&appname; Üzerinde Çalışmak</title>
+
+<para
+>Özgür Yazılım ruhuna uygun olarak &appname; üzerinde istediğiniz kadar çalışabilirsiniz. Verileri içe aktarmak, dışa aktarmak veya değiştirmek için kolayca betikler yazabilmeniz gerekir. Bu bölüm, bunu yapmak hakkında daha çok bilgi verir. </para>
+
+<sect1 id="file-format">
+<title
+>Dosya Biçimi</title>
+
+<para
+>Varsayılan &appname; veri dosyası, normalde <literal role="extension"
+>.tc</literal
+> dosya uzantılı bir zip arşividir. Arşivin içinde, en üst düzeyde bir <filename
+>tellico.xml</filename
+> dosyası bulunur. Görseller, arşivdeki <filename
+>images/</filename
+> klasöründe yer alabilir veya base64 kodlamasıyla doğrudan &XML; verisine eklenebilir. Görseller, uygulama veri klasörüne de kaydedilebilir; bu durumda veri dosyasında hiç bulunmazlar. &appname;, sıkıştırılmamış &XML; dosyasını tek başına da yükleyebilir. </para>
+
+<sect2 id="xml-format">
+<title
+>&XML; Verisi</title>
+
+ 
+
+<sect3 id="coll-xml-data">
+<title
+>Koleksiyon</title>
+<programlisting
+><![CDATA[
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE tellico PUBLIC "-//Robby Stephenson/DTD Tellico V11.0//EN" "http://periapsis.org/tellico/dtd/v11/tellico.dtd">
+<tellico xmlns="http://periapsis.org/tellico/" syntaxVersion="11">
+ <collection title="My Books" type="2">
+ </collection>
+</tellico>
+]]>
+</programlisting>
+
+<para
+>Dosya, gerekli &XML; bildirimi ve kodlamasıyla başlar; bunu doctype izler. Yeni bir alan türü eklendiğinde veya varsayılan alanlarda ek özellikler ayarlandığında doctype DTD sürümü artırılır. &appname;, önceki herhangi bir DTD sürümünü her zaman açıp okuyabilir; ancak dosyaları geçerli sürümde kaydeder. DTD konumu, gerçek bir DTD dosyasına işaret eder. </para>
+
+<para
+>En üst düzey öge, varsayılan ad alanı bildirimini ve her zaman DTD ile eşleşmesi gereken, dosyanın söz dizimi sürümünü içeren bir <markup
+>&lt;tellico&gt;</markup
+> ögesidir. </para>
+
+<para
+><markup
+>&lt;tellico&gt;</markup
+> ögesi, bir <markup
+>&lt;collection&gt;</markup
+> ögesi içerir. Birden çok koleksiyon şimdilik yok sayılır. <markup
+>title</markup
+> özniteliği koleksiyon başlığını içerir; <markup
+>type</markup
+> ise koleksiyonda ne tür girdiler bulunduğunu belirtir. İzin verilen türler, <link linkend="collection-type-values"
+>daha sonraki bir bölümde listelenmiştir</link
+>. İsteğe bağlı bir <markup
+>entryTitle</markup
+> özniteliği, özel bir koleksiyondaki girdilerin başlığını belirtmek için kullanılabilir ve çoğul olmalıdır. </para>
+</sect3>
+
+<sect3 id="fields-xml-data">
+<title
+>Alanlar</title>
+
+<programlisting
+><![CDATA[
+  <fields>
+   <field flags="8" title="Title" category="General" format="1" type="1" name="title" />
+   <field flags="7" title="Author" category="General" format="2" type="1" name="author" />
+   <field flags="2" title="Binding" category="General" allowed="Hardback;Paperback;Trade Paperback;E-Book;Magazine;Journal" format="4" type="3" name="binding" >
+    <prop name="default"
+>Paperback</prop>
+   </field>
+   <field flags="6" title="Publisher" category="Publishing" format="0" type="1" name="publisher" />
+   <field flags="4" title="Edition" category="Publishing" format="0" type="1" name="edition" />
+   <field flags="3" title="Copyright Year" category="Publishing" format="4" type="6" name="cr_year" />
+   <field flags="2" title="Publication Year" category="Publishing" format="4" type="6" name="pub_year" />
+   <field flags="0" title="ISBN#" category="Publishing" format="4" type="1" name="isbn" description="International Standard Book Number" />
+   <field flags="7" title="Genre" category="Classification" format="0" type="1" name="genre" />
+   <field flags="7" title="Keywords" category="Classification" format="0" type="1" name="keyword" />
+   <field flags="0" title="Front Cover" category="Front Cover" format="4" type="10" name="cover" />
+   <field flags="0" title="Comments" category="Personal" format="4" type="1" name="comments" />
+   <field title="Rating" flags="2" category="Personal" format="4" type="14" name="rating">
+    <prop name="maximum"
+>5</prop>
+    <prop name="minimum"
+>1</prop>
+   </field>
+   <field title="ID" flags="32" category="Personal" format="4" type="6" name="id">
+    <prop name="template"
+>%{@id}</prop>
+   </field>
+
+  </fields>
+]]>
+</programlisting>
+
+<para
+>Tüm alanlar, yalnızca bir tane olabilen bir <markup
+>&lt;fields&gt;</markup
+> ögesinin içinde tanımlanır. Bir alanın özellikleri dışındaki tüm bilgileri, <markup
+>&lt;field&gt;</markup
+> ögesinin öznitelikleri olarak yer alır. <markup
+>flags</markup
+>, <markup
+>format</markup
+> ve <markup
+>type</markup
+> öznitelikleri için izin verilen değerler, <link linkend="field-type-values"
+>sonraki bir bölümde</link
+> verilmiştir. </para>
+
+<para
+>Alan özellikleri; varsayılan alan değerlerini, derecelendirme değer aralıklarını, türetilmiş değer şablonlarını vb. ayarlamak için kullanılır. Yukarıdaki örnekler; bir varsayılan değer, en büyük bir derecelendirme değeri ve türetilmiş bir kimlik alanı için bir şablon içerir. </para>
+
+ 
+
+</sect3>
+
+<sect3 id="entries-xml-data">
+<title
+>Girdiler</title>
+
+<programlisting
+><![CDATA[
+  <entry>
+   <title
+>C++ Programming Language, The</title>
+   <authors>
+    <author
+>Stroustrup, Bjarne</author>
+   </authors>
+   <publisher
+>Addison-Wesley Pub Co</publisher>
+   <edition
+>3rd</edition>
+   <pub_year
+>1997</pub_year>
+   <isbn
+>0-201-88954-4</isbn>
+   <genres>
+    <genre
+>Non-Fiction</genre>
+   </genres>
+   <keywords>
+    <keyword
+>Programming</keyword>
+    <keyword
+>Computers</keyword>
+   </keywords>
+   <cover
+>cf65a2f023b6cb9e9233323dca10ac7c.jpeg</cover>
+  </entry>
+]]>
+</programlisting>
+
+<para
+>Bir <markup
+>&lt;entry&gt;</markup
+>, koleksiyondaki her alan için adı alan adıyla aynı olan bir öge içerebilir. Alan için birden çok değere izin veriliyorsa bir öge oluşturmak için alan adına <emphasis
+>s</emphasis
+> harfi eklenir ve yukarıdaki yazar, tür ve anahtar sözcük alanlarında olduğu gibi her değer, ögenin bir alt ögesi olarak eklenir. </para>
+
+<para
+>Bunun sonucunda, koleksiyona ek alanlar eklenirse veri dosyası artık DTD’ye uymaz. Ancak &appname;, doğrulama yapmayan bir &XML; ayrıştırıcısı kullandığından ek alanlar sorun çıkarmaz. </para>
+</sect3>
+
+<sect3 id="images-xml-data">
+<title
+>Görseller</title>
+<programlisting
+><![CDATA[
+  <images>
+   <image width="111" format="JPEG" height="140" id="cf65a2f023b6cb9e9233323dca10ac7c.jpeg" />
+  </images>
+]]>
+</programlisting>
+
+<para
+><markup
+>&lt;images&gt;</markup
+> ögesinin içinde, bir girdinin başvurduğu her görsel; büyüklüğünü, biçimini ve kimliğini açıklayan özniteliklerle birlikte listelenir. Görsel, Zip dosyasının içindeyse öge boştur. Aksi durumda görsel verisi, base64 kodlu metin olarak &XML; akışında yer alabilir. </para>
+</sect3>
+
+</sect2>
+
+</sect1>
+
+<sect1 id="collection-type-values">
+<title
+>Koleksiyon Türü Değerleri</title>
+
+<para
+>Koleksiyonun türü, koleksiyon ögesinin type özniteliğinde verilir. Değer, <filename
+>src/collection.h</filename
+> içindeki <type
+>Type</type
+> enum değerine eşittir. </para>
+
+<table>
+<title
+>Koleksiyon Türü Değerleri</title>
+<tgroup cols="2">
+<thead>
+<row>
+<entry
+>Koleksiyon türü</entry>
+<entry
+>Değer</entry>
+</row>
+</thead>
+<tbody>
+<row
+><entry
+>Özel Koleksiyon</entry
+><entry
+>1</entry
+></row>
+<row
+><entry
+>Kitap Koleksiyonu</entry
+><entry
+>2</entry
+></row>
+<row
+><entry
+>Video Koleksiyonu</entry
+><entry
+>3</entry
+></row>
+<row
+><entry
+>Müzik Koleksiyonu</entry
+><entry
+>4</entry
+></row>
+<row
+><entry
+>Kaynakça</entry
+><entry
+>5</entry
+></row>
+<row
+><entry
+>Çizgi Roman Koleksiyonu</entry
+><entry
+>6</entry
+></row>
+<row
+><entry
+>Şarap Koleksiyonu</entry
+><entry
+>7</entry
+></row>
+<row
+><entry
+>Madenî Para Koleksiyonu</entry
+><entry
+>8</entry
+></row>
+<row
+><entry
+>Pul Koleksiyonu</entry
+><entry
+>9</entry
+></row>
+<row
+><entry
+>Değiş–Tokuş Kartı Koleksiyonu</entry
+><entry
+>10</entry
+></row>
+<row
+><entry
+>Video Oyunu Koleksiyonu</entry
+><entry
+>11</entry
+></row>
+<row
+><entry
+>Dosya Kataloğu</entry
+><entry
+>12</entry
+></row>
+<row
+><entry
+>Masa Oyunu Koleksiyonu</entry
+><entry
+>13</entry
+></row>
+</tbody>
+</tgroup>
+</table>
+
+</sect1>
+
+<sect1 id="field-type-values">
+<title
+>Alan Türü Değerleri</title>
+
+<para
+>İlk alan ögesinin adı <emphasis
+>_default</emphasis
+> ise &appname;, bir koleksiyonun tüm varsayılan alanlarını ekler. <emphasis
+>Paragraf</emphasis
+>, <emphasis
+>Tablo</emphasis
+> veya <emphasis
+>Görsel</emphasis
+> alanlarında alan kategorisi, alan başlığıyla aynı olmalıdır. </para>
+
+<para
+>Alanın türü, alan ögesinin type özniteliğinde verilir. Değer, <filename
+>src/field.h</filename
+> içindeki <type
+>FieldType</type
+> enum değerine eşittir. </para>
+
+<table>
+<title
+>Alan Türü Değerleri</title>
+<tgroup cols="2">
+<thead>
+<row>
+<entry
+>Alan türü</entry>
+<entry
+>Değer</entry>
+</row>
+</thead>
+<tbody>
+<row
+><entry
+>Basit Metin</entry
+><entry
+>1</entry
+></row>
+<row
+><entry
+>Paragraf</entry
+><entry
+>2</entry
+></row>
+<row
+><entry
+>Seçim</entry
+><entry
+>3</entry
+></row>
+<row
+><entry
+>Onay kutusu</entry
+><entry
+>4</entry
+></row>
+<row
+><entry
+>Numara</entry
+><entry
+>6</entry
+></row>
+<row
+><entry
+>&URL;</entry
+><entry
+>7</entry
+></row>
+<row
+><entry
+>Tablo</entry
+><entry
+>8</entry
+></row>
+<row
+><entry
+>Görsel</entry
+><entry
+>10</entry
+></row>
+<row
+><entry
+>Tarih</entry
+><entry
+>12</entry
+></row>
+<row
+><entry
+>Derecelendirme</entry
+><entry
+>14</entry
+></row>
+</tbody>
+</tgroup>
+</table>
+
+<para
+>Alanın farklı bayrakları ayarlanabilir; bunlar, alan ögesindeki flags özniteliğinde bit düzeyinde OR’lanmış bir değer olarak verilir. Kullanıcının bir alanı silmesini engelleyen bayrak, bibliyografik girdilerin atıf anahtarı gibi şeyler için tasarlanmıştır. </para>
+
+<table>
+<title
+>Alan Bayrağı Değerleri</title>
+<tgroup cols="2">
+<thead>
+<row>
+<entry
+>Alan Bayrakları</entry>
+<entry
+>Değer</entry>
+</row>
+</thead>
+<tbody>
+<row
+><entry
+>Çoklu değerlere izin ver</entry
+><entry
+><constant
+>0x01</constant
+></entry
+></row>
+<row
+><entry
+>Gruplandırmaya izin ver</entry
+><entry
+><constant
+>0x02</constant
+></entry
+></row>
+<row
+><entry
+>Tamamlamaya izin ver</entry
+><entry
+><constant
+>0x04</constant
+></entry
+></row>
+<row
+><entry
+><emphasis
+>Silmeye izin verme</emphasis
+></entry
+><entry
+><constant
+>0x08</constant
+></entry
+></row>
+<row
+><entry
+><emphasis
+>Düzenlemeye izin verme</emphasis
+></entry
+><entry
+><constant
+>0x10</constant
+></entry
+></row>
+<row
+><entry
+>Türetilmiş Değer</entry
+><entry
+><constant
+>0x20</constant
+></entry
+></row>
+</tbody>
+</tgroup>
+</table>
+
+<para
+>Alanın biçimi, alan ögesindeki format özniteliğinde verilir. <emphasis
+>Tarih Biçimlendirme</emphasis
+> şu anda kullanılmamaktadır. <emphasis
+>Kişiler</emphasis
+> ögesine göre gruplandırma, <emphasis
+>Ad Biçimlendirme</emphasis
+> kullanan tüm alanları kullanır. <emphasis
+>Türetilmiş Değer</emphasis
+> bayrağının ayarlanması, alanın değerinin şablon özelliğinden, diğer alan değerleri kullanılarak oluşturulduğu anlamına gelir. </para>
+
+<table>
+<title
+>Alan Biçimi Değerleri</title>
+<tgroup cols="2">
+<thead>
+<row>
+<entry
+>Alan Biçimi</entry>
+<entry
+>Değer</entry>
+</row>
+</thead>
+<tbody>
+<row
+><entry
+>Yalnızca Büyük Harfe Çevirme</entry
+><entry
+>0</entry
+></row>
+<row
+><entry
+>Başlık Biçimlendirme</entry
+><entry
+>1</entry
+></row>
+<row
+><entry
+>Ad Biçimlendirme</entry
+><entry
+>2</entry
+></row>
+<row
+><entry
+><emphasis
+>Tarih Biçimlendirme</emphasis
+></entry
+><entry
+>3</entry
+></row>
+<row
+><entry
+>Biçimlendirme yok</entry
+><entry
+>4</entry
+></row>
+</tbody>
+</tgroup>
+</table>
+
+</sect1>
+
+<sect1 id="hidden-options">
+<title
+>Gizli Yapılandırma Seçenekleri</title>
+
+<para
+>&appname; uygulamasının <interface
+>Yapılandırma İletişim Kutusunda</interface
+> görünmeyen bazı ek yapılandırma seçenekleri vardır. Bunlar, iletişim kutusunu daha çok ayarla kalabalıklaştırmayı gerektirecek kadar önemli değildir; ancak çeşitli kullanıcılara çekici gelebilecek seçenekler olduklarından uygulama, onları yapılandırma dosyasından okur. </para>
+
+<para
+>&appname; ayarları, kullanıcının ana klasöründeki bir dosyaya, genellikle <filename
+>~/.config/tellicorc</filename
+> konumuna kaydedilir. Bu dosyada ayarlar, [General Options] gibi köşeli ayraç içindeki adlarla görünen gruplara yerleştirilir. <emphasis
+>General Options</emphasis
+> grubuna bir ayar eklemek için ayarlar dosyasında o grup adını taşıyan satırı bulun. Yoksa [General Options] yazan bir satır ekleyerek onu kendiniz oluşturun. Ardından ayar, grup adının altına eklenebilir. </para>
+
+<sect2 id="hidden-general-options">
+<title
+>[General Options]</title>
+
+<para
+>Bu ayarlar, <emphasis
+>General Options</emphasis
+> grubuna yerleştirilmelidir. </para>
+
+<sect3>
+<title
+>En Büyük Simge Boyutu</title>
+
+<para
+><interface
+>Simge Görünümündeki</interface
+> simgelerin en büyük boyutu bu ayarla değiştirilebilir. Varsayılan değer 96’dır. Boyut, 32 ile 512 aralığında olmalıdır. </para>
+</sect3>
+
+<sect3>
+<title
+>Örnek</title>
+<informalexample>
+<para
+><userinput
+>Max Icon Size=128</userinput
+></para>
+</informalexample>
+</sect3>
+
+<sect3>
+<title
+>Simge Ön Belleği Boyutu</title>
+
+<para
+>Belleğe alınan en çok simge sayısı bu ayarla değiştirilebilir. Varsayılan değer 1000’dir. </para>
+</sect3>
+
+<sect3>
+<title
+>Örnek</title>
+<informalexample>
+<para
+><userinput
+>Icon Cache Size=100</userinput
+></para>
+</informalexample>
+</sect3>
+
+<sect3>
+<title
+>Görsel Ön Belleği Boyutu</title>
+
+<para
+>Tüm görselleri ön belleğe almak için kullanılan en çok bellek miktarı, bayt olarak bu ayarla değiştirilebilir. Varsayılan değer 512 MiB’dir. </para>
+</sect3>
+
+<sect3>
+<title
+>Örnek</title>
+<informalexample>
+<para
+><userinput
+>Image Cache Size=256000000</userinput
+></para>
+</informalexample>
+</sect3>
+
+<sect3>
+<title
+>Kendiliğinden ISBN Biçimlendirme</title>
+
+<para
+>Tellico, ISBN değerlerini bu ayara göre kendiliğinden biçimlendirir. Varsayılan değer <emphasis
+>true</emphasis
+> biçimindedir. </para>
+</sect3>
+
+<sect3>
+  <title
+>Örnek</title>
+  <informalexample>
+    <para
+><userinput
+>Format ISBN=false</userinput
+></para>
+  </informalexample>
+</sect3>
+
+</sect2>
+
+<sect2 id="hidden-bibtex-options">
+<title
+>[Options - bibtex]</title>
+
+<para
+>Bu ayarlar, <emphasis
+>Options - bibtex</emphasis
+> grubuna yerleştirilmelidir. </para>
+
+<sect3>
+<title
+>lyxpipe</title>
+
+<para
+>Bu ayar, bibliyografik atıfları göndermek için kullanılan lyxpipe konumudur. <literal role="extension"
+>.in</literal
+> sonekini içermemelidir. </para>
+</sect3>
+
+<sect3>
+<title
+>Örnek</title>
+<informalexample>
+<para
+><userinput
+>lyxpipe=$HOME/.lyx/lyxpipe</userinput
+></para>
+</informalexample>
+</sect3>
+</sect2>
+
+<sect2 id="file-reader-options">
+<title
+>[File Reader Options]</title>
+
+<para
+>Bu ayarlar, <emphasis
+>File Reader Options</emphasis
+> grubuna yerleştirilmelidir.</para>
+
+<sect3>
+<title
+>Ön İzleme Boyutu (Preview Size)</title>
+
+<para
+>Bu ayar, oluşturulan dosya ön izlemesinin en büyük boyutudur.</para>
+</sect3>
+
+<sect3>
+<title
+>Örnek</title>
+<informalexample>
+<para
+><userinput
+>Preview Size=523</userinput
+></para>
+</informalexample>
+</sect3>
+</sect2>
+
+<sect2 id="multi-disc-options">
+  <title
+>Çoklu Disk Seçenekleri</title>
+
+  <para
+><link linkend="musicbrainz"
+>MusicBrainz</link
+>, <link linkend="discogs"
+>Discogs</link
+> ve <link linkend="itunes"
+>iTunes</link
+> veri kaynakları, her diskin hangi parçaları içerdiğini belirterek çok diskli albüm bilgilerini getirebilir. Varsayılan olarak parça listeleri, her disk için bir tane olmak üzere ayrı alanlara eklenir. 4.0 sürümünden önce parça listeleri birleştiriliyordu. Bu seçenek, 4.0 öncesi davranışı her bir veri kaynağı düzeyinde sağlar. Onu, istenen her <emphasis
+>Data Source</emphasis
+> bölümüne ekleyin.</para>
+
+  <sect3>
+    <title
+>Parçaları Diske Göre Bölme</title>
+
+    <para
+>Bunu <emphasis
+>false</emphasis
+> olarak ayarlamak, parçaların tek bir parça listesinde birleştirildiği 4.0 öncesi davranışa döner.</para>
+  </sect3>
+
+  <sect3>
+    <title
+>Örnek</title>
+    <informalexample>
+      <para
+><userinput
+>Split Tracks By Disc=false</userinput
+></para>
+    </informalexample>
+  </sect3>
+</sect2>
+
+</sect1>
+
+<sect1 id="bibtex-translation">
+<title
+>Bibtex Karakter Çevirisi</title>
+
+<para
+>Bibtex dosyaları içe veya dışa aktarılırken belirli karakterler, TeX karşılıkları ile Unicode karakterleri arasında çevrilir. Bu karakter eşlemeleri, kurulum veri dizininde bulunan <filename
+>bibtex-translation.xml</filename
+> dosyasında yer alır. Eşlemeler istenildiği gibi değiştirilebilir. key ögesi, Unicode karakterini içerir; içindeki string ögeleri ise TeX karşılıklarını içerir; bu, bire çok bir eşleme olabilir. Bibtex’e dışa aktarırken ilki kullanılır. </para>
+
+<programlisting
+><![CDATA[
+  <key char="À">
+    <string
+>{\`A}</string>
+    <string
+>\`{A}</string>
+  </key>
+]]>
+</programlisting>
+
+</sect1>
+
+</chapter>
