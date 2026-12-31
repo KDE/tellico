@@ -1,0 +1,1053 @@
+<chapter id="fundamentals">
+<title
+>&appname; Kullanımı</title>
+
+<sect1 id="quick-start">
+<title
+>Tez Başlangıç</title>
+
+<para
+>&appname;, varsayılan olarak boş bir kitap koleksiyonuyla başlar. Başka türde bir koleksiyonla çalışmak için <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Yeni</guimenuitem
+></menuchoice
+> menü ögesini veya araç çubuğundaki düğmeyi kullanarak onu oluşturun. Koleksiyonlar, daha yaygın alanlardan bazılarıyla doldurulur; ancak bunları gereksinimlerinize göre ekleyebilir, değiştirebilir veya silebilirsiniz. </para>
+
+<para
+><link linkend="entry-editor"
+><interface
+>Girdi Düzenleyicisi</interface
+></link
+> kullanılarak yeni girdiler eklenebilir. <menuchoice
+><guimenu
+>Koleksiyon</guimenu
+><guimenuitem
+>Yeni Girdi</guimenuitem
+></menuchoice
+> menü ögesi, <interface
+>Girdi Düzenleyicisini</interface
+> düzenlenmeye hazır boş bir girdiyle açar. <interface
+>Girdi Düzenleyicisi</interface
+>, <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Girdi Düzenleyicisini Göster</guimenuitem
+></menuchoice
+> menü ögesi kullanılarak da açılabilir. Girdinin değerlerini girdikten sonra <interface
+>Girdi Düzenleyicisi</interface
+> iletişim kutusundaki <guibutton
+>Girdiyi Kaydet</guibutton
+> düğmesini kullanarak onu koleksiyona kaydedebilirsiniz; yeni girdiler eklemeyi sürdürmek isteyebileceğiniz için iletişim kutusu açık kalır. Koleksiyona bir girdi kaydettikten sonra ana pencerede ona tıklayarak onu değiştirebilirsiniz. <interface
+>Girdi Düzenleyicisi</interface
+> hâlihazırda açık değilse düzenleyiciyi açıp düzenlemeye başlamak için bir girdiye çift tıklayabilirsiniz. </para>
+
+<para
+>Girdiye bir görsel eklemek istiyorsanız <link linkend="entry-editor"
+><interface
+>Girdi Düzenleyicisinde</interface
+></link
+> <guibutton
+>Görsel Seç…</guibutton
+> düğmesine tıklayarak standart &kde; Dosya Seçiciyi kullanabilir veya görseli dosya yöneticisinden ya da web tarayıcısından <interface
+>Girdi Düzenleyicisine</interface
+> sürükleyebilirsiniz. </para>
+
+<para
+>Bir girdi seçtiğinizde <link linkend="entry-view"
+><interface
+>Girdi Görünümü</interface
+></link
+>, girdi içeriğinin biçimlendirilmiş bir görünümünü gösterir. Girdiyi göstermek için kullanılan şablonu <link linkend="configuration"
+><interface
+>Yapılandırma İletişim Kutusunda</interface
+></link
+> değiştirebilirsiniz. </para>
+
+<para
+>Koleksiyondaki girdiler, yazar veya yönetmen gibi belirli alanlar için aynı değerleri paylaştıklarında bir arada gruplandırılır. Gruplandırma için kullanılan alanı, araç çubuğundaki birleşik kutuyu veya <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Grup Seçimi</guimenuitem
+></menuchoice
+> menü ögesini kullanarak değiştirebilirsiniz. </para>
+
+<para
+>Görünür girdileri sınırlamak için araç çubuğundaki <interface
+>Tez Süzgeç</interface
+> kullanılabilir. Süzgeç, bir girdiyi çabucak bulmak istediğinizde de yararlıdır. Başlığı veya girdiyi tanımlayan başka bir benzersiz sözcüğü yazabilirsiniz; <link linkend="detailed-view"
+><interface
+>Sütun Görünümü</interface
+></link
+> yalnızca süzgeçle eşleşen girdileri gösterir. Daha karmaşık süzme işlemleri, <emphasis
+>author=stephenson</emphasis
+> gibi alan adlarını doğrudan kullanabilir. Durum çubuğu, koleksiyonda kaç girdi olduğunu ve şu anda kaçının süzüldüğünü gösterir. </para>
+
+</sect1>
+
+<sect1 id="main-window">
+<title
+>Genel Kullanım</title>
+
+<para
+>Ana pencerenin, koleksiyon hakkındaki bilgileri farklı biçimlerde gösteren üç ayrı alanı vardır. Birincil görünüm, sağ üst alandaki <link linkend="detailed-view"
+><interface
+>Sütun Görünümüdür</interface
+></link
+>; burada her girdinin her alanının değeri gösterilebilir. Sol taraftaki sekmelerde, girdileri ağaç yapısındaki gruplara ayırmak için kullanılabilen <link linkend="group-view"
+><interface
+>Grup Görünümü</interface
+></link
+>, hangi girdilerin belirli ölçütleri karşıladığını izlemek için kullanılan <link linkend="filter-view"
+><interface
+>Süzgeç Görünümü</interface
+></link
+> ve ödünç verilenlerin listelendiği <link linkend="loan-view"
+><interface
+>Ödünç Verme Görünümü</interface
+></link
+> bulunur. Son olarak sağ alttaki <link linkend="entry-view"
+><interface
+>Girdi Görünümü</interface
+></link
+>, tek bir girdinin verilerinin biçimlendirilmiş bir görünümünü veya bir girdi grubunun simge görünümünü gösterir. </para>
+
+<screenshot>
+<screeninfo
+>&appname; Ana Penceresi</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="main-window.png"/></imageobject>
+<textobject
+><phrase
+>&appname; Ana Penceresi</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+<sect2 id="detailed-view">
+<title
+><interface
+>Sütun Görünümü</interface
+></title>
+
+<para
+>Koleksiyonlardaki alanların herhangi biri <interface
+>Sütun Görünümünde</interface
+> gösterilebilir; ancak <emphasis
+><link linkend="para"
+>Paragraf</link
+></emphasis
+>, <emphasis
+><link linkend="image"
+>Görsel</link
+></emphasis
+> ve <emphasis
+><link linkend="table"
+>Tablo</link
+></emphasis
+> alanları büyük olasılıkla yararlı olmaz. Görünümün üst bilgisine sağ tıklamak, görünür alanları seçmek için bir menü açar. Sütunlar istenildiği gibi yeniden boyutlandırılabilir ve sıralanabilir; ayarlar oturumlar arasında saklanır. </para>
+</sect2>
+
+<sect2 id="group-view">
+<title
+><interface
+>Grup Görünümü</interface
+></title>
+
+<para
+><interface
+>Grup Görünümü</interface
+>, girdileri <link linkend="field-options"
+>gruplandırmaya izin veren</link
+> herhangi bir alana göre bir ağaç görünümünde gruplandırır. Her gruptaki girdilerin sayısı, grup adının yanında gösterilir. Gruplar, ok işaretine tıklanarak veya ögeye çift tıklanarak genişletilebilir veya daraltılabilir. Tüm grupları genişletmek ve daraltmak, sağ tık bağlam menüsündeki seçeneklerdir. Ağaç, üst bilgiye tıklanarak grup adına veya sayıya göre sıralanabilir. Bir grup, grup ögesine sağ tıklanarak <link linkend="detailed-view"
+><interface
+>Sütun Görünümü</interface
+></link
+> için bir süzgeç olarak da kullanılabilir. </para>
+
+<para id="people-group"
+>Koleksiyondaki birden çok alanda <emphasis
+><link linkend="fields-dialog"
+><guilabel
+>Ad olarak biçimlendir</guilabel
+></link
+></emphasis
+> seçeneği açıksa bu alanların tümünü tek bir <emphasis
+>Kişiler</emphasis
+> sözde grubunda birleştirmek için ek bir grup eklenir. </para>
+
+<para
+>Bir girdi, grupları oluşturmak için kullanılan alanda bir değer içermiyorsa kırmızı bir klasör kullanan <emphasis
+>(Boş)</emphasis
+> grubuna yerleştirilir. </para>
+</sect2>
+
+<sect2 id="filter-view">
+<title
+><interface
+>Süzgeç Görünümü</interface
+></title>
+
+<para
+>Koleksiyon için kaydedilmiş süzgeçler varsa <interface
+>Süzgeç Görünümü</interface
+> etkinleşir. Siz girdi ekledikçe veya değiştirdikçe girdiler, süzgeçlere göre kendiliğinden denetlenir ve uygun biçimde eklenir veya kaldırılır. Süzgeç, <link linkend="filter-dialog"
+><interface
+>Gelişmiş Süzgeç İletişim Kutusunu</interface
+></link
+> açmak için ögeye çift tıklanarak değiştirilebilir. Sağ tıklamak, onu tümüyle silme seçeneği sunar. </para>
+
+<screenshot>
+<screeninfo
+><interface
+>Süzgeç Görünümü</interface
+></screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="filter-view.png"/></imageobject>
+<textobject
+><phrase
+><interface
+>Süzgeç Görünümü</interface
+></phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+</sect2>
+
+<sect2 id="loan-view">
+<title
+><interface
+>Ödünç Verme Görünümü</interface
+></title>
+
+<para
+>Girdiler ödünç verildiğinde bu girdilerin izlenebilmesi için pencereye <interface
+>Ödünç Verme Görünümü</interface
+> eklenir. Ödünç vermeler girdi başına izlenir; bu nedenle bir girdi ögesine sağ tıklandığında <interface
+>Ödünç Verme İletişim Kutusunu</interface
+> kullanarak ödünç vermeyi değiştirme seçeneği bulunur. </para>
+
+<screenshot>
+<screeninfo
+><interface
+>Ödünç Verme Görünümü</interface
+></screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="loan-view.png"/></imageobject>
+<textobject
+><phrase
+><interface
+>Ödünç Verme Görünümü</interface
+></phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+</sect2>
+
+<sect2 id="entry-view">
+<title
+><interface
+>Girdi Görünümü</interface
+></title>
+
+<para
+>Girdi değerlerinin biçimlendirilmiş bir gösterimi, <interface
+>Girdi Görünümünde</interface
+> yer alır. Yerleşim ve ek grafikler için şablonlar kullanılır. Her koleksiyon türü için ayrı şablonlar, özel renkler ve yazı tipleriyle birlikte <link linkend="template-options"
+><interface
+>Yapılandırma İletişim Kutusunda</interface
+></link
+> belirtilebilir.</para>
+
+<para
+>Tüm varsayılan şablonlar, renk ve yazı tipi seçimine uyar; ancak diğer özel şablonlar uymayabilir. Varsayılan şablonlar, &URL; alanlarını da etkin kılar; bunlar, varsayılan &kde; dosya ilişkilendirmesiyle açılır. &HTML; olarak dışa aktarırken her bir girdi dosyasını dışa aktarmak için geçerli şablon kullanılır. </para>
+
+</sect2>
+
+<sect2 id="status-bar">
+<title
+>Durum Çubuğu</title>
+
+<para
+>Durum çubuğu, &appname; uygulamasının şu anda ne yaptığını göstermek için kullanılır. Ayrıca koleksiyondaki girdilerin toplam sayısını ve bir süzgeç kullanılıyorsa şu anda kaçının görünür olduğunu da içerir. </para>
+</sect2>
+
+</sect1>
+
+<sect1 id="entry-editor">
+<title
+>Girdileri Düzenleme</title>
+
+<para
+><interface
+>Girdi Düzenleyicisi</interface
+>, koleksiyondaki girdileri eklemek ve değiştirmek için kullanılır. <interface
+>Grup Görünümünde</interface
+> veya <interface
+>Sütun Görünümünde</interface
+> bir girdiye çift tıklamak, <interface
+>Girdi Düzenleyicisini</interface
+> o girdiyle açar. Yeni girdiler; <menuchoice
+><guimenu
+>Koleksiyon</guimenu
+></menuchoice
+> menüsü, araç çubuğu simgesi veya <interface
+>Girdi Düzenleyicisinin</interface
+> kendisindeki düğme kullanılarak oluşturulabilir.</para>
+
+<para
+>Değişiklikler yapılıp kaydedilmeden <interface
+>Girdi Düzenleyicisi</interface
+> kapatılırsa bir uyarı iletisi belirir. Alanlar kategoriye göre gruplandırılır ve <link linkend="fields-dialog"
+><interface
+>Koleksiyon Alanları İletişim Kutusunda</interface
+></link
+> göründükleri sırayla görünürler. Yeniden sıralanabilirler de. </para>
+
+<screenshot>
+<screeninfo
+><interface
+>Girdi Düzenleyicisi</interface
+></screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="entry-editor1.png"/></imageobject>
+<textobject
+><phrase
+><interface
+>Girdi Düzenleyicisi</interface
+></phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+<para
+>Bir <link linkend="url"
+><emphasis
+>&URL;</emphasis
+></link
+> alanının başlığına tıklamak, bağlantıyı varsayılan &kde; dosya ilişkilendirmesini kullanarak açar. Metin girdisinin yanındaki <guiicon
+>&URL; seçici</guiicon
+> düğmesi, varsayılan &kde; Dosya Aç İletişim Kutusunu açar; ancak alan, yerel dosyalarla sınırlı değildir. </para>
+
+<para
+><link linkend="image"
+><emphasis
+>Görsel</emphasis
+></link
+> alanları için <guibutton
+>Görsel Seç…</guibutton
+> düğmesi, &kde; görsel dosyası seçim iletişim kutusunu açar. Görsel, koleksiyona özgün biçiminde kaydedilir ve ölçeklenmiş bir sürümü <interface
+>Girdi Düzenleyicisinde</interface
+> gösterilir. Görsel, <guibutton
+>Temizle</guibutton
+> düğmesi kullanılarak temizlenebilir. Temizlenen görseller koleksiyondan kaldırılır. </para>
+
+<screenshot>
+<screeninfo
+><emphasis
+>Görsel</emphasis
+> alanları için <interface
+>Girdi Düzenleyicisi</interface
+></screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="entry-editor3.png"/></imageobject>
+<textobject
+><phrase
+><emphasis
+>Görsel</emphasis
+> alanları için <interface
+>Girdi Düzenleyicisi</interface
+></phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+<para
+>Düzenleme araç takımı, sürükle ve bırak özelliğini de destekler. Bir dosya yöneticisi veya tarayıcı penceresinden bir görsel dosyasını sürüklemek, Dosya Seçicide görseli seçmekle aynı işi yapar. Düzenleme araç takımından bir &konqueror; dosya yöneticisi penceresine bir görsel sürüklemek, görseli o klasöre kaydeder. </para>
+
+<warning>
+<para
+>Görseller varsayılan olarak koleksiyon veri dosyasında depolanır; böylece her şey tek bir yerde bulunur. Ancak pek çok görsel, &appname; uygulamasının belirgin biçimde yavaşlamasına ve veri dosyasının çok büyümesine neden olur. Bunun yerine &appname;, görselleri <filename class="directory"
+>~/.local/share/tellico/data/</filename
+> klasörüne veya veri dosyasıyla aynı konumdaki bir klasöre ayrı olarak kaydedebilir. Görseller ayrı depolandığında veri dosyalarını yüklemek ve kaydetmek çok daha hızlıdır; ancak veri dosyaları artık taşınabilir veya arşivlenebilir değildir. <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenu
+>Dışa Aktar</guimenu
+><guimenuitem
+>Zip Olarak Dışa Aktar…</guimenuitem
+></menuchoice
+> menü ögesi kullanılarak her zaman kendi içinde bütün veri dosyaları oluşturulabilir. </para>
+</warning>
+
+<para
+><link linkend="table"
+><emphasis
+>Tablo</emphasis
+></link
+> alanları beş satırla başlar; ancak imleci son satıra taşımak, kendiliğinden bir satır daha ekler. Çok sütunlu tablolarda gruplandırma veya biçimlendirme için yalnızca ilk sütun kullanılır. </para>
+
+<screenshot>
+<screeninfo
+><emphasis
+>Tablo</emphasis
+> alanları için <interface
+>Girdi Düzenleyicisi</interface
+></screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="entry-editor4.png"/></imageobject>
+<textobject
+><phrase
+><emphasis
+>Tablo</emphasis
+> alanları için <interface
+>Girdi Düzenleyicisi</interface
+></phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+<sect2 id="edit-multiple">
+<title
+>Birden Çok Girdiyi Düzenleme</title>
+<para
+><interface
+>Grup Görünümünde</interface
+> veya <interface
+>Sütun Görünümünde</interface
+> birden çok girdi seçilerek aynı anda birden çok girdi düzenlenebilir. Birden çok girdi seçilirse her girdide aynı değeri içeren alanlar etkinleştirilir. Girdilerin değerleri farklıysa alanlar devre dışı bırakılır. Aşağıdaki ekran görüntüsünde gösterildiği gibi her alan girdisinin en sağına, alanın etkin olup olmadığını denetleyen onay kutuları eklenir. </para>
+
+<para
+>Girdiler kaydedildiğinde yalnızca etkin alanlar değiştirilir; bu, büyük ölçekli düzenlemeyi çok kolaylaştırır. Örneğin, koleksiyondaki tüm video girdilerinin Ortam alanını ayarlamak için Ortam alanının etkin olduğundan emin olun. Onu <acronym
+>DVD</acronym
+> olarak değiştirin ve girdileri kaydedin. Yalnızca Ortam alanı değiştirilir, girdilerin diğer tüm alan değerleri korunur. </para>
+
+<screenshot>
+<screeninfo
+>Birden çok girdi için <interface
+>Girdi Düzenleyicisi</interface
+></screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="entry-editor5.png"/></imageobject>
+<textobject
+><phrase
+>Birden çok girdi için <interface
+>Girdi Düzenleyicisi</interface
+></phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+</sect2>
+
+<sect2 id="updating-entries">
+<title
+>Girdi Verilerini Güncelleme</title>
+
+<para
+>Girdiler, geçerli koleksiyon türü için kullanılabilir veri kaynakları sorgulanarak kendiliğinden güncellenebilir; bu, birden çok kaynaktan gelen bilgileri birleştirmek için çok yararlıdır. Örneğin, <link linkend="amazon-web-services"
+>Amazon.com Web Hizmetlerini</link
+> kullanarak koleksiyonunuza bir film ekleyebilir ve ardından girdiyi <link linkend="imdb"
+>İnternet Film Veri Tabanından</link
+> alınan ek bilgilerle güncelleyebilirsiniz. </para>
+
+<para
+><link linkend="data-sources-options"
+>O kaynağa ilişkin ayar</link
+>, sonuçların var olan bilgilerin üzerine yazmasına izin vermedikçe yalnızca boş alanlar güncellenir. <link linkend="externalexec"
+>Dış betikler</link
+> için kaynak seçeneklerinde bir güncelleme alanı belirtilmelidir. </para>
+
+<para
+>Girdi güncelleme, bir girdinin sağ tık menüsünden veya <menuchoice
+><guimenu
+>Koleksiyon</guimenu
+><guimenuitem
+>Girdiyi Güncelle</guimenuitem
+></menuchoice
+> menü ögesi kullanılarak başlatılabilir. </para>
+</sect2>
+
+</sect1>
+
+<sect1 id="fields-dialog">
+<title
+>Alanları Düzenleme</title>
+
+<para
+><interface
+>Koleksiyon Alanları İletişim Kutusu</interface
+>, koleksiyona yeni alanlar eklemenizi, var olanları değiştirmenizi veya alanları tümüyle silmenizi sağlar. </para>
+
+<screenshot>
+<screeninfo
+>&appname; <interface
+>Koleksiyon Alanları İletişim Kutusu</interface
+></screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="fields-dialog.png"/></imageobject>
+<textobject
+><phrase
+>&appname; <interface
+>Koleksiyon Alanları İletişim Kutusu</interface
+></phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+<sect2 id="field-list">
+<title
+>Alan Listesi</title>
+
+<para
+>İletişim kutusunun sol tarafında geçerli alanların listesi bulunur. Değiştirilen alanlar kalın italik olarak gösterilir. Listenin altındaki düğmeler bir alan ekler veya siler; oklar ise alanların sırasını değiştirmek için kullanılabilir. <interface
+>Girdi Düzenleyicisi</interface
+>, yerleşimi için bu sırayı kullandığından alanların listedeki sırası önemlidir. Her kategori için alanlar, listedeki yukarıdan aşağıya sıralarına göre soldan sağa yerleştirilir. </para>
+</sect2>
+
+<sect2 id="field-properties">
+<title
+>Alan Özellikleri</title>
+
+<para
+>Bir alan; başlığı, türü, kategorisi, açıklaması ve olası bir varsayılan değeri veya bazı izin verilen değerleriyle tanımlanır. Başlık, kullanıcı arayüzünde alana gönderme yapmak için her yerde kullanılır. <interface
+>Girdi Düzenleyicisi</interface
+>, onu değer istemek için kullanır. <interface
+>Sütun Görünümü</interface
+>, onu bir sütun üst bilgisi olarak kullanır. Farklı alan türleri, <link linkend="field-types"
+>Alan Türleri bölümünde açıklanır</link
+>. Açıklama, belki de alan içeriğinin bir açıklamasını sunmak üzere <interface
+>Girdi Düzenleyicisinde</interface
+> bir araç ipucu olarak kullanılır. Ayrıca <link linkend="derived"
+><emphasis
+>türetilmiş</emphasis
+> değerli alanlar</link
+> için alanın değerini biçimlendirmek üzere bir değer şablonu kullanılır. Varsayılan değer, yeni bir girdi oluşturulurken kendiliğinden eklenir. <link linkend="choice"
+><emphasis
+>Seçim</emphasis
+></link
+> alanları için izin verilen değerler listesi, noktalı virgülle ayrılmalıdır. </para>
+
+<para
+>Yeni alanlar herhangi bir türde olabilir; ancak var olan alanların türünü değiştirmek, aşağıdaki tabloda gösterildiği gibi uyumlu türlerle sınırlıdır: </para>
+
+<table>
+<title
+>İzin Verilen Alan Türü Değişiklikleri</title>
+<tgroup cols="2">
+<thead>
+<row>
+<entry
+>Geçerli Tür</entry>
+<entry
+>İzin Verilen Yeni Tür</entry>
+</row>
+</thead>
+<tbody>
+<row>
+<entry
+><emphasis
+>Basit Metin</emphasis
+></entry>
+<entry
+><emphasis
+>Basit Metin</emphasis
+>, <emphasis
+>Paragraf</emphasis
+>, <emphasis
+>Sayı</emphasis
+>, <emphasis
+>&URL;</emphasis
+>, <emphasis
+>Tablo</emphasis
+></entry>
+</row>
+<row>
+<entry
+><emphasis
+>Paragraf</emphasis
+></entry>
+<entry
+><emphasis
+>Basit Metin</emphasis
+>, <emphasis
+>Paragraf</emphasis
+></entry>
+</row>
+<row>
+<entry
+><emphasis
+>Seçim</emphasis
+></entry>
+<entry
+><emphasis
+>Basit Metin</emphasis
+>, <emphasis
+>Paragraf</emphasis
+>, <emphasis
+>Seçim</emphasis
+>, <emphasis
+>Sayı</emphasis
+>, <emphasis
+>&URL;</emphasis
+>, <emphasis
+>Tablo</emphasis
+></entry>
+</row>
+<row>
+<entry
+><emphasis
+>Onay kutusu</emphasis
+></entry>
+<entry
+><emphasis
+>Basit Metin</emphasis
+>, <emphasis
+>Paragraf</emphasis
+>, <emphasis
+>Onay Kutusu</emphasis
+>, <emphasis
+>Sayı</emphasis
+>, <emphasis
+>&URL;</emphasis
+>, <emphasis
+>Tablo</emphasis
+></entry>
+</row>
+<row>
+<entry
+><emphasis
+>Numara</emphasis
+></entry>
+<entry
+><emphasis
+>Basit Metin</emphasis
+>, <emphasis
+>Paragraf</emphasis
+>, <emphasis
+>Sayı</emphasis
+>, <emphasis
+>&URL;</emphasis
+>, <emphasis
+>Tablo</emphasis
+></entry>
+</row>
+<row>
+<entry
+><emphasis
+>&URL;</emphasis
+></entry>
+<entry
+><emphasis
+>Basit Metin</emphasis
+>, <emphasis
+>Paragraf</emphasis
+>, <emphasis
+>Sayı</emphasis
+>, <emphasis
+>&URL;</emphasis
+>, <emphasis
+>Tablo</emphasis
+></entry>
+</row>
+<row>
+<entry
+><emphasis
+>Tarih</emphasis
+></entry>
+<entry
+><emphasis
+>Basit Metin</emphasis
+>, <emphasis
+>Tarih</emphasis
+></entry>
+</row>
+<row>
+<entry
+><emphasis
+>Tablo</emphasis
+></entry>
+<entry
+><emphasis
+>Basit Metin</emphasis
+>, <emphasis
+>Paragraf</emphasis
+>, <emphasis
+>Tablo</emphasis
+></entry>
+</row>
+<row>
+<entry
+><emphasis
+>Görsel</emphasis
+></entry>
+<entry
+><emphasis
+>Görsel</emphasis
+></entry>
+</row>
+<row>
+<entry
+><emphasis
+>Derecelendirme</emphasis
+></entry>
+<entry
+><emphasis
+>Seçim</emphasis
+>, <emphasis
+>Derecelendirme</emphasis
+></entry>
+</row>
+</tbody>
+</tgroup>
+</table>
+</sect2>
+
+<sect2 id="field-formatting">
+<title
+>Alan Biçimlendirme</title>
+
+<para
+>&appname;, alan değerlerini kendiliğinden biçimlendirmek için bazı yetenekler sağlar. En basiti, tanımlıklar dışındaki her sözcüğün ilk harfini büyüten kendiliğinden büyük harfe çevirmedir. Başlık biçimlendirme, belirli tanımlıkları alanın başından sonuna taşır; örneğin, “The Return of the King” başlığını “Return of the King, The” olarak değiştirir. Başlık tanımlıkları yapılandırılabilir. Son olarak ad biçimlendirme, kişinin soyadı önce gösterilecek biçimde dizgeyi parçalara ayırmaya çalışır. Ad önekleri ve sonekleri yapılandırılabilir. Ayrıca özel <emphasis
+><link linkend="people-group"
+>Kişiler</link
+></emphasis
+> grubu, genel ayar kapalı olsa bile ad biçimlendirmesi olan tüm alanları kullanır. </para>
+
+<para
+>Tüm kendiliğinden biçimlendirmeler, <link linkend="general-options"
+><interface
+>Yapılandırma İletişim Kutusundaki</interface
+></link
+> genel seçenekler değiştirilerek devre dışı bırakılabilir. Genel olarak, büyük harfe çevirme biçimlendirmeden ayrı bir seçenektir; bu nedenle bir başlık, büyük harfe çevrilmeden kendiliğinden biçimlendirilebilir. Tüm alan türleri kendiliğinden biçimlendirmeye izin vermez. </para>
+
+<table>
+<title
+>Biçimlendirme Örnekleri</title>
+<tgroup cols="5">
+<thead>
+<row>
+<entry
+>Biçim Türü</entry>
+<entry
+>Alan Değeri</entry>
+<entry
+>Büyük Harfe Çevrilmiş</entry>
+<entry
+>Biçimlendirilmiş</entry>
+<entry
+>Büyük Harfe Çevrilmiş ve Biçimlendirilmiş</entry>
+</row>
+</thead>
+<tbody>
+<row>
+<entry
+><emphasis
+>Başlık</emphasis
+></entry>
+<entry
+>the return of the king</entry>
+<entry
+>The Return of the King</entry>
+<entry
+>return of the king, the</entry>
+<entry
+>Return of the King, The</entry>
+</row>
+<row>
+<entry
+><emphasis
+>Ad</emphasis
+></entry>
+<entry
+>tom swift, jr.</entry>
+<entry
+>Tom Swift, Jr.</entry>
+<entry
+>swift, jr., tom</entry>
+<entry
+>Swift, Jr., Tom</entry>
+</row>
+</tbody>
+</tgroup>
+</table>
+</sect2>
+<sect2 id="field-options">
+<title
+>Alan Seçenekleri</title>
+
+<para
+>Alanların ayrıca üç genel seçeneği vardır. Kendiliğinden tamamlama etkinse &appname;, her alanın değerlerini ön belleğe alır ve <interface
+>Girdi Düzenleyicisi</interface
+>, standart &kde; ayarlarını kullanarak kendiliğinden tamamlama sunar. Tüm alan türleri kendiliğinden tamamlamaya izin vermez. &appname; uygulamasının bir alanın birden çok değer içerip içeremeyeceğini veya girdileri gruplandırmak için kullanılıp kullanılamayacağını da bilmesi gerekir. Bir girdi düzenlenirken birden çok değeri ayırmak için noktalı virgül kullanılır. </para>
+
+<para
+>Verimlilik için gereksinim duymadığınız alanlarda kendiliğinden tamamlamayı etkinleştirmeyin. Koleksiyonda kendiliğinden tamamlaması olan alan sayısı arttıkça &appname; uygulamasının dosyayı yüklemesi yavaşlar. </para>
+
+</sect2>
+</sect1>
+
+<sect1 id="filter-dialog">
+<title
+>Girdileri Süzme</title>
+<para
+><interface
+>Gelişmiş Süzgeç İletişim Kutusu</interface
+>, <link linkend="detailed-view"
+><interface
+>Sütun Görünümünde</interface
+></link
+> görünen girdileri bir veya daha çok süzgeç kuralıyla eşleşenlerle sınırlamanızı sağlar. Süzgeç, iletişim kutusundaki kuralların tümünü karşılayan veya yalnızca herhangi birini karşılayan girdileri bulmak için kullanılabilir. <interface
+>Gelişmiş Süzgeç İletişim Kutusu</interface
+>, bir koleksiyon içinde gelişmiş arama yapmak için de yararlıdır. </para>
+
+<screenshot>
+<screeninfo
+>&appname; <interface
+>Gelişmiş Süzgeç İletişim Kutusu</interface
+></screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="filter-dialog.png"/></imageobject>
+<textobject
+><phrase
+>&appname; <interface
+>Gelişmiş Süzgeç İletişim Kutusu</interface
+></phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+<para
+>Her satır, tek bir süzgeç kuralı içerir. Satırdaki ilk kutudan eşleştirilecek alanı, ardından ortadan bir eşleştirme kuralı seçin. Kurallar, belirli bir sözcüğü içeren veya tam olarak eşit olan değerlerle eşleşebilir. Girdileri eşleştirmek için bir düzenli ifade de kullanılabilir; bu durumda bilgisayarınızda &kregexpeditor; kuruluysa ifadeyi düzenlemek için <guibutton
+>Düzenle…</guibutton
+> düğmesi etkinleşir. Son olarak eşleştirilecek sözcük veya dizge, metin kutusuna girilmelidir. Görsel alanlarında, süzme için görsel büyüklüğü kullanılabilir; burada süzgeç değeri, genişlik veya yükseklik olmasına bakılmaksızın görselin büyük olan boyutuyla karşılaştırılır. </para>
+
+<para
+>Süzgeçte en çok sekiz (8) kural kullanılabilir. Kural eklemek veya kaldırmak için <guibutton
+>Daha Fazla</guibutton
+> ve <guibutton
+>Daha Az</guibutton
+> düğmeleri kullanılabilir. </para>
+
+<para
+>Süzgeçler kaydedilebilir; böylece eşleşen tüm girdiler, <interface
+>Süzgeç Görünümünde</interface
+> bir arada gruplandırılır. Görünüm devingendir; dolayısıyla girdiler eklendikçe veya değiştirildikçe grup kendiliğinden güncellenir. Süzgeci kaydetmek için metin kutusuna bir ad girin ve <guibutton
+>Süzgeci Kaydet</guibutton
+> düğmesine tıklayın. </para>
+
+<para
+>Önceden kaydedilmiş süzgeçler, <interface
+>Süzgeç Görünümündeki</interface
+> süzgeç ögesine sağ tıklanıp <guilabel
+>Süzgeci Değiştir</guilabel
+> seçilerek değiştirilebilir. <interface
+>Gelişmiş Süzgeç İletişim Kutusu</interface
+> açılır ve süzgecin adında veya kurallarında değişiklik yapılabilir. </para>
+
+<informalexample>
+<para
+>Okumadığınız bilim kurgu kitaplarını bulmak için <guilabel
+>Aşağıdakilerin tümünü eşleştir</guilabel
+> düğmesini imleyin, ilk kuralı <emphasis
+>Tür, Bilim Kurgu içerir</emphasis
+>, ikincisini ise <emphasis
+>Okundu, true içermez</emphasis
+> olarak ayarlayın. (<link linkend="bool"
+>Onay Kutusu</link
+> alanları için iç değer <emphasis
+>true</emphasis
+> biçimindedir). </para>
+
+<para
+>Bujold veya Weber’in kitaplarını bulmak için <guilabel
+>Aşağıdakilerin herhangi birini eşleştir</guilabel
+> düğmesini imleyin, ilk kuralı <emphasis
+>Yazar, Bujold içerir</emphasis
+>, ikincisini ise <emphasis
+>Yazar, Weber içerir</emphasis
+> olarak ayarlayın. </para>
+</informalexample>
+
+</sect1>
+
+<sect1 id="report-dialog">
+<title
+>Rapor Oluşturma</title>
+<para
+>&appname;, geçerli koleksiyonunuz hakkında çeşitli raporlar oluşturabilir. <interface
+>Rapor İletişim Kutusu</interface
+>, kurulum yolundaki ve <filename class="directory"
+>~/.local/share/tellico/report-templates/</filename
+> konumundaki tüm &xslt; şablonlarını denetler. Böylece yenilerini oluşturabilirsiniz; bunlar kendiliğinden bulunur ve <interface
+>Rapor İletişim Kutusuna</interface
+> seçenek olarak eklenir. Bazı karmaşık raporların büyük koleksiyonlar için oluşturulması biraz zaman alabilir. </para>
+
+<para
+>&appname; ile birlikte kurulan şablonlar arasında yalnızca başlıkların listesi, varsayılan sütun görünümü, bir grup görünümü, tüm grupların ve bu gruplardaki en yaygın değerlerin bir özeti, bir ödünç verme raporu ve kapak görselleri içeren büyük bir rapor bulunur. İstediğiniz şablonu seçip <guibutton
+>Üret</guibutton
+> düğmesine tıklayın. Herhangi bir rapor yazdırılabilir veya bir &HTML; dosyasına kaydedilebilir. </para>
+
+<screenshot>
+<screeninfo
+>&appname; <interface
+>Rapor İletişim Kutusu</interface
+></screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="report-dialog.png"/></imageobject>
+<textobject
+><phrase
+>&appname; <interface
+>Rapor İletişim Kutusu</interface
+></phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+<para
+>Rapora eklenen girdiler, <interface
+>Sütun Görünümü</interface
+>’ndekilerle sınırlıdır; dolayısıyla etkin bir süzgeciniz varsa <interface
+>Rapor İletişim Kutusu</interface
+> onu kullanır. </para>
+</sect1>
+
+<sect1 id="loan-dialog">
+<title
+>Ödünç Vermeleri İzleme</title>
+<para
+>&appname;, koleksiyondaki herhangi bir girdinin ödünç verilmesini izlemeyi destekler. <interface
+>Ödünç Verme İletişim Kutusu</interface
+>, <guilabel
+>Ödünç Ver</guilabel
+> menü ögesi kullanılarak veya bir girdiye sağ tıklanarak açılabilir. Aynı anda birden çok girdi ödünç verilebilir. </para>
+
+<para
+>Ödünç alanın adı doğrudan girilebilir veya ad girdisinin yanındaki düğmeye tıklanarak varsayılan &kde; adres defterinden alınabilir. Ödünç verme tarihinin geçerli tarih olduğu varsayılır; ancak değiştirilebilir. Teslim tarihi isteğe bağlıdır; ödünç vermeyle ilgili başka notlar da eklenebilir. </para>
+
+<para
+>Bir teslim tarihi girilirse ve &appname;, libkcal desteğiyle derlenmişse varsayılan &kde; takvimine, bir Yapılacak ögesi olarak bir ödünç verme anımsatıcısı eklenebilir. Bu ögeleri görüntülemek için &korganizer; kullanılabilir. </para>
+
+<para
+>Bir girdi ödünç verildiğinde <emphasis
+>Ödünç Verildi</emphasis
+> alanı <emphasis
+>true</emphasis
+> olarak ayarlanır. Koleksiyonda böyle bir alan yoksa bir tane eklenir. Bu alanı doğrudan değiştirmeyin! Ödünç verilen girdiler, menü ögesi kullanılarak veya <interface
+>Ödünç Verme Görünümünde</interface
+> bir girdiye sağ tıklanarak iade alınabilir. </para>
+
+<screenshot>
+<screeninfo
+>&appname; <interface
+>Ödünç Verme İletişim Kutusu</interface
+></screeninfo>
+<mediaobject>
+<imageobject
+><imagedata format="PNG" fileref="loan-dialog.png"/></imageobject>
+<textobject
+><phrase
+>&appname; <interface
+>Ödünç Verme İletişim Kutusu</interface
+></phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+</sect1>
+
+<sect1 id="tips">
+<title
+>Genel Öneriler</title>
+
+<tip>
+<para
+>Bir kitabın birden çok yazarı varsa Tellico’nun onları ayırabilmesi ve ayrı ayrı kullanabilmesi için adlarını noktalı virgülle ayırmalısınız. Birden çok değere izin veren diğer alanlar da her değer noktalı virgülle (;) ayrılarak aynı biçimde girilmelidir. </para>
+</tip>
+
+<tip>
+<para
+>Sütun üst bilgisine sağ tıklayarak liste görünümünde hangi alanların gösterileceğini değiştirebilirsiniz. </para>
+</tip>
+
+<tip>
+<para
+><interface
+>Koleksiyon Alanları İletişim Kutusunu</interface
+> kullanarak koleksiyondaki alanları ekleyebilir, düzenleyebilir veya değiştirebilirsiniz. Alan listesinin altındaki ok düğmeleri, alanın listedeki konumunu değiştirmek için kullanılabilir; bu, girdi düzenleyicisindeki yerini etkiler. </para>
+</tip>
+
+<tip>
+<para
+>&Shift; veya &Ctrl; düğmesini basılı tutup birden çok girdi seçerek aynı anda birden çok girdiyi düzenleyebilirsiniz. </para>
+</tip>
+
+<tip>
+<para
+>Var olan bir kitap koleksiyonunu bir bibliyografyaya dönüştürebilir ve ardından onu bibtex veya Bibtexml biçiminde dışa aktarabilirsiniz. </para>
+</tip>
+
+<tip>
+<para
+>Birden çok alan ad olarak biçimlendirilmişse koleksiyona “Kişiler” adlı ek bir grup eklenir; bu, örneğin yazarların ve düzenleyicilerin birlikte sıralanmasını veya yazdırılmasını sağlar. </para>
+</tip>
+
+<tip>
+<para
+><filename
+>tellico-printing.xsl</filename
+> dosyasını değiştirerek yazdırılan çıktının görünümünü değiştirebilirsiniz. Dosya &HTML; oluşturur ve stil sayfasındaki &CSS;; yazı tipi, kenar boşlukları vb. özellikleri yönetir. </para>
+</tip>
+
+<tip>
+<para
+>Bir girdi ögesine çift tıklamak, <interface
+>Girdi Düzenleyicisini</interface
+> açar. </para>
+</tip>
+
+<tip>
+<para
+>Herhangi bir <link linkend="para"
+><emphasis
+>Paragraf</emphasis
+></link
+> alanına, biçimlendirme için &lt;b&gt;<emphasis role="bold"
+>kalın</emphasis
+>&lt;/b&gt; veya &lt;i&gt;<emphasis
+>italik</emphasis
+>&lt;/i&gt; gibi &HTML; etiketleri ekleyebilirsiniz. </para>
+</tip>
+
+<tip>
+<para
+><interface
+>Sütun Görünümünde</interface
+>, klavyede bir harfe basarak o harfle başlayan sonraki girdiye atlayabilirsiniz. </para>
+</tip>
+
+<tip>
+<para
+>Birden çok alandaki değerleri tek bir değerde birleştirmek için türetilmiş değerler kullanabilirsiniz. Türetilmiş değer kutusunu imleyin ve “<userinput
+>Değer: %{alana}%{alanb}</userinput
+>” benzeri bir değer şablonu kullanın; burada %{...} yerine uygun alan değeri konulur. Bu, &eg; daha iyi gruplandırma için birden çok değeri tek bir alanda toplamak ve aynı zamanda doğru sıralamaya uyarak farklı türdeki alanları birleştirmek için yararlıdır. Örnek olarak, 3b ve 14a girdileri olan, bir sayı alanını izleyen bir metin alt alanını düşünün. </para>
+</tip>
+
+</sect1>
+
+</chapter>

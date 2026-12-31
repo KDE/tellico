@@ -1,0 +1,255 @@
+<chapter id="advanced">
+<title
+>Gelişmiş Kullanım</title>
+
+<sect1 id="command-line">
+<title
+>Komut Satırı Seçenekleri</title>
+
+<para
+>&appname; komut satırından çalıştırılırken veri dosyalarını açmak için birkaç seçenek vardır. Bunlar, <userinput
+>tellico --help</userinput
+> çalıştırılarak görülebilir. Tanı günlüğü de etkinleştirilebilir; bu, tanı günlüğünü gösteren bir <link linkend="settings-help-menu"
+>menü ögesinin</link
+> kullanılabilir olmasını sağlar. <userinput
+>--logfile</userinput
+> seçeneği, günlüğü bir dosyaya yönlendirir. </para>
+
+<programlisting
+>Kullanım: tellico [seçenekler] [dosyaadı]
+
+Tellico — koleksiyon yönetimi yazılımı — ücretsiz ve yalın
+
+Seçenekler:
+  --nofile                  Son açılan dosyayı yeniden açma
+  --bibtex                  &lt;dosyaadı&gt; dosyasını bir bibtex dosyası olarak içe aktar
+  --mods                    &lt;dosyaadı&gt; dosyasını bir MODS dosyası olarak içe aktar
+  --ris                     &lt;dosyaadı&gt; dosyasını bir RIS dosyası olarak içe aktar
+  --pdf                     &lt;dosyaadı&gt; dosyasını bir PDF dosyası olarak içe aktar
+  --log                     Tanı çıktısını günlükle
+  --logfile &lt;günlükdosyası&gt; Günlük çıktısını &lt;dosyaadı&gt; dosyasına yaz
+
+Bağımsız değişkenler:
+  [dosyaadı]                Açılacak dosya
+</programlisting>
+
+</sect1>
+
+<sect1 id="dbus-interface">
+<title
+>&DBus; Arayüzü</title>
+
+<para
+>&appname; uygulamasının, betik yazmak veya çalışan bir uygulamayla komut satırından etkileşmek için yararlı olabilecek küçük bir &DBus; arayüzü vardır. Tüm &DBus; çağrılarında olduğu gibi arayüz kurmak istediğiniz hizmeti ve ilgili arayüzü belirtmeniz gerekir. &DBus; hizmetinin adı <constant
+>org.kde.tellico</constant
+> biçimindedir. </para>
+
+<sect2 id="dbus-commands">
+<title
+>&DBus; Komutları</title>
+
+<para
+>tellico arayüzünde iki temel &DBus; nesnesi vardır: <constant
+>Tellico</constant
+> ve <constant
+>Collections</constant
+>.</para>
+
+<sect3 id="dbus-tellico">
+<title
+><constant
+>Tellico</constant
+> Nesnesi</title>
+
+<para
+><constant
+>tellico</constant
+> nesnesindeki &DBus; komutlarının tam listesi aşağıda gösterilmiştir:</para>
+
+<programlisting
+>bool importTellico(QString file, QString action)
+bool importBibtex(QString file, QString action)
+bool importMODS(QString file, QString action)
+bool importPDF(QString file, QString action)
+bool importRIS(QString file, QString action)
+bool exportXML(QString file, bool filtered)
+bool exportZip(QString file, bool filtered)
+bool exportBibtex(QString file, bool filtered)
+bool exportHTML(QString file, bool filtered)
+bool exportCSV(QString file, bool filtered)
+QList&lt;int&gt; selectedEntries()
+QList&lt;int&gt; filteredEntries()
+void openFile(QString file)
+void setFilter(QString text)
+bool showEntry(int id)
+</programlisting>
+
+<para
+>Dört içe aktarma komutu için ilk bağımsız değişken, içe aktarılacak dosya; ikincisi ise içe aktarma eylemidir. Üç eylem kullanılabilir: <emphasis
+>replace</emphasis
+> (değiştir), <emphasis
+>append</emphasis
+> (iliştir) ve <emphasis
+>merge</emphasis
+> (birleştir). İçe aktarma için dört dosya biçimi desteklenir: Tellico &XML; dosyaları, Bibtex dosyaları, MODS dosyaları ve RIS dosyaları. <link linkend="importing-pdf"
+>&PDF;</link
+> dosyalarındaki üst veriler de içe aktarılabilir. </para>
+
+<para
+>Metin dışa aktaran komutların herhangi birinde dosya adı olarak <filename
+>--</filename
+> verilirse çıktı, standart çıktıya yönlendirilir. </para>
+
+<para
+>&appname; içinde açık olan geçerli koleksiyon; Tellico &XML; biçiminde, Tellico ZIP biçiminde, Bibtex, &HTML; veya virgülle ayrılmış değerler (CSV) olarak bir dosyaya aktarılabilir. Dışa aktarma komutları, koleksiyonun geçerli süzgeçle sınırlanıp sınırlanmayacağını belirten isteğe bağlı bir bağımsız değişken alır. </para>
+
+<para
+>Şu anda seçili olan veya süzülen girdi kimliklerinin bir listesi, görünümdeki girdilerin gösterilmesini veya güncellenmesini kolaylaştırabilir.</para>
+
+<para
+><command
+>openFile()</command
+> komutu kullanılarak yeni bir veri dosyası açılabilir. Tam yol belirtilmelidir.</para>
+
+<para
+><command
+>setFilter()</command
+> komutu kullanılarak yeni bir süzgeç ayarlanabilir; bu, ana penceredeki süzgeç kutusuna yazmaya eş değerdir.</para>
+
+<para
+>Bir girdi kimliği verildiğinde <command
+>showEntry()</command
+>, o girdiyi seçer ve girdi ayrıntılarını ana pencerede gösterir.</para>
+</sect3>
+
+<sect3 id="dbus-collection">
+<title
+><constant
+>Collections</constant
+> Nesnesi</title>
+
+<para
+><constant
+>Collections</constant
+> nesnesindeki &DBus; komutlarının tam listesi aşağıda gösterilmiştir:</para>
+
+<programlisting
+>int addEntry()
+bool removeEntry(int entryID)
+QStringList allValues(QString fieldName)
+QStringList entryValues(int entryID, QString fieldName)
+QStringList selectedBibtexKeys()
+QString entryBibtexKey(int entryID)
+bool setEntryValue(int entryID, QString fieldName, QString value)
+bool addEntryValue(int entryID, QString fieldName, QString value)
+</programlisting>
+
+<para
+><command
+>addEntry()</command
+> komutu kullanılarak geçerli koleksiyonda yeni ve boş bir girdi oluşturulabilir. Dönüş değeri, girdi kimliğidir; bu, daha sonra girdideki alan değerlerini ayarlamak için kullanılabilir. <command
+>removeEntry()</command
+> çağrılarak koleksiyondan bir girdi silinebilir. </para>
+
+<para
+>Yalnızca bir alan adıyla <command
+>allValues()</command
+> çağrıldığında o alanın, şu anda seçili girdilerdeki tüm değerleri döndürülür. Seçili girdi yoksa dönüş listesi boştur. Komutta bir girdi kimliği varsa o girdinin alan değerleri döndürülür. </para>
+
+<para
+>Geçerli koleksiyon bir bibliyografyaysa <command
+>selectedBibtexKeys()</command
+> çağrısı, seçili tüm girdilerin Bibtex atıf anahtarını döndürür. Belirli bir girdinin bibtexKey değeri, <command
+>entryBibtexKey()</command
+> komutu kullanılarak bulunabilir. </para>
+
+<para
+>Girdiler, doğrudan &DBus; arayüzüyle düzenlenebilir. Bir girdi kimliği verildiğinde <command
+>setEntryValue()</command
+>, alan değerini doğrudan ayarlar. Var olan değerleri etkilemeden bir değer eklemek için <command
+>addEntryValue()</command
+> kullanın. Yeni değer, var olan listenin sonuna iliştirilir. </para>
+</sect3>
+
+</sect2>
+
+<sect2 id="dbus-examples">
+<title
+>&DBus; Örnekleri</title>
+
+<para
+>&DBus; arayüzünü kullanarak &appname; için betik yazmaya ilişkin bazı örnekler aşağıdadır. <command
+>qdbus</command
+> komutunun sisteminizde <command
+>qdbus-qt5</command
+> veya benzeri bir adla bulunabileceğini unutmayın. </para>
+
+<screen width="40"
+><emphasis
+>Bir Bibtex dosyası aç</emphasis>
+<prompt
+>%</prompt
+> <userinput
+>qdbus org.kde.tellico /Tellico org.kde.tellico.importBibtex "/home/robby/reference.bib" "replace"</userinput>
+<computeroutput
+>true</computeroutput
+>
+</screen>
+
+<screen width="40"
+><emphasis
+>Bir Bibtex dosyasını dışa aktar</emphasis>
+<prompt
+>%</prompt
+> <userinput
+>qdbus org.kde.tellico /Tellico org.kde.tellico.exportBibtex ~/documents/reference.bib</userinput>
+<computeroutput
+>true</computeroutput
+>
+</screen>
+
+<screen width="40"
+><emphasis
+>Geçerli süzgeci kullanarak bir Bibtex dosyasını dışa aktar</emphasis>
+<prompt
+>%</prompt
+> <userinput
+>qdbus org.kde.tellico /Tellico org.kde.tellico.exportBibtex ~/documents/reference.bib true</userinput>
+<computeroutput
+>true</computeroutput
+>
+</screen>
+
+<screen width="40"
+><emphasis
+>Geçerli seçimin atıf anahtarını yazdır</emphasis>
+<prompt
+>%</prompt
+> <userinput
+>qdbus org.kde.tellico /Collections org.kde.tellico.selectedBibtexKeys</userinput>
+<computeroutput
+>stephenson2004</computeroutput
+>
+</screen>
+
+<screen width="40"
+><emphasis
+>Yeni bir girdi ekle ve başlığı ayarla</emphasis>
+<prompt
+>%</prompt
+> <userinput
+>myid=`qdbus org.kde.tellico /Collections org.kde.tellico.addEntry`</userinput>
+<prompt
+>%</prompt
+> <userinput
+>qdbus org.kde.tellico /Collections org.kde.tellico.setEntryValue $myid title "Yeni Kitabım"</userinput>
+<computeroutput
+>true</computeroutput
+>
+</screen>
+
+</sect2>
+
+</sect1>
+
+</chapter>

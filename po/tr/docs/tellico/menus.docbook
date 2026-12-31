@@ -1,0 +1,1007 @@
+<chapter id="menus">
+<title
+>Komut Başvurusu</title>
+
+<!--
+(OPTIONAL, BUT RECOMMENDED) This chapter should list all of the
+application windows and their menubar and toolbar commands for easy reference.
+Also include any keys that have a special function but have no equivalent in the
+menus or toolbars. This may not be necessary for small apps or apps with no tool
+or menu bars.
+-->
+
+<sect1 id="main-window-menus">
+<title
+>Ana &tellico; Penceresi</title>
+
+<para
+>Her menü ögesi aşağıda ele alınmaktadır. Bir menü ögesinin işlevini gerçekleştiren bir klavye kısayolu varsa varsayılan kısayol, menü ögesiyle birlikte listelenir. </para>
+
+<sect2>
+<title
+>Dosya Menüsü</title>
+
+<para>
+<variablelist>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Yeni</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>yeni bir koleksiyon oluşturur</action
+>. &tellico;, boş bir kullanıcı tanımlı özel koleksiyonla birlikte <link linkend="collection-types"
+>12 varsayılan koleksiyon türünü</link
+> destekler. Özel olarak kaydedilmiş koleksiyon şablonları da kullanılabilir.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>O</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Aç…</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>bir &tellico; dosyası açar</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Son Kullanılanı Aç</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, son açılan dosyaların listesini içeren bir alt menüden <action
+>bir dosya açar</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>S</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Kaydet…</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>koleksiyonu kaydeder</action
+>. Dosya <emphasis
+>Başlıksız</emphasis
+> ise <guimenuitem
+>Kaydet…</guimenuitem
+>, <guimenuitem
+>Farklı Kaydet</guimenuitem
+> ile eş değerdir. Yalnızca koleksiyon değiştirildiğinde etkinleştirilir.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;&Shift;<keycap
+>S</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Farklı Kaydet…</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>koleksiyonu yeni bir dosyaya kaydeder</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Şablon Olarak Kaydet…</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+  <para
+>Bu komut, <action
+>koleksiyonu yeni bir şablon olarak kaydeder</action
+>. Yalnızca alanlar kaydedilir ve özel koleksiyon türü, <guimenuitem
+>Yeni Koleksiyon</guimenuitem
+> komutu aracılığıyla oluşturulabilir.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>P</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Yazdır…</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>koleksiyonu yazdırır</action
+>. Yazdırma seçenekleri, <interface
+>Yapılandırma İletişim Kutusunda</interface
+> ayarlanabilir.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Baskı Ön İzleme</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>yazdırılacak koleksiyonun bir ön izlemesini gösterir</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>İçe Aktar</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>başka bir dosyadan veri içe aktarır</action
+>. &tellico;, bir dizi <link linkend="importing"
+>başka biçimden</link
+> veri içe aktarabilir.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Dışa Aktar</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>koleksiyonu başka bir biçime dışa aktarır</action
+>. &tellico;, verileri bir dizi <link linkend="exporting"
+>başka biçime</link
+> aktarabilir.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>Q</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Çık</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>&tellico; penceresini kapatır</action
+>. Koleksiyonda kaydedilmemiş değişiklikler varsa sürdürmeden önce onları kaydetmeniz istenir.</para>
+</listitem>
+</varlistentry>
+
+</variablelist>
+</para>
+</sect2>
+
+<!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%% EDIT MENU %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%-->
+<sect2>
+<title
+>Düzen Menüsü</title>
+
+<para>
+
+<variablelist>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>Z</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Düzen</guimenu
+> <guimenuitem
+>Geri Al</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>önceki eylemi geri alır</action
+>. Tüm eylemler Geri Al tarafından desteklenmez.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;&Shift;<keycap
+>Z</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Düzen</guimenu
+> <guimenuitem
+>Yinele</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>önceki bir Geri Al eylemini yineler</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>X</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Düzen</guimenu
+> <guimenuitem
+>Kes</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, varsa <action
+>seçili metni kaldırır</action
+> ve <action
+>kaldırılan metnin bir kopyasını panoya koyar</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>C</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Düzen</guimenu
+> <guimenuitem
+>Kopyala</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, varsa <action
+>seçili metni</action
+> panoya kopyalar.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>V</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Düzen</guimenu
+> <guimenuitem
+>Yapıştır</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, varsa <action
+>panodaki metni</action
+>, düzenleyicide imlecin bulunduğu konuma yapıştırır.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>A</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Düzen</guimenu
+> <guimenuitem
+>Tümünü Seç</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, koleksiyondaki <action
+>tüm girdileri</action
+> <interface
+>Sütun Görünümünde</interface
+> seçer.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;&Shift;<keycap
+>A</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Düzen</guimenu
+> <guimenuitem
+>Seçimi Kaldır</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, koleksiyondaki <action
+>tüm girdilerin seçimini kaldırır</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>I</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Düzen</guimenu
+> <guimenuitem
+>İnternet’te Ara…</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <ulink url="http://amazon.com"
+>Amazon.com</ulink
+> da içinde olmak üzere çeşitli internet sitelerinde girdi aramak ve onları içe aktarmak için <action
+><interface
+>İnternet’te Arama İletişim Kutusunu</interface
+> açar</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>J</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Düzen</guimenu
+> <guimenuitem
+>Gelişmiş Süzgeç…</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+><interface
+>Gelişmiş Süzgeç İletişim Kutusunu</interface
+> açar</action
+>.</para>
+</listitem>
+</varlistentry>
+
+</variablelist>
+
+</para>
+</sect2>
+
+<!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%% COLLECTION MENU %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%-->
+<sect2>
+<title
+>Koleksiyon Menüsü</title>
+<para>
+
+<variablelist>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>N</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Koleksiyon</guimenu
+> <guimenuitem
+>Yeni Girdi</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>yeni bir girdiyi düzenlemek için <interface
+>Girdi Düzenleyicisini</interface
+> açar</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>E</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Koleksiyon</guimenu
+> <guimenuitem
+>Girdiyi Düzenle</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>seçili girdileri düzenlemek için <interface
+>Girdi Düzenleyicisini</interface
+> açar</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>Y</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Koleksiyon</guimenu
+> <guimenuitem
+>Girdiyi Çoğalt</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>seçili girdileri</action
+> koleksiyona yeni girdiler olarak kopyalar; yani çoğaltır.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>D</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Koleksiyon</guimenu
+> <guimenuitem
+>Girdiyi Sil</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>seçili girdileri siler</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Koleksiyon</guimenu
+> <guimenuitem
+>Girdileri Birleştir</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>seçili girdileri birleştirir</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Koleksiyon</guimenu
+> <guimenuitem
+>Girdiyi Güncelle</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu menü, kullanılabilir tüm veri kaynaklarının bir listesini içerir ve kaynağı kendiliğinden sorgulayıp <action
+>seçili girdileri güncellemek</action
+> için kullanılabilir.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Koleksiyon</guimenu
+> <guimenuitem
+>Ödünç Ver</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>seçili girdileri ödünç vermek için bir iletişim kutusu açar</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Koleksiyon</guimenu
+> <guimenuitem
+>İade Al</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>seçili girdilerden şu anda ödünç verilmiş olanları iade alır</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>R</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Koleksiyon</guimenu
+> <guimenuitem
+>Koleksiyonu Yeniden Adlandır</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>koleksiyonu yeniden adlandırmak için bir iletişim kutusu açar</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><shortcut
+> <keycombo
+>&Ctrl;<keycap
+>U</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Koleksiyon</guimenu
+> <guimenuitem
+>Koleksiyon Alanları…</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+><interface
+>Koleksiyon Alanları İletişim Kutusunu</interface
+> açar</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Koleksiyon</guimenu
+> <guimenuitem
+>Rapor Oluştur…</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, koleksiyon hakkında raporlar oluşturmak için <action
+><interface
+>Rapor İletişim Kutusunu</interface
+> açar</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Koleksiyon</guimenu
+> <guisubmenu
+>Bibliyografya</guisubmenu
+> <guimenuitem
+>Bibliyografyaya Dönüştür</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, Bibtex olarak dışa aktarmak için gereken belirli alanları ekleyerek <action
+>bir kitap koleksiyonunu bibliyografyaya dönüştürür</action
+> ve yalnızca bir kitap koleksiyonu açıkken etkinleştirilir.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Koleksiyon</guimenu
+> <guisubmenu
+>Bibliyografya</guisubmenu
+> <guimenuitem
+>Dizge Makroları…</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, koleksiyondaki <action
+>Bibtex dizge makrolarını düzenlemek için bir iletişim kutusu açar</action
+>. Yalnızca bir bibliyografya düzenlenirken etkinleştirilir.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Koleksiyon</guimenu
+> <guisubmenu
+>Bibliyografya</guisubmenu
+> <guimenuitem
+>Yinelenmiş Anahtarları Denetle</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>yinelenmiş Bibtex anahtarlarını denetler</action
+> ve yinelenmiş anahtarlı girdileri göstermek için koleksiyonu süzebilir.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Koleksiyon</guimenu
+> <guisubmenu
+>Bibliyografya</guisubmenu
+> <guimenuitem
+>Bibtex’i Panoya Kopyala</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, bir LaTeX belgesine yapıştırılabilmesi için <action
+>bir Bibtex atfını</action
+> panoya kopyalar.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Koleksiyon</guimenu
+> <guisubmenu
+>Bibliyografya</guisubmenu
+> <guimenuitem
+>Girdiye LyX’te Atıf Yap</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut; <application
+>LyX</application
+>, <application
+>Kile</application
+> veya diğer LaTeX uygulamalarında kullanılmak üzere <action
+>seçili girdiler için bir atfı</action
+> <emphasis
+><link linkend="hidden-bibtex-options"
+>lyxpipe</link
+></emphasis
+> adlı araca gönderir. Yalnızca bir bibliyografya düzenlenirken etkinleştirilir.</para>
+</listitem>
+</varlistentry>
+
+</variablelist>
+
+</para>
+</sect2>
+
+<!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%% SETTINGS / HELP MENU %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%-->
+<sect2 id="settings-help-menu">
+<title
+>Ayarlar ve Yardım Menüsü</title>
+
+<para
+>&kde; Temelleri belgesinin <ulink url="help:/fundamentals/menus.html"
+>Menü</ulink
+> bölümünde açıklanan ortak &kde; Ayarlar ve Yardım menülerinin dışında &tellico; uygulamaya özgü şu menü girdilerini içerir: </para>
+
+<variablelist>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>Grup Görünümünü Göster</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+><interface
+>Grup Görünümünü</interface
+> gösterir veya gizler</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>Girdi Düzenleyicisini Göster</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+><interface
+>Girdi Düzenleyicisini</interface
+> gösterir veya gizler</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>Grup Seçimi</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, koleksiyondaki <action
+>girdileri gruplandırmak için kullanılan alanı değiştirir</action
+>.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>Yerleşimi Kilitle</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, çeşitli koleksiyon görünümlerinin taşınamaması için <action
+>yerleşimi kilitler</action
+>. Yerleşimin kilidini açmak, kullanıcının onları yeniden düzenlemesine olanak tanır.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term>
+ <menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>Yerleşimi Sıfırla</guimenuitem
+> </menuchoice>
+</term>
+
+<listitem>
+<para
+>Bu komut, <action
+>yerleşimi</action
+> varsayılan görünüme sıfırlar; çeşitli görünümler gizlenirse veya daralırsa bu yararlı olabilir.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+  <term>
+    <menuchoice
+><guimenu
+>Yardım</guimenu
+> <guimenuitem
+>Günlüğü Göster</guimenuitem
+> </menuchoice>
+  </term>
+
+  <listitem>
+    <para
+><userinput
+>tellico --log</userinput
+> seçeneği kullanıldığında bu komut, tanı günlüğünü gösterir.</para>
+  </listitem>
+</varlistentry>
+
+</variablelist>
+
+</sect2>
+
+</sect1>
+</chapter>

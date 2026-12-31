@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: extragear-office-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 01:03+0000\n"
-"PO-Revision-Date: 2026-12-29 20:43+0300\n"
+"PO-Revision-Date: 2026-12-30 17:06+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -2462,13 +2462,13 @@ msgid ""
 "<qt>A list of suffixes which might be used in personal names. Multiple "
 "values should be separated by a semi-colon.</qt>"
 msgstr ""
-"<qt>Kişisel adlarda kullanabileceğiniz soneklerin bir listesi. Çoklu "
+"<qt>Kişisel adlarda kullanabileceğiniz son eklerin bir listesi. Çoklu "
 "değerler, noktalı virgül ile ayrılmalıdır. </qt>"
 
 #: src/configdialog.cpp:316
 #, kde-format
 msgid "Surname &prefixes:"
-msgstr "So&yad önekleri:"
+msgstr "So&yad ön ekleri:"
 
 #: src/configdialog.cpp:321
 #, kde-format
@@ -2476,7 +2476,7 @@ msgid ""
 "<qt>A list of prefixes which might be used in surnames. Multiple values "
 "should be separated by a semi-colon.</qt>"
 msgstr ""
-"<qt>Soyadlarda kullanabileceğiniz öneklerin bir listesi. Çoklu değerler, "
+"<qt>Soyadlarda kullanabileceğiniz ön eklerin bir listesi. Çoklu değerler, "
 "noktalı virgül ile ayrılmalıdır.</qt>"
 
 #: src/configdialog.cpp:336
