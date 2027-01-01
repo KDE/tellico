@@ -67,10 +67,10 @@
 >Biçimlendirme Seçenekleri</guilabel
 >, &appname; uygulamasının yaptığı kendiliğinden biçimlendirmenin düzeyini denetler. Örnekler için <link linkend="field-formatting"
 >Alan Biçimlendirme bölümüne</link
-> bakın. Büyük harfe çevirme ve biçimlendirme ayrı seçeneklerdir; çünkü bir alan, sözcüklerinin sırası değişmeden büyük harfe çevrilebilir veya bunun tersi yapılabilir. Kendiliğinden büyük harfe çevirme, belirli sözcükleri yok sayacak biçimde değiştirilebilir. Kendiliğinden biçimlendirme, başlıklardaki tanımlıkların yanı sıra kişi adlarındaki ön ekleri ve sonekleri de kapsar. Değerler, BÜYÜK/küçük harfe duyarsızdır ve noktalı virgülle ayrılmalıdır. </para>
+> bakın. Büyük harfe çevirme ve biçimlendirme ayrı seçeneklerdir; çünkü bir alan, sözcüklerinin sırası değişmeden büyük harfe çevrilebilir veya bunun tersi yapılabilir. Kendiliğinden büyük harfe çevirme, belirli sözcükleri yok sayacak biçimde değiştirilebilir. Kendiliğinden biçimlendirme, başlıklardaki tanımlıkların yanı sıra kişi adlarındaki ön ekleri ve son ekleri de kapsar. Değerler, BÜYÜK/küçük harfe duyarsızdır ve noktalı virgülle ayrılmalıdır. </para>
 
 <para
->Biçimlendirme kuralları genel İngilizce kullanımına uyar; bu, başka dillerde işe yaramayabilir. Tanımlıklar, bir virgülle başlığın sonuna iliştirilir. Kişi adları, önce soyadı, ardından bir virgül ve sonra ad gelecek biçimde biçimlendirilir. Jr. gibi kişi adı sonekleri, soyadıyla birlikte tutulur. <emphasis
+>Biçimlendirme kuralları genel İngilizce kullanımına uyar; bu, başka dillerde işe yaramayabilir. Tanımlıklar, bir virgülle başlığın sonuna iliştirilir. Kişi adları, önce soyadı, ardından bir virgül ve sonra ad gelecek biçimde biçimlendirilir. Jr. gibi kişi adı son ekleri, soyadıyla birlikte tutulur. <emphasis
 >von</emphasis
 > gibi ön ekler de soyadıyla birlikte tutulur; ancak değerler sıralanırken yok sayılır.</para>
 
