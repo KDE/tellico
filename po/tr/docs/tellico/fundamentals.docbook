@@ -721,7 +721,7 @@
 >Alan Biçimlendirme</title>
 
 <para
->&appname;, alan değerlerini kendiliğinden biçimlendirmek için bazı yetenekler sağlar. En basiti, tanımlıklar dışındaki her sözcüğün ilk harfini büyüten kendiliğinden büyük harfe çevirmedir. Başlık biçimlendirme, belirli tanımlıkları alanın başından sonuna taşır; örneğin, “The Return of the King” başlığını “Return of the King, The” olarak değiştirir. Başlık tanımlıkları yapılandırılabilir. Son olarak ad biçimlendirme, kişinin soyadı önce gösterilecek biçimde dizgeyi parçalara ayırmaya çalışır. Ad önekleri ve sonekleri yapılandırılabilir. Ayrıca özel <emphasis
+>&appname;, alan değerlerini kendiliğinden biçimlendirmek için bazı yetenekler sağlar. En basiti, tanımlıklar dışındaki her sözcüğün ilk harfini büyüten kendiliğinden büyük harfe çevirmedir. Başlık biçimlendirme, belirli tanımlıkları alanın başından sonuna taşır; örneğin, “The Return of the King” başlığını “Return of the King, The” olarak değiştirir. Başlık tanımlıkları yapılandırılabilir. Son olarak ad biçimlendirme, kişinin soyadı önce gösterilecek biçimde dizgeyi parçalara ayırmaya çalışır. Ad ön ekleri ve son ekleri yapılandırılabilirdir. Ayrıca özel <emphasis
 ><link linkend="people-group"
 >Kişiler</link
 ></emphasis

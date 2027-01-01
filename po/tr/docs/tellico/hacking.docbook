@@ -654,7 +654,7 @@
 <para
 >Bu ayar, bibliyografik atıfları göndermek için kullanılan lyxpipe konumudur. <literal role="extension"
 >.in</literal
-> sonekini içermemelidir. </para>
+> son ekini içermemelidir. </para>
 </sect3>
 
 <sect3>
